@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="FRMContentMapProfile" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/frm/reuse/frm_content_map_profile.gd" id="1_profile"]
+
+[ext_resource type="PackedScene" path="res://content/production/type-engine/presentation/courtyard.tscn" id="presentation"]
+
+[resource]
+script = ExtResource("1_profile")
+presentation_scene = ExtResource("presentation")
+map_id = &"frm_map_content_type_a"
+map_title = "内容地图样例 A"
+source_scope = "INTERNAL CONTENT FIXTURE · NOT CANON"
+art_source_map_id = &"frm_map_rural_village"
+world_bounds = Rect2(0, 0, 1024, 576)
+anchors = {
+&"player_entry": Vector2(144, 438),
+&"arrival": Vector2(112, 442),
+&"event": Vector2(248, 386),
+&"message": Vector2(382, 420),
+&"return": Vector2(872, 448)
+}
+collision_rects = {
+&"ContentMap_WallA": Rect2(500, 180, 20, 120),
+&"ContentMap_BlockA": Rect2(692, 300, 44, 28)
+}
+targets = Array[Dictionary]([{
+"id": "message_a",
+"label": "查看本地交互反馈",
+"anchor_id": &"message",
+"action_id": &"message",
+"message": "本地内容目标已触发；地图本身没有写入 Canon。"
+}])
+routes = Array[Dictionary]([{
+"id": "return_to_content_b",
+"gate": "content_return_b",
+"label": "沿路前往另一地图样例",
+"anchor_id": &"return",
+"scene_path": "res://content/production/type-engine/map-b.tscn",
+"destination_marker": "ContentMapArrivalB"
+}])
+arrival_marker = &"ContentMapArrivalA"
+arrival_anchor_id = &"arrival"
+objective_copy = "移动至标记，触发受控事件或本地反馈，再沿路前往另一地图样例。"

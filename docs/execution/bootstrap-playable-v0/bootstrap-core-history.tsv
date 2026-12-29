@@ -1,0 +1,24 @@
+path	commit	date	subject
+apps/rpg-godot/project.godot	f6a3f9a6127ffc328290dbb20bf52d609d4a63e9	2026-10-23	fix: fit default game window on desktop
+apps/rpg-godot/project.godot	86bf784c87ca95f3afd0880a18b7dffed580c67e	2026-10-23	feat: open Windows game at readable size
+apps/rpg-godot/project.godot	493adbdc6ae8085fb2cd480732202bbaca1ae35c	2026-10-23	fix: default title UI to Chinese
+apps/rpg-godot/project.godot	cd2bbc4baf9c02ac861700a9b6450acf842be002	2026-10-23	feat: improve opening village guidance and family interaction
+apps/rpg-godot/project.godot	cf8fb8476f66a15ed9c7e8c5c026d7bb7547d2c8	2026-10-23	feat: reuse verified RPG source for R2R integration
+apps/rpg-godot/scripts/SaveFileManager.gd	cf8fb8476f66a15ed9c7e8c5c026d7bb7547d2c8	2026-10-23	feat: reuse verified RPG source for R2R integration
+apps/rpg-godot/scripts/SaveFileManager.gd	66124e02dd0469e236b6e19130bf3675c50d49e5	2026-10-17	feat(g06-p2): persist NPS checkpoint and outcome receipts in upstream RPG save
+apps/rpg-godot/scripts/SaveFileManager.gd	4fc680676b9b0ed50680f7c30227f3a0332a3aae	2026-10-17	feat(g06-p1): integrate NPS into pinned Godot topdown RPG upstream
+apps/rpg-godot/scripts/frm/frm_campaign_state.gd	cf8fb8476f66a15ed9c7e8c5c026d7bb7547d2c8	2026-10-23	feat: reuse verified RPG source for R2R integration
+apps/rpg-godot/scripts/frm/frm_campaign_state.gd	0120dad638c7b5f22d98726c55ea8b04a9f496a9	2026-10-20	feat(frm): extend campaign through CH0099
+apps/rpg-godot/scripts/frm/frm_campaign_state.gd	c560d5a2dc1a2acaf7f6a0027ca8d943fbf624eb	2026-10-20	fix(frm): preserve uncertain bottle-era age range
+apps/rpg-godot/scripts/frm/frm_campaign_state.gd	bab65364d719b5b3f8a28afd409ad529798d7d07	2026-10-20	fix: reserve source-grounded valley end state
+apps/rpg-godot/scripts/frm/frm_campaign_state.gd	251ad00b5d82dfd197c09b8acfeeca712da65d27	2026-10-20	feat: extend FRM save and story contracts
+apps/rpg-godot/scripts/nps/frm_campaign_host_bridge.gd	280b191ad62b83ec64ddc84bd7952d41109cd541	2026-10-23	fix: localize FRM route character names
+apps/rpg-godot/scripts/nps/frm_campaign_host_bridge.gd	6d5f3312aa4e751ae62d0f9cf1c0ba10d3756594	2026-10-23	fix: display only host grounded facts from local NPC responses
+apps/rpg-godot/scripts/nps/frm_campaign_host_bridge.gd	c364f8f47f5acf4935feddc6ba14b50a3d985811	2026-10-23	fix: keep NPC request deadlines active while game is paused
+apps/rpg-godot/scripts/nps/frm_campaign_host_bridge.gd	af5f967d467bb1fe337b76fadd8193e3c7243241	2026-10-23	feat: wire cancellable scoped NPC requests into game UI
+apps/rpg-godot/scripts/nps/frm_campaign_host_bridge.gd	cf8fb8476f66a15ed9c7e8c5c026d7bb7547d2c8	2026-10-23	feat: reuse verified RPG source for R2R integration
+apps/rpg-godot/scripts/frm/frm_world_level.gd	cbd616332e2db50cd3c61516e26d6a2335f948be	2026-10-26	fix: route U4 town return home
+apps/rpg-godot/scripts/frm/frm_world_level.gd	b47999aef10f9b10d0c23d5b163ef4ca565144dd	2026-10-26	fix: hide completed cliff threat interaction
+apps/rpg-godot/scripts/frm/frm_world_level.gd	7e88a845b41cc82776b6e4da75ba6480f09cccec	2026-10-26	feat: mount gated adult Han idle art trial in playable maps
+apps/rpg-godot/scripts/frm/frm_world_level.gd	e9fc0bd7e66326336631aaa06f189cd36195a4d9	2026-10-26	fix: validate practice recovery resource snapshots
+apps/rpg-godot/scripts/frm/frm_world_level.gd	bd7d3f44fe144087f64ff2f8540f2cf2e7692905	2026-10-26	fix: close failed practice recovery sessions

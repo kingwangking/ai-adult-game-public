@@ -1,0 +1,210 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/g08/g08_formula_practice_trial.gd" id="1_trial"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+bg_color = Color(0.0823529, 0.113725, 0.133333, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.294118, 0.470588, 0.478431, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+content_margin_left = 24.0
+content_margin_top = 22.0
+content_margin_right = 24.0
+content_margin_bottom = 22.0
+
+[node name="G08FormulaPracticeTrial" type="CanvasLayer"]
+layer = 20
+script = ExtResource("1_trial")
+
+[node name="Overlay" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Scrim" type="ColorRect" parent="Overlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.0196078, 0.0352941, 0.0431373, 0.78)
+mouse_filter = 0
+
+[node name="Card" type="PanelContainer" parent="Overlay"]
+custom_minimum_size = Vector2(560, 376)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -188.0
+offset_right = 280.0
+offset_bottom = 188.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="Content" type="VBoxContainer" parent="Overlay/Card"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Overlay/Card/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.921569, 0.898039, 0.819608, 1)
+theme_override_font_sizes/font_size = 23
+text = "无名口诀 · 静心练习"
+horizontal_alignment = 1
+
+[node name="SessionLabel" type="Label" parent="Overlay/Card/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.639216, 0.792157, 0.784314, 1)
+theme_override_font_sizes/font_size = 16
+text = "练习 1/4 · 本次 3 拍"
+horizontal_alignment = 1
+
+[node name="StatusLabel" type="Label" parent="Overlay/Card/Content"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.878431, 0.898039, 0.870588, 1)
+theme_override_font_sizes/font_size = 15
+text = "选择节奏：匀息更宽松；缓急短长交替。按 1/2 开始，失误可重试。"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="ChoiceRow" type="HBoxContainer" parent="Overlay/Card/Content"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SteadyButton" type="Button" parent="Overlay/Card/Content/ChoiceRow"]
+custom_minimum_size = Vector2(240, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+text = "1  匀息 · 稳定间隔"
+
+[node name="AlternatingButton" type="Button" parent="Overlay/Card/Content/ChoiceRow"]
+custom_minimum_size = Vector2(240, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+text = "2  缓急 · 短长交替"
+
+[node name="RhythmView" type="VBoxContainer" parent="Overlay/Card/Content"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BeatLabel" type="Label" parent="Overlay/Card/Content/RhythmView"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.760784, 0.847059, 0.827451, 1)
+theme_override_font_sizes/font_size = 15
+text = "看着游标，按 Space 跟上节奏。"
+horizontal_alignment = 1
+
+[node name="BeatIndicators" type="HBoxContainer" parent="Overlay/Card/Content/RhythmView"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 16
+
+[node name="Beat1" type="Label" parent="Overlay/Card/Content/RhythmView/BeatIndicators"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "○"
+
+[node name="Beat2" type="Label" parent="Overlay/Card/Content/RhythmView/BeatIndicators"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "○"
+
+[node name="Beat3" type="Label" parent="Overlay/Card/Content/RhythmView/BeatIndicators"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "○"
+
+[node name="Beat4" type="Label" parent="Overlay/Card/Content/RhythmView/BeatIndicators"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "○"
+
+[node name="Beat5" type="Label" parent="Overlay/Card/Content/RhythmView/BeatIndicators"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "○"
+
+[node name="Beat6" type="Label" parent="Overlay/Card/Content/RhythmView/BeatIndicators"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "○"
+
+[node name="TimingLane" type="Control" parent="Overlay/Card/Content/RhythmView"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Track" type="ColorRect" parent="Overlay/Card/Content/RhythmView/TimingLane"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 3.0
+offset_bottom = -3.0
+color = Color(0.12549, 0.188235, 0.2, 1)
+mouse_filter = 2
+
+[node name="TargetMarker" type="ColorRect" parent="Overlay/Card/Content/RhythmView/TimingLane"]
+offset_left = 270.0
+offset_top = 2.0
+offset_right = 274.0
+offset_bottom = 38.0
+color = Color(0.890196, 0.639216, 0.372549, 1)
+mouse_filter = 2
+
+[node name="Needle" type="ColorRect" parent="Overlay/Card/Content/RhythmView/TimingLane"]
+offset_left = -3.0
+offset_top = 0.0
+offset_right = 3.0
+offset_bottom = 40.0
+color = Color(0.54902, 0.631373, 0.643137, 1)
+mouse_filter = 2
+
+[node name="TapHint" type="Label" parent="Overlay/Card/Content/RhythmView"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.839216, 0.862745, 0.827451, 1)
+theme_override_font_sizes/font_size = 14
+text = "游标接近橙色刻度时按 Space。"
+horizontal_alignment = 1
+
+[node name="RetryButton" type="Button" parent="Overlay/Card/Content"]
+visible = false
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+text = "R 重新练习相同节奏"
+
+[node name="Footer" type="HBoxContainer" parent="Overlay/Card/Content"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="RecordedButton" type="Button" parent="Overlay/Card/Content/Footer"]
+visible = false
+custom_minimum_size = Vector2(230, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Enter 返回练习场"
+
+[node name="CancelButton" type="Button" parent="Overlay/Card/Content/Footer"]
+custom_minimum_size = Vector2(230, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Esc 返回练习场"

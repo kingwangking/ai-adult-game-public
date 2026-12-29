@@ -1,0 +1,68 @@
+source_commit_file_count=790
+source_commit_total_bytes=8868248
+pck_resource_count=939
+pck_resource_total_bytes=11700252
+source_mapping_exact=24
+source_mapping_import_metadata=56
+source_mapping_not_path_mapped=310
+source_mapping_remap=400
+source_unmapped_counts_by_extension:
+  [none]=5
+  .cfg=2
+  .cs=2
+  .depren=1
+  .gd=13
+  .godot=1
+  .md=7
+  .png=1
+  .pot=1
+  .ps1=10
+  .py=2
+  .svg=3
+  .tscn=11
+  .tset=1
+  .uid=249
+  .yml=1
+source_unmapped_license_notice_files:
+  LICENSE	fd41c15b20af20b0120254d9658ae0dc142452fc	1296
+  addons/dialogue_manager/LICENSE	41671396f3920d148a81b93c6866a14982315815	1111
+pck_sensitive_path_name_hits:
+pck_license_notice_path_hits:
+pck_file_counts_by_top_level:
+  .godot=214
+  addons=69
+  components=16
+  content=19
+  default_bus_layout.tres.remap=1
+  dialogues=18
+  entities=66
+  icon.png.import=1
+  icons=5
+  icudt_godot.dat=1
+  items=11
+  local=4
+  particles=2
+  project.binary=1
+  resources=6
+  scenes=75
+  scripts=231
+  shaders=3
+  tests=190
+  tilesets=6
+pck_extension_counts:
+  .remap=400
+  .gdc=243
+  .scn=127
+  .import=56
+  .ctex=39
+  .res=38
+  .tres=15
+  .po=5
+  .json=5
+  .translation=3
+  .gdshader=3
+  .cfg=1
+  .sample=1
+  .bin=1
+  .dat=1
+  .binary=1

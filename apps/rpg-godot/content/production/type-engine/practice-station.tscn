@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/frm/reuse/practice_station.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/frm/reuse/practice_profile.gd" id="2"]
+[sub_resource type="Resource" id="Profile"]
+script = ExtResource("2")
+breath_count = 2
+beat_center = 0.8
+beat_tolerance = 0.25
+beat_timeout = 1.4
+[node name="TechnicalPracticeStation" type="VBoxContainer"]
+offset_left = 40.0
+offset_top = 40.0
+offset_right = 580.0
+offset_bottom = 230.0
+script = ExtResource("1")
+profile = SubResource("Profile")

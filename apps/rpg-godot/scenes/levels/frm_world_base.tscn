@@ -1,0 +1,24 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/Level.tscn" id="1_level"]
+[ext_resource type="Script" path="res://scripts/frm/frm_world_level.gd" id="2_world"]
+[ext_resource type="Script" path="res://scripts/frm/frm_campaign_state.gd" id="3_campaign"]
+[ext_resource type="Script" path="res://scripts/frm/frm_map_art.gd" id="4_art"]
+[ext_resource type="Script" path="res://scripts/frm/frm_shenshou_valley_scenery.gd" id="5_valley_scenery"]
+
+[node name="Level" instance=ExtResource("1_level")]
+script = ExtResource("2_world")
+
+[node name="FRMCampaignState" type="Node" parent="." groups=["save"]]
+script = ExtResource("3_campaign")
+
+[node name="FRMMapArt" type="Node2D" parent="Layers"]
+z_index = -1
+script = ExtResource("4_art")
+
+[node name="FRMShenshouValleyScenery" type="Node2D" parent="Layers"]
+script = ExtResource("5_valley_scenery")
+
+[node name="WorldUIAnchor" type="Node2D" parent="."]
+position = Vector2(0, 0)
+

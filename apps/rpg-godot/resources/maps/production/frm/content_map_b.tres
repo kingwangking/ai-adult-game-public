@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="FRMContentMapProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/frm/reuse/frm_content_map_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+map_id = &"frm_map_content_fixture_b"
+map_title = "内容地图样例 B"
+source_scope = "INTERNAL CONTENT FIXTURE · NOT CANON"
+art_source_map_id = &"frm_map_rural_village"
+world_bounds = Rect2(0, 0, 1024, 576)
+anchors = {
+&"player_entry": Vector2(132, 440),
+&"arrival": Vector2(126, 444),
+&"event": Vector2(294, 374),
+&"message": Vector2(438, 420),
+&"return": Vector2(896, 452)
+}
+collision_rects = {
+&"ContentMap_WallB": Rect2(554, 150, 22, 142),
+&"ContentMap_BlockB": Rect2(700, 300, 52, 30)
+}
+targets = Array[Dictionary]([{
+"id": "event_request_b",
+"label": "提交受控剧情事件请求",
+"anchor_id": &"event",
+"action_id": &"story_event",
+"event_id": "frm_event_first_layer_recovery"
+}, {
+"id": "message_b",
+"label": "查看本地交互反馈",
+"anchor_id": &"message",
+"action_id": &"message",
+"message": "第二份布局数据已由同一地图消费者读取；没有生成新 Canon。"
+}])
+routes = Array[Dictionary]([{
+"id": "return_to_content_a",
+"gate": "content_return_a",
+"label": "沿路返回地图样例 A",
+"anchor_id": &"return",
+"scene_path": "res://content/production/maps/frm/content-map-a.tscn",
+"destination_marker": "ContentMapArrivalA"
+}])
+arrival_marker = &"ContentMapArrivalB"
+arrival_anchor_id = &"arrival"
+objective_copy = "移动至标记，触发受控事件或本地反馈，再沿路返回地图样例 A。"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/performance_definition.gd" id="definition"]
+[ext_resource type="PackedScene" path="res://scenes/nps/play01_family.tscn" id="scene"]
+[ext_resource type="Resource" path="res://resources/performances/paper.tres" id="media"]
+
+[resource]
+script = ExtResource("definition")
+event_id = "frm_event_departure_from_home"
+edition_id = "play01-family-technical-v1"
+contract_version = 1
+approved_scope_ref = "PLAY01/Owner-20261104/old-assets-technical"
+return_policy = "preserve_world"
+stage_ids = Array[String](["opening_family"])
+stages = Array[PackedScene]([ExtResource("scene")])
+media = Array[Resource]([ExtResource("media")])
+fallback_stages = Array[PackedScene]([ExtResource("scene")])

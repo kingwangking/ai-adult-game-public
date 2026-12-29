@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_wang_hufa"
+display_name = "王护法"
+source_chapters = PackedStringArray("CH0002", "CH0003")
+first_available_chapter = 2
+last_available_chapter = 3
+age_certainty = &"range_in_forties"
+age_exact = -1
+age_minimum = 40
+age_maximum = 49
+adult_status = &"confirmed"
+age_evidence_chapter = &"CH0002"
+timepoint_ids = PackedStringArray("frm_t1_admission")
+identity_summary = "A gate escort responsible for the candidate group; the narration describes him as in his forties."
+voice_direction = "Brief and procedural, focused on escort instructions and candidate safety."
+knowledge_scope = "His escort duties and the group's journey; the concealed purpose of the uncle's private meeting is not exposed to Han."
+knowledge_facts = Array[Dictionary]([{"id": &"wang.age_range", "available_at": 2, "source_chapter": &"CH0002", "kind": &"narrated_public_fact", "summary": "书中称我年过四十，但没有说出确切岁数。"}, {"id": &"wang.escort", "available_at": 2, "source_chapter": &"CH0002", "kind": &"personal", "summary": "我负责护送报名参加七玄门入门试炼的孩子们。"}, {"id": &"wang.candidate_trip", "available_at": 3, "source_chapter": &"CH0003", "kind": &"observed", "summary": "我带领一行人从青牛镇出发，经过五日路程抵达彩霞山。"}])
+explore_topics = PackedStringArray("escort", "journey", "departure", "unknown")
+presence_routes = Array[Dictionary]([{"map_id": "frm_map_qingniu_town", "location_id": "wang_hufa", "from_chapter": 2, "through_chapter": 2, "source_chapter": "CH0002", "facing": "left"}])
+dialogue_path = "res://dialogues/frm_wang_hufa.dialogue"
+asset_rights = &"local_internal_unlicensed"

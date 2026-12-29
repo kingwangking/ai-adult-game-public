@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/frm_world_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scripts/frm/frm_gate_cliff_route_gameplay.gd" id="2_route_gameplay"]
+
+[node name="Level" instance=ExtResource("1_base")]
+map_id = "u3_frm_map_caixia_gate_cliff"
+source_chapters = "BOOK-FRM CH0015-CH0021 · 观察者路线（游戏化适配）"
+
+[node name="P1" parent="Entities" index="0"]
+position = Vector2(88, 462)
+
+[node name="GateCliffRouteGameplay" type="Node2D" parent="."]
+script = ExtResource("2_route_gameplay")

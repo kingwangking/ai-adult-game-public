@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/frm_world_base.tscn" id="1_base"]
+
+[node name="Level" instance=ExtResource("1_base")]
+map_id = "u3_frm_map_hidden_pool"
+source_chapters = "BOOK-FRM CH0033-CH0040 · 隐秘会面地点（路径为游戏化适配）"
+
+[node name="P1" parent="Entities" index="0"]
+position = Vector2(85, 460)

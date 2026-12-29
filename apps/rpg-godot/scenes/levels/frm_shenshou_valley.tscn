@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/frm_world_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scripts/frm/frm_formula_practice_feedback.gd" id="2_formula_feedback"]
+[ext_resource type="Script" path="res://scripts/frm/frm_peak_foot_injury_gameplay.gd" id="3_foot_injury"]
+[ext_resource type="Script" path="res://scripts/frm/frm_valley_bottle_route_gameplay.gd" id="4_bottle_route"]
+[ext_resource type="Script" path="res://scripts/frm/frm_shenshou_valley_art_provisional_trial.gd" id="5_art_trial"]
+
+[node name="Level" instance=ExtResource("1_base")]
+map_id = "frm_map_shenshou_valley"
+source_chapters = "BOOK-FRM CH0005-CH0009 · 神手谷"
+
+[node name="P1" parent="Entities" index="0"]
+position = Vector2(84, 455)
+
+[node name="FormulaPracticeFeedback" type="CanvasLayer" parent="."]
+script = ExtResource("2_formula_feedback")
+
+[node name="PeakFootInjuryGameplay" type="Node" parent="."]
+script = ExtResource("3_foot_injury")
+
+[node name="ValleyBottleRouteGameplay" type="Node2D" parent="."]
+script = ExtResource("4_bottle_route")
+
+[node name="ArtProvisionalInternalDebugTrial" type="CanvasLayer" parent="."]
+layer = 100
+script = ExtResource("5_art_trial")
+

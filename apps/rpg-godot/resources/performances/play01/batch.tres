@@ -1,0 +1,10 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/content/production_batch.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/performances/presentation-routes.tres" id="2"]
+[resource]
+script = ExtResource("1")
+batch_id = "play01_old_asset_consumer"
+source_scope = "PLAY01 / Owner 2026-11-04 / OLD ASSETS TECHNICAL / NOT ART ACCEPTANCE"
+roots = Array[String](["res://scenes/menus/play01_start_screen.tscn", "res://scenes/nps/play01_entry.tscn", "res://resources/performances/play01/family-technical.tres", "res://resources/performances/play01/family-replacement.tres"])
+entry_scenes = Array[String](["res://scenes/menus/play01_start_screen.tscn"])
+route_registry = ExtResource("2")

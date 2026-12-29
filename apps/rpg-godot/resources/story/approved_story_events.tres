@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/story_event_definitions.gd" id="definitions"]
+
+[resource]
+script = ExtResource("definitions")
+story_flags = Dictionary[String, String]({
+"frm_event_departure_from_home": "frm.story.departure.completed",
+"frm_event_qixuan_admission_trial": "frm.story.qixuan_named_disciple.placed",
+"frm_event_formula_assessment": "frm.story.formula_assessment.completed",
+"frm_event_first_layer_recovery": "frm.story.first_layer_recovery.completed",
+"frm_event_mysterious_bottle_sealed": "frm.story.mysterious_bottle.sealed_observed",
+"frm_event_mysterious_bottle_green_liquid": "frm.story.mysterious_bottle.green_drop_observed",
+"frm_event_li_stream_aid": "frm.story.li_stream_aid.completed",
+"frm_event_mo_transfer_aftermath": "frm.story.mo_transfer.aftermath_observed",
+"frm_event_li_chang_treatment": "frm.story.li_chang_treatment.completed",
+"frm_event_wind_art_training": "frm.story.wind_art_training.completed",
+"frm_event_caixia_raid": "frm.story.caixia_raid.completed",
+"frm_event_frm_return_home": "frm.story.frm_return_home.completed"
+})

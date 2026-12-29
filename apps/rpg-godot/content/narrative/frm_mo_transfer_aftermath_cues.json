@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "story_id": "frm.mo_transfer_aftermath",
+  "revision": "internal-cue-pass-1",
+  "asset_rights": "local_internal_unlicensed",
+  "visual_asset_rights": "local_internal_unlicensed",
+  "audio_asset_rights": "local_internal_unlicensed",
+  "novel_adaptation_rights": "internal_rnd_only_not_cleared_for_distribution",
+  "internal_asset_note": "Code-drawn abstract vector shapes and a code-synthesized non-diegetic score only; no third-party image or audio files.",
+  "external_asset_refs": [],
+  "events": [
+    {
+      "key": "aftermath",
+      "event_id": "frm_event_mo_transfer_aftermath",
+      "source_chapters": ["CH0051", "CH0052", "CH0053", "CH0054", "CH0055", "CH0056", "CH0057"],
+      "source_refs": [
+        "BOOK-FRM/02_chapters/CH0051.txt",
+        "BOOK-FRM/02_chapters/CH0052.txt",
+        "BOOK-FRM/02_chapters/CH0053.txt",
+        "BOOK-FRM/02_chapters/CH0054.txt",
+        "BOOK-FRM/02_chapters/CH0055.txt",
+        "BOOK-FRM/02_chapters/CH0056.txt",
+        "BOOK-FRM/02_chapters/CH0057.txt"
+      ],
+      "media": ["text", "image", "music", "motion"],
+      "outcome": "stage_only_presentation_result",
+      "host_effects": [],
+      "host_resolution_policy": "not_defined_by_this_stage_package",
+      "fallback": "embedded_text_and_vector_illustration; optional_procedural_score_can_be_silent",
+      "beats": [
+        {
+          "beat_id": "frm_mo_transfer_han_survives",
+          "cue_id": "frm_mo_transfer_han_own_body",
+          "inspection_cue_id": "frm_mo_transfer_han_fact_reviewed",
+          "title": "CH0057｜韩立醒来",
+          "body": "韩立存活。醒来后，他仍在自己的身体里。",
+          "detail": "韩立存活，并仍在自己的身体里。",
+          "visual": "han_awake",
+          "motion": "slow_resettling_ring",
+          "audio": "original_non_diegetic_score"
+        },
+        {
+          "beat_id": "frm_mo_transfer_mo_dead",
+          "cue_id": "frm_mo_transfer_mo_dead",
+          "inspection_cue_id": "frm_mo_transfer_mo_fact_reviewed",
+          "title": "CH0057｜墨大夫已死",
+          "body": "墨大夫已死。",
+          "detail": "墨大夫已死。",
+          "visual": "mo_dead",
+          "motion": "still_dim_shape",
+          "audio": "original_non_diegetic_score"
+        },
+        {
+          "beat_id": "frm_mo_transfer_yu_escapes_weakened",
+          "cue_id": "frm_mo_transfer_yu_escapes_weakened",
+          "inspection_cue_id": "frm_mo_transfer_yu_fact_reviewed",
+          "title": "CH0057｜余子童逃离",
+          "body": "余子童逃离，离开时已明显衰弱。",
+          "detail": "余子童逃离，离开时已明显衰弱。",
+          "visual": "yu_escapes",
+          "motion": "fading_outward_light",
+          "audio": "original_non_diegetic_score"
+        }
+      ]
+    }
+  ]
+}

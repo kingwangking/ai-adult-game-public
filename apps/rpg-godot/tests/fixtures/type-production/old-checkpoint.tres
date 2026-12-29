@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="SaveFileManager" format=3]
+
+[ext_resource type="Script" path="res://scripts/data_game.gd" id="1_smvd8"]
+[ext_resource type="Script" path="res://entities/player/data_player.gd" id="2_1cqxp"]
+[ext_resource type="Script" path="res://scripts/SaveFileManager.gd" id="3_1demo"]
+
+[sub_resource type="Resource" id="Resource_kd6n8"]
+script = ExtResource("1_smvd8")
+level = "res://scenes/levels/frm_han_village.tscn"
+
+[resource]
+script = ExtResource("3_1demo")
+game_data = SubResource("Resource_kd6n8")
+nps_activations = {
+"frm_event_formula_assessment": {
+"allowed_effects": {},
+"business_plan": {
+"story_flag": "frm.story.formula_assessment.completed"
+},
+"checkpoints": {},
+"contract_scope": "authored_story",
+"contract_version": 1,
+"event_id": "frm_event_formula_assessment",
+"mandatory": [],
+"outcome": {},
+"skip_policy": "skip_and_resolve",
+"status": "pending",
+"version": 1
+}
+}
+nps_presentations = {
+"frm_event_formula_assessment": {
+"checkpoint": {
+"cue_id": "formula_assessment_han",
+"event_id": "frm_event_formula_assessment",
+"local_elapsed": 0.0,
+"version": 1
+},
+"contract_version": 1,
+"edition_id": "assessment-technical-v1",
+"stage_id": "assessment"
+}
+}

@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="NPSPresentationRouteRegistry" load_steps=18 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/presentation_route_registry.gd" id="registry"]
+[ext_resource type="Script" path="res://scripts/nps/presentation_route.gd" id="route"]
+[ext_resource type="Script" path="res://scripts/nps/presentation_route_world_scene.gd" id="world_scene"]
+
+[sub_resource type="Resource" id="OpeningHomeVariant"]
+script = ExtResource("world_scene")
+world_scene_path = "res://scenes/levels/frm_opening_home.tscn"
+scene_path = "res://scenes/nps/frm_opening_family.tscn"
+technical_edition_path = "res://resources/performances/opening-family-technical.tres"
+replacement_edition_path = "res://resources/performances/opening-family-replacement.tres"
+
+[sub_resource type="Resource" id="Play01HomeVariant"]
+script = ExtResource("world_scene")
+world_scene_path = "res://scenes/levels/play01_home.tscn"
+scene_path = "res://scenes/nps/play01_family.tscn"
+technical_edition_path = "res://resources/performances/play01/family-technical.tres"
+replacement_edition_path = "res://resources/performances/play01/family-replacement.tres"
+
+[sub_resource type="Resource" id="DepartureRoute"]
+script = ExtResource("route")
+event_id = "frm_event_departure_from_home"
+map_id = "frm_map_rural_village"
+default_scene_path = "res://scenes/nps/frm_departure_from_home.tscn"
+technical_edition_path = "res://resources/performances/departure-technical.tres"
+replacement_edition_path = "res://resources/performances/departure-replacement.tres"
+journal_title = "离开村庄"
+journal_source = "CH0001–CH0002 · 韩家村与青牛镇"
+journal_button_name = "ReplayDepartureButton"
+world_scene_variants = Array[ExtResource("world_scene")]( [SubResource("OpeningHomeVariant"), SubResource("Play01HomeVariant")] )
+
+[sub_resource type="Resource" id="AdmissionRoute"]
+script = ExtResource("route")
+event_id = "frm_event_qixuan_admission_trial"
+map_id = "frm_map_caixia_intake_route"
+default_scene_path = "res://scenes/nps/frm_qixuan_admission_trial.tscn"
+journal_title = "七玄门入门考核"
+journal_source = "CH0003–CH0005 · 彩霞山入门试路"
+journal_button_name = "ReplayAdmissionButton"
+
+[sub_resource type="Resource" id="AssessmentRoute"]
+script = ExtResource("route")
+event_id = "frm_event_formula_assessment"
+map_id = "frm_map_shenshou_valley"
+default_scene_path = "res://scenes/nps/frm_formula_assessment.tscn"
+technical_edition_path = "res://resources/performances/assessment-technical.tres"
+replacement_edition_path = "res://resources/performances/assessment-replacement.tres"
+journal_title = "墨大夫考校"
+journal_source = "CH0008 · 两人的修习结果"
+journal_button_name = "ReplayFormulaAssessmentButton"
+
+[sub_resource type="Resource" id="FirstLayerRecoveryRoute"]
+script = ExtResource("route")
+event_id = "frm_event_first_layer_recovery"
+map_id = "frm_map_shenshou_valley"
+default_scene_path = "res://scenes/nps/frm_first_layer_recovery.tscn"
+technical_edition_path = "res://resources/performances/first-layer-recovery-technical.tres"
+replacement_edition_path = "res://resources/performances/first-layer-recovery-replacement.tres"
+journal_title = "初入第一层"
+journal_source = "CH0009 · 冲关与休养"
+journal_button_name = "ReplayFirstLayerRecoveryButton"
+
+[sub_resource type="Resource" id="BottleSealedRoute"]
+script = ExtResource("route")
+event_id = "frm_event_mysterious_bottle_sealed"
+map_id = "frm_map_shenshou_valley"
+default_scene_path = "res://scenes/nps/frm_mysterious_bottle_sealed.tscn"
+journal_title = "发现无名小瓶"
+journal_source = "CH0011–CH0012 · 小瓶仍然密封"
+journal_button_name = "ReplayBottleSealedButton"
+
+[sub_resource type="Resource" id="BottleGreenLiquidRoute"]
+script = ExtResource("route")
+event_id = "frm_event_mysterious_bottle_green_liquid"
+map_id = "frm_map_shenshou_valley"
+default_scene_path = "res://scenes/nps/frm_mysterious_bottle_green_liquid.tscn"
+journal_title = "瓶中初见绿液"
+journal_source = "CH0013–CH0014 · 夜间白光与瓶中绿液"
+journal_button_name = "ReplayBottleGreenLiquidButton"
+
+[sub_resource type="Resource" id="LiStreamAidRoute"]
+script = ExtResource("route")
+event_id = "frm_event_li_stream_aid"
+map_id = "u3_frm_map_caixia_gate_cliff"
+default_scene_path = "res://scenes/nps/frm_li_stream_aid.tscn"
+journal_title = "溪边救治厉飞雨"
+journal_source = "CH0020–CH0021 · 溪边救治与固定结果"
+journal_button_name = "ReplayLiStreamAidButton"
+
+[sub_resource type="Resource" id="MoTransferAftermathRoute"]
+script = ExtResource("route")
+event_id = "frm_event_mo_transfer_aftermath"
+map_id = "u3_frm_map_mo_ritual_room"
+default_scene_path = "res://scenes/nps/frm_mo_transfer_aftermath.tscn"
+journal_title = "墨大夫变故之后"
+journal_source = "CH0051–CH0057 · 变故后的固定事实"
+journal_button_name = "ReplayMoTransferAftermathButton"
+
+[sub_resource type="Resource" id="LiChangTreatmentRoute"]
+script = ExtResource("route")
+event_id = "frm_event_li_chang_treatment"
+map_id = "u3_frm_map_li_chang_courtyard"
+default_scene_path = "res://scenes/nps/frm_li_chang_treatment.tscn"
+journal_title = "李长老救治"
+journal_source = "CH0070–CH0073 · 家属同意、余毒与固定疗效"
+journal_button_name = "ReplayLiChangTreatmentButton"
+
+[sub_resource type="Resource" id="WindArtTrainingRoute"]
+script = ExtResource("route")
+event_id = "frm_event_wind_art_training"
+map_id = "frm_map_shenshou_valley"
+default_scene_path = "res://scenes/nps/frm_wind_art_training.tscn"
+journal_title = "十八岁与术法训练"
+journal_source = "CH0074–CH0075 · 第八层与术法边界"
+journal_button_name = "ReplayWindArtTrainingButton"
+
+[sub_resource type="Resource" id="CaixiaRaidRoute"]
+script = ExtResource("route")
+event_id = "frm_event_caixia_raid"
+map_id = "u3_frm_map_caixia_gate_cliff"
+default_scene_path = "res://scenes/nps/frm_caixia_raid.tscn"
+journal_title = "夜探七玄门"
+journal_source = "CH0076–CH0095 · 机关与固定结果战局"
+journal_button_name = "ReplayCaixiaRaidButton"
+
+[sub_resource type="Resource" id="ReturnHomeRoute"]
+script = ExtResource("route")
+event_id = "frm_event_frm_return_home"
+map_id = "frm_map_rural_village"
+default_scene_path = "res://scenes/nps/frm_return_home.tscn"
+journal_title = "离山与返乡"
+journal_source = "CH0096–CH0099 · 离别与历史性回顾"
+journal_button_name = "ReplayReturnHomeButton"
+
+[resource]
+script = ExtResource("registry")
+routes = Array[ExtResource("route")]( [SubResource("DepartureRoute"), SubResource("AdmissionRoute"), SubResource("AssessmentRoute"), SubResource("FirstLayerRecoveryRoute"), SubResource("BottleSealedRoute"), SubResource("BottleGreenLiquidRoute"), SubResource("LiStreamAidRoute"), SubResource("MoTransferAftermathRoute"), SubResource("LiChangTreatmentRoute"), SubResource("WindArtTrainingRoute"), SubResource("CaixiaRaidRoute"), SubResource("ReturnHomeRoute")] )

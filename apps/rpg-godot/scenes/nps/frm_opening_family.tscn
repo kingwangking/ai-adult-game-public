@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/prototypes/opening_departure_preview.tscn" id="1_stage"]
+
+[node name="OpeningFamily" instance=ExtResource("1_stage")]
+standalone_preview = false

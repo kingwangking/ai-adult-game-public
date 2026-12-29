@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3]
+; GAMEPLAY_ADAPTATION: optional non-canonical two-stage practice objective and spawn spacing.
+
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_practice_encounter.gd" id="1"]
+[ext_resource type="PackedScene" path="res://entities/enemies/g08/g08_practice_rusher.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://entities/enemies/g08/g08_practice_skirmisher.tscn" id="3"]
+
+[node name="G08OptionalPracticeEncounter" type="Node2D" node_paths=PackedStringArray("player_spawn", "enemies")]
+script = ExtResource("1")
+encounter_id = &"g08_optional_practice"
+priority_target_id = &"practice_rusher"
+priority_target_name = "近战冲阵者"
+counter_goal_required = true
+follow_up_pressure_after_priority_counter = true
+follow_up_target_id = &"practice_skirmisher"
+follow_up_target_name = "远程牵制者"
+player_spawn = NodePath("PlayerSpawn")
+enemies = [NodePath("PracticeRusher"), NodePath("PracticeSkirmisher")]
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]
+position = Vector2(0, 0)
+
+[node name="PracticeRusher" parent="." instance=ExtResource("2")]
+position = Vector2(-28, -14)
+
+[node name="PracticeSkirmisher" parent="." instance=ExtResource("3")]
+position = Vector2(56, -14)
+varied_ranged_patterns = true

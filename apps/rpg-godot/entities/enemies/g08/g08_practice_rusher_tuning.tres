@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="G08EnemyTuning" load_steps=2 format=3]
+; GAMEPLAY_ADAPTATION: optional melee-practice tuning; no story-source numeric claims.
+
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_enemy_tuning.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+archetype_id = &"practice_rusher"
+attack_style = "melee"
+attack_pattern = "sweep"
+requires_line_of_sight = true
+sensing_range = 176.0
+home_leash_range = 240.0
+attack_range = 42.0
+keep_distance = 0.0
+movement_speed = 86.0
+windup_seconds = 1.25
+combo_followup_enabled = true
+combo_followup_gap_seconds = 0.42
+combo_followup_windup_seconds = 0.65
+melee_active_seconds = 0.14
+recovery_seconds = 0.65
+stagger_seconds = 0.16
+hitbox_offset = 18.0
+counter_window_seconds = 1.25

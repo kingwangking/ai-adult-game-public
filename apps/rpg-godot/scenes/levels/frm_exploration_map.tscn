@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/frm/frm_exploration_map.gd" id="1_exploration"]
+[ext_resource type="PackedScene" path="res://scenes/ui/frm_exploration_legend.tscn" id="2_legend"]
+
+[node name="FRMExplorationMap" type="Node2D"]
+script = ExtResource("1_exploration")
+
+[node name="ExplorationLegend" parent="." instance=ExtResource("2_legend")]

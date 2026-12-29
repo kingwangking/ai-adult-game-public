@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_yue_tangzhu"
+display_name = "岳堂主"
+source_chapters = PackedStringArray("CH0003", "CH0004", "CH0005")
+first_available_chapter = 3
+last_available_chapter = 5
+age_certainty = &"numeric_unknown"
+age_exact = -1
+age_minimum = -1
+age_maximum = -1
+adult_status = &"unknown"
+age_evidence_chapter = &"CH0003"
+timepoint_ids = PackedStringArray("frm_t1_admission")
+identity_summary = "The older intake overseer who administers the Caixia Mountain challenge and states the placements."
+voice_direction = "Formal and outcome-focused; only the stated test rules and placements are treated as knowledge."
+knowledge_scope = "The challenge and announced placements; exact age and unstated private evaluation criteria remain unknown."
+knowledge_facts = Array[Dictionary]([{"id": &"yue.challenge", "available_at": 4, "source_chapter": &"CH0004", "kind": &"personal", "summary": "我主持竹坡、碎岩和绳索攀行等试路环节，并宣布午时收队的时限。"}, {"id": &"yue.placements", "available_at": 5, "source_chapter": &"CH0005", "kind": &"personal", "summary": "七人正式通过考校；吴岩获得另行安排，韩立和张铁则被留下作记名弟子。"}])
+explore_topics = PackedStringArray("challenge", "placements", "unknown")
+presence_routes = Array[Dictionary]([{"map_id": "frm_map_caixia_intake_route", "location_id": "gate_briefing", "from_chapter": 3, "through_chapter": 3, "source_chapter": "CH0003", "facing": "down"}, {"map_id": "frm_map_caixia_intake_route", "location_id": "noon_cutoff", "from_chapter": 5, "through_chapter": 5, "source_chapter": "CH0005", "facing": "left"}])
+dialogue_path = "res://dialogues/frm_yue_tangzhu.dialogue"
+asset_rights = &"local_internal_unlicensed"

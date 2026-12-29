@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="FRMOpeningMapSpace" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/frm/frm_opening_map_space.gd" id="1_space"]
+[ext_resource type="Resource" path="res://resources/art_bindings/home-yard-source.tres" id="2_yard"]
+[ext_resource type="Resource" path="res://resources/art_bindings/home-idle-source.tres" id="3_idle"]
+[ext_resource type="Resource" path="res://resources/art_bindings/home-walk-frames.tres" id="4_walk"]
+
+[resource]
+script = ExtResource("1_space")
+surface_sources = {&"yard_surface": ExtResource("2_yard")}
+actor_sources = {&"hanli": ExtResource("3_idle")}
+actor_frames = {&"hanli_walk": ExtResource("4_walk")}
+map_id = &"frm_map_rural_village"
+world_bounds = Rect2(0, 0, 1024, 576)
+anchors = {
+&"player_start": Vector2(314, 432),
+&"firewood": Vector2(352, 97.6),
+&"enter_home": Vector2(579.2, 232),
+&"leave_home": Vector2(579.2, 270.4)
+}
+collision_rects = {
+&"OpeningHomeBackWall": Rect2(412.8, 9.8, 342.4, 16),
+&"OpeningHomeLeftWall": Rect2(405.8, 12.8, 18, 232),
+&"OpeningHomeRightWall": Rect2(744.2, 12.8, 18, 232),
+&"OpeningHomeFrontLeft": Rect2(412.8, 231.8, 131.2, 18),
+&"OpeningHomeFrontRight": Rect2(614.4, 231.8, 140.8, 18),
+&"OpeningHomeFirewood": Rect2(302.4, 64, 99.2, 67.2)
+}
+art_surface_rects = {
+&"yard_surface": Rect2(0, 0, 1024, 576)
+}
+art_surface_z_indices = {
+&"yard_surface": 0
+}
+actor_art_fits = {
+&"hanli": {
+"alpha_bounds": Rect2(233, 149, 567, 1110),
+"display_height": 48.0,
+"foot_pivot": Vector2(516, 1257)
+}
+}

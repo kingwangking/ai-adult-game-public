@@ -1,0 +1,76 @@
+[gd_resource type="Resource" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/performance_score.gd" id="score_script"]
+
+[ext_resource type="PackedScene" path="res://resources/performances/compositions/assessment.tscn" id="composition"]
+[ext_resource type="Script" path="res://scripts/nps/reuse/stage_text_bindings.gd" id="text"]
+[sub_resource type="Resource" id="text_bindings"]
+script = ExtResource("text")
+entries = {"formula_assessment_zhang_body": {"source_sha256": "f00aa0540e8c5c4ec58a783e06b6677ed6241a969efa46b6a599919e2a4341f6"}, "formula_assessment_han_body": {"source_sha256": "82d364e654900c9864424e3a4762ec2acd1196a06559cbc3b40f07f0ee3cd8ac"}, "formula_assessment_wrist_sensation_body": {"source_sha256": "d9f194894f7ffa6372f463d9006584d01f200b98155eb8da5c9ed4fe176168a0"}, "formula_assessment_han_placed_body": {"source_sha256": "96c10d0595d070aacc18060059105235e278d40ed2cbd0582141dd616d41aa84"}, "formula_assessment_han_unease_body": {"source_sha256": "fcd36d0c7c37638546fdadd9e9c28d7007d5e366090a6bd65d48b96ee454c8a0"}, "formula_assessment_zhang_path_body": {"source_sha256": "bc1f7e8d57b8edad16ac4a9127568609a2eea59de75cd9c00fef50f4e06a5545"}}
+
+
+[resource]
+script = ExtResource("score_script")
+contract_version = 1
+composition_scene = ExtResource("composition")
+text_bindings = SubResource("text_bindings")
+event_id = "frm_event_formula_assessment"
+map_id = "frm_map_shenshou_valley"
+return_label = "回到神手谷"
+composition = "examination_hall"
+beats = Array[Dictionary]([
+	{
+		"title": "张铁的结果",
+		"speaker": "张铁",
+		"body": "我照着练了半年，可口诀一点反应也没有。",
+		"text_id": "formula_assessment_zhang_body", "cue": "formula_assessment_zhang",
+		"visual": "zhang_result",
+		"focus_x": 390.0,
+		"zoom": 1.015
+	},
+	{
+		"title": "韩立再试",
+		"speaker": "墨大夫",
+		"body": "韩立，把手伸来。再运行一遍给我看。",
+		"text_id": "formula_assessment_han_body", "cue": "formula_assessment_han",
+		"visual": "han_exam",
+		"focus_x": 352.0,
+		"zoom": 1.025
+	},
+	{
+		"title": "冰凉的指尖",
+		"speaker": "韩立（心声）",
+		"body": "他的手又冷又硬，抓得脉门微痛。体内那股细流却自己转了起来，痛意随之散去。",
+		"text_id": "formula_assessment_wrist_sensation_body", "cue": "formula_assessment_wrist_sensation",
+		"visual": "han_exam",
+		"focus_x": 390.0,
+		"zoom": 1.04
+	},
+	{
+		"title": "意外的欣喜",
+		"speaker": "墨大夫",
+		"body": "再运转一遍，慢些……就是这样！很好，往后仍要勤练。你可以做我的亲传弟子了。",
+		"text_id": "formula_assessment_han_placed_body", "cue": "formula_assessment_han_placed",
+		"visual": "han_result",
+		"focus_x": 342.0,
+		"zoom": 1.04
+	},
+	{
+		"title": "难懂的目光",
+		"speaker": "韩立（心声）",
+		"body": "他方才抓着我的肩膀大笑，见我害怕才松手。虽然过了考核，那种热切的目光却让我不自在。",
+		"text_id": "formula_assessment_han_unease_body", "cue": "formula_assessment_han_unease",
+		"visual": "han_result",
+		"focus_x": 320.0,
+		"zoom": 1.05
+	},
+	{
+		"title": "张铁另有功法",
+		"speaker": "墨大夫 → 张铁",
+		"body": "我另授你一门功夫，可愿跟我学？张铁点头应下。",
+		"text_id": "formula_assessment_zhang_path_body", "cue": "formula_assessment_zhang_path",
+		"visual": "split_paths",
+		"focus_x": 414.0,
+		"zoom": 1.025
+	}
+])

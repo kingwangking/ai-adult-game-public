@@ -1,0 +1,6 @@
+"path"	"bytes"	"compressed_bytes"	"sha256"
+"Bootstrap-Playable-v0-Manifest.json"	"1204"	"676"	"53febeec44b4614341fdabaefbc7941a591da017fdd7d6f9477c7002eb0a1140"
+"Bootstrap-Playable-v0.console.exe"	"50176"	"24202"	"dc8bfc5f745ccae66462e0e3109d91ea5a75409e37c7817cdc9b209c9e8910eb"
+"Bootstrap-Playable-v0.exe"	"114831280"	"42101376"	"c6f2f283f9256735240c6dd82a30e21df3e348cdd8e346e93f24d2561aa5cf6f"
+"README.txt"	"637"	"391"	"fac83305f2c5a15dd4e4dd5bea9fcd7bee76956fc714f5cfd969c05c8f92d472"
+"Start-Internal-Playtest.cmd"	"665"	"259"	"0fc99e3e39ff7d276163d316d2fe1b2f7e842a0800988d541bd11d96d73987a1"

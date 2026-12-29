@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_mo_dafu"
+display_name = "墨大夫"
+source_chapters = PackedStringArray("CH0005", "CH0006", "CH0007", "CH0008", "CH0009", "CH0010", "CH0011", "CH0012", "CH0013", "CH0014", "CH0015", "CH0028", "CH0029", "CH0030", "CH0031", "CH0032", "CH0033", "CH0034", "CH0035", "CH0036", "CH0037", "CH0038", "CH0039", "CH0040", "CH0041", "CH0042", "CH0043", "CH0044", "CH0045", "CH0046", "CH0047", "CH0048", "CH0049", "CH0050", "CH0051", "CH0052", "CH0053", "CH0054", "CH0055", "CH0056", "CH0057")
+first_available_chapter = 5
+last_available_chapter = 56
+unavailable_chapters = PackedInt32Array(16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27)
+availability_windows = Array[Dictionary]([{"from_chapter": 5, "through_chapter": 15}, {"from_chapter": 28, "through_chapter": 32}, {"from_chapter": 44, "through_chapter": 56}])
+age_certainty = &"self_reported_exact_at_ch0030"
+age_exact = 37
+age_minimum = -1
+age_maximum = -1
+adult_status = &"confirmed"
+age_evidence_chapter = &"CH0030"
+age_timepoints = Array[Dictionary]([{"from_chapter": 30, "through_chapter": 30, "age": 37, "certainty": &"self_reported", "source_chapter": &"CH0030"}])
+timepoint_ids = PackedStringArray("frm_t1_admission", "frm_t2_shenshou_training", "frm_t3_four_years_later", "frm_t4_medicine_trip", "frm_t5_return", "frm_t3_mo_return_confession", "frm_t7_coercion", "frm_t8_confrontation", "frm_t9_ritual", "frm_t9_ritual_death")
+identity_summary = "A physician at Seven Xuan Gate who selects Han Li and Zhang Tie for medicine work. He appears much older than his self-reported age of thirty-seven. At CH0030 he gives Han a partial explanation; his body-transfer goal surfaces during the later ritual."
+voice_direction = "Clipped and clinical; gives instructions and observed limits without explaining undisclosed motives."
+knowledge_scope = "Own actions and disclosures are timepoint-bounded. His stated reason for selecting Han appears at CH0030; the body-transfer goal is disclosed only at CH0055–CH0057. The identity of his covered companion remains unknown to Han until Yu identifies himself."
+knowledge_facts = Array[Dictionary]([
+	{"id": &"mo.selection", "available_at": 5, "source_chapter": &"CH0005", "kind": &"personal", "summary": "我选中韩立和张铁到神手谷采药、学医。"},
+	{"id": &"mo.early_instruction", "available_at": 6, "source_chapter": &"CH0006", "kind": &"personal", "summary": "我准许他们跟其他师傅学基础功课，但没有亲自教他们武艺。"},
+	{"id": &"mo.formula_lessons", "available_at": 6, "source_chapter": &"CH0006", "kind": &"personal", "summary": "约一个月后，我把两个孩子分开，开始传授一套没有名字的口诀。"},
+	{"id": &"mo.han_exam", "available_at": 8, "source_chapter": &"CH0008", "kind": &"personal", "summary": "考校时韩立的口诀练习有了一点反应，随后成为我的正式弟子。"},
+	{"id": &"mo.han_progress", "available_at": 9, "source_chapter": &"CH0009", "kind": &"observed", "summary": "在我的指点和医药帮助下，韩立练到了无名口诀的第一层。"},
+	{"id": &"mo.weapon_restriction", "available_at": 10, "source_chapter": &"CH0010", "kind": &"personal", "summary": "我不准韩立跟其他师傅学兵器，也不许他另拜师门。"},
+	{"id": &"mo.han_plateau", "available_at": 15, "source_chapter": &"CH0015", "kind": &"observed", "summary": "韩立告诉我，他已有约一年没有在口诀上进步。"},
+	{"id": &"mo.medicine_trip", "available_at": 15, "source_chapter": &"CH0015", "kind": &"personal", "summary": "我离开七玄门去寻找药材，让韩立留在谷里继续修炼。"},
+	{"id": &"mo.returned_ill", "available_at": 28, "source_chapter": &"CH0028", "kind": &"observed", "summary": "我回到神手谷时病情已很重，身边带着一名全身遮蔽的同行者。"},
+	{"id": &"mo.age", "available_at": 30, "source_chapter": &"CH0030", "kind": &"self_report", "summary": "我告诉韩立，我今年三十七岁；外表远比实际年龄苍老。"},
+	{"id": &"mo.ghost_hand_history", "available_at": 30, "source_chapter": &"CH0030", "kind": &"self_report", "summary": "我说自己曾在越国岚州以“鬼手”之名闯荡，后来遭亲信暗算，离开原来的家人与基业求医。"},
+	{"id": &"mo.book_method", "available_at": 30, "source_chapter": &"CH0030", "kind": &"self_report", "summary": "我说自己得到一本奇书并依其方法恢复功力，却因此快速衰老，必须靠秘药延缓恶化。"},
+	{"id": &"mo.han_target", "available_at": 30, "source_chapter": &"CH0030", "kind": &"self_report", "summary": "我说韩立能修炼口诀，并称需要他达到第四层后助我恢复精元；这是我向韩立所作的解释。"},
+	{"id": &"mo.children_tested", "available_at": 30, "source_chapter": &"CH0030", "kind": &"self_report", "summary": "我声称此前找过数百名孩子，都无法修炼这套口诀。"},
+	{"id": &"mo.recent_enemy", "available_at": 30, "source_chapter": &"CH0030", "kind": &"self_report", "summary": "我说这次外出遇到了旧仇，虽杀死对方，自己也损耗了大量剩余精力，估计至多还能支撑一年。"},
+	{"id": &"mo.capsule_coercion", "available_at": 31, "source_chapter": &"CH0031", "kind": &"observed", "summary": "我逼韩立服下一枚延时发作的药，并以他家人的安危迫使他继续修炼。"},
+	{"id": &"mo.antidote_claim", "available_at": 32, "source_chapter": &"CH0032", "kind": &"self_report", "summary": "我把手中的药说成可解百毒的解药，让韩立安心服下。"},
+	{"id": &"mo.delivered_antidote_claim", "available_at": 44, "source_chapter": &"CH0044", "kind": &"self_report", "summary": "我在交手前把另一枚药丸交给韩立，称它能解开先前的威胁。"},
+	{"id": &"mo.silver_hand", "available_at": 50, "source_chapter": &"CH0045-CH0050", "kind": &"observed", "summary": "交手中我展露了银手功；韩立仍无法正面胜过我，但他的暗器留下了带毒的擦伤威胁。"},
+	{"id": &"mo.body_transfer_revealed", "available_at": 55, "source_chapter": &"CH0055-CH0057", "kind": &"self_report", "summary": "仪式开始时我向韩立表明，真正目的在于夺取他的身体；此前的说辞没有说明全部计划。"}
+])
+explore_topics = PackedStringArray("medicine", "instruction", "formula", "limits", "unknown", "capsule", "antidote", "confrontation", "transfer", "herb_gathering", "formal_exam")
+presence_routes = Array[Dictionary]([{"map_id": "frm_map_shenshou_valley", "location_id": "mo_intro", "from_chapter": 5, "through_chapter": 5, "source_chapter": "CH0005", "facing": "down"}, {"map_id": "frm_map_shenshou_valley", "location_id": "medicine_study", "from_chapter": 6, "through_chapter": 6, "source_chapter": "CH0006", "facing": "down"}, {"map_id": "frm_map_shenshou_valley", "location_id": "formula_instruction", "from_chapter": 6, "through_chapter": 6, "source_chapter": "CH0006", "facing": "down"}, {"map_id": "frm_map_shenshou_valley", "location_id": "after_exam_state", "from_chapter": 8, "through_chapter": 8, "source_chapter": "CH0008", "facing": "down"}, {"map_id": "frm_map_shenshou_valley", "location_id": "formula_exam", "from_chapter": 8, "through_chapter": 8, "source_chapter": "CH0008", "facing": "down"}, {"map_id": "frm_map_shenshou_valley", "location_id": "first_layer", "from_chapter": 9, "through_chapter": 9, "source_chapter": "CH0009", "facing": "down"}, {"map_id": "frm_map_red_water_peak", "location_id": "ask_weapon_lessons", "from_chapter": 10, "through_chapter": 10, "source_chapter": "CH0010", "facing": "down"}, {"map_id": "frm_map_shenshou_valley", "location_id": "mo_confession", "from_chapter": 30, "through_chapter": 30, "source_chapter": "CH0030", "facing": "down"}])
+world_reactions = Array[Dictionary]([{"activity_id": &"herb_delivery", "map_id": "frm_map_shenshou_valley", "location_id": "medicine_study", "from_chapter": 6, "through_chapter": 6, "topic_id": &"herb_gathering", "text": "药草我看过了。先记住辨认方法，别凭空叫出品名。", "repeat_text": "先把药草分开放好，再按特征辨认。", "presentation_gesture": &"nod"}, {"activity_id": &"practice", "map_id": "frm_map_shenshou_valley", "location_id": "formula_instruction", "from_chapter": 6, "through_chapter": 6, "topic_id": &"formula", "text": "站稳，再练口诀。", "repeat_text": "再练一遍。", "presentation_gesture": &"nod"}, {"activity_id": &"formula_exam", "map_id": "frm_map_shenshou_valley", "location_id": "formula_exam", "from_chapter": 8, "through_chapter": 8, "topic_id": &"formal_exam", "text": "口诀已有一点反应。自今日起，你就是我的正式弟子，继续练，别急进。", "repeat_text": "正式弟子的名分已定。照原先法子继续练，不必急于求成。", "presentation_gesture": &"nod"}])
+dialogue_path = "res://dialogues/frm_mo_dafu.dialogue"
+asset_rights = &"local_internal_unlicensed"

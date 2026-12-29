@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FRMWorldMapAssembly" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/frm/reuse/frm_world_map_assembly.gd" id="1"]
+[resource]
+script = ExtResource("1")
+map_id = "frm_map_qingniu_town"
+source_chapters = "BOOK-FRM CH0002 · 青牛镇"
+targets = Array[Dictionary]([{
+"id": "third_uncle_town", "action": "third_uncle_town", "label": "到客店后院找三叔", "position": Vector2(338, 360), "color": Color(0.8352941, 0.7215686, 0.4705882, 1)
+}, {
+"id": "wang_hufa", "action": "wang_hufa", "label": "拜会王护法", "position": Vector2(666, 305), "color": Color(0.6117647, 0.7137255, 0.6313725, 1)
+}])
+arrivals = Array[Dictionary]([{"id": "QingniuFromVillage", "position": Vector2(106, 436)}, {"id": "QingniuFromRoute", "position": Vector2(160, 436)}])
+routes = Array[Dictionary]([{"id": "escort_to_trial", "label": "随王护法前往七玄门", "position": Vector2(908, 390), "path_key": "route", "destination": "CaixiaFromTown", "gate": "qixuan_escort"}, {"id": "u4_return_to_village", "label": "返回韩家村，查看家书", "position": Vector2(160, 444), "path_key": "village", "destination": "VillageFromTown", "gate": "u4_return_to_village"}])

@@ -1,0 +1,49 @@
+[gd_resource type="SpriteFrames" load_steps=4 format=3]
+
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_front"]
+region = Rect2(151, 22, 320, 960)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_side"]
+region = Rect2(608, 22, 320, 960)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_back"]
+region = Rect2(1067, 12, 320, 960)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_front")
+}],
+"loop": true,
+"name": &"idle-down",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_side")
+}],
+"loop": true,
+"name": &"idle-left",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_side")
+}],
+"loop": true,
+"name": &"idle-right",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_back")
+}],
+"loop": true,
+"name": &"idle-up",
+"speed": 1.0
+}]

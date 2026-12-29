@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/frm_world_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scripts/frm/frm_qingniu_arrival_camera.gd" id="2_arrival"]
+[ext_resource type="Resource" path="res://resources/maps/frm/town-assembly.tres" id="3_assembly"]
+
+[node name="Level" instance=ExtResource("1_base")]
+map_id = "frm_map_qingniu_town"
+map_assembly = ExtResource("3_assembly")
+source_chapters = "BOOK-FRM CH0002 · 青牛镇"
+
+[node name="P1" parent="Entities" index="0"]
+position = Vector2(106, 436)
+
+[node name="QingniuArrivalCamera" type="Node" parent="."]
+script = ExtResource("2_arrival")
+

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/frm_world_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scripts/frm/frm_peak_scree_drill.gd" id="2_scree_drill"]
+[ext_resource type="Script" path="res://scripts/frm/frm_peak_foot_injury_gameplay.gd" id="3_foot_injury"]
+
+[node name="Level" instance=ExtResource("1_base")]
+map_id = "frm_map_red_water_peak"
+source_chapters = "BOOK-FRM CH0010 · 赤水峰"
+
+[node name="P1" parent="Entities" index="0"]
+position = Vector2(106, 450)
+
+[node name="PeakScreeDrill" type="Node2D" parent="."]
+z_index = 12
+script = ExtResource("2_scree_drill")
+
+[node name="PeakFootInjuryGameplay" type="Node" parent="."]
+script = ExtResource("3_foot_injury")
+

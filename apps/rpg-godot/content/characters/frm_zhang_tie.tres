@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_zhang_tie"
+display_name = "张铁"
+source_chapters = PackedStringArray("CH0005", "CH0006", "CH0007", "CH0008", "CH0009", "CH0011", "CH0013")
+first_available_chapter = 5
+last_available_chapter = 13
+age_certainty = &"numeric_unknown"
+age_exact = -1
+age_minimum = -1
+age_maximum = -1
+adult_status = &"not_adult"
+age_evidence_chapter = &"CH0005"
+timepoint_ids = PackedStringArray("frm_t1_admission", "frm_t2_shenshou_training")
+identity_summary = "A child and fellow record pupil retained after missing the intake cutoff with Han Li."
+voice_direction = "Direct and energetic, grounded in shared work and visible practice rather than hidden plans."
+knowledge_scope = "Only his own intake, visible practice, and shared work through CH0013. Exact age and any reason or destination after his later departure are not established in this profile."
+knowledge_facts = Array[Dictionary]([
+	{"id": &"zhang_tie.record_pupil", "available_at": 5, "source_chapter": &"CH0005", "kind": &"personal", "summary": "我也没赶上时限，不过七玄门还是把我留下作了记名弟子。"},
+	{"id": &"zhang_tie.medicine_work", "available_at": 5, "source_chapter": &"CH0005", "kind": &"observed", "summary": "墨大夫选了我和韩立去神手谷采药、学医。"},
+	{"id": &"zhang_tie.group_lessons", "available_at": 6, "source_chapter": &"CH0006", "kind": &"observed", "summary": "我们跟其他师傅学过基础功课，包括站桩和草人练习。"},
+	{"id": &"zhang_tie.formula_result", "available_at": 8, "source_chapter": &"CH0008", "kind": &"observed", "summary": "口诀考校时，我没有练出反应；墨大夫另给了我一套功法。"},
+	{"id": &"zhang_tie.elephant_armor", "available_at": 9, "source_chapter": &"CH0009", "kind": &"observed", "summary": "我在赤水峰练的是象甲功。"},
+	{"id": &"zhang_tie.water_work", "available_at": 11, "source_chapter": &"CH0011", "kind": &"observed", "summary": "我每天给谷里的大水缸挑水；练功后还能提着重水桶快步上山。"},
+	{"id": &"zhang_tie.bottle_attempt", "available_at": 11, "source_chapter": &"CH0011", "kind": &"observed", "summary": "我也试着打开那只绿瓶，瓶盖还是纹丝不动。"},
+	{"id": &"zhang_tie.training_pain", "available_at": 13, "source_chapter": &"CH0013", "kind": &"personal", "summary": "象甲功的药浴和敲打很难熬，我练完常常浑身疼，睡觉也不舒服。"}
+])
+explore_topics = PackedStringArray("admission", "practice", "training_drive", "straw_practice", "herb_study", "formula_lesson", "method", "elephant_request", "unknown", "water_work", "bottle_help", "bottle_follow_up", "training_pain")
+presence_routes = Array[Dictionary]([{"map_id": "frm_map_shenshou_valley", "location_id": "zhang_tie_meal", "from_chapter": 6, "through_chapter": 6, "source_chapter": "CH0006", "facing": "down"}, {"map_id": "frm_map_shenshou_valley", "location_id": "dummy_practice", "from_chapter": 6, "through_chapter": 6, "source_chapter": "CH0006", "facing": "down"}, {"map_id": "frm_map_shenshou_valley", "location_id": "bottle_night", "from_chapter": 11, "through_chapter": 11, "source_chapter": "CH0011", "facing": "down", "presentation_gesture": &"nod"}, {"map_id": "frm_map_red_water_peak", "location_id": "watch_zhang_tie", "from_chapter": 10, "through_chapter": 10, "source_chapter": "CH0010", "facing": "left", "presentation_gesture": &"practice"}])
+world_reactions = Array[Dictionary]([{"activity_id": &"dummy_practice", "map_id": "frm_map_shenshou_valley", "location_id": "dummy_practice", "from_chapter": 6, "through_chapter": 6, "topic_id": &"straw_practice", "text": "动作稳些了。记住，这是草人练习，不是真正交手。", "repeat_text": "先把练习动作记牢，别把草人当成敌手。", "presentation_gesture": &"nod"}])
+dialogue_path = "res://dialogues/frm_zhang_tie.dialogue"
+asset_rights = &"local_internal_unlicensed"

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ContentProductionBatch" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/content/production_batch.gd" id="1"]
+[resource]
+script = ExtResource("1")
+batch_id = "quality_art_and_world_bindings"
+source_scope = "INTERNAL TECHNICAL OLD-ASSET CONTRACTS / NOT NEW ART APPROVAL"
+roots = Array[String](["res://resources/maps/frm/frm_opening_home_space.tres", "res://resources/maps/frm/frm_opening_town_space.tres", "res://resources/maps/frm/village-assembly.tres", "res://resources/maps/frm/town-assembly.tres"])
+entry_scenes = Array[String](["res://scenes/levels/frm_opening_home.tscn", "res://scenes/levels/frm_opening_town.tscn", "res://scenes/levels/frm_han_village.tscn", "res://scenes/levels/frm_qingniu_town.tscn"])

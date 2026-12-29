@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DataItem" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://items/data_item.gd" id="1_item"]
+
+[resource]
+resource_name = "蒸饼"
+script = ExtResource("1_item")
+description = "食用后恢复 5 点生命；生命已满时不能食用。"
+hide_from_inventory = false
+health_restore = 5

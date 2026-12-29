@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="FRMOpeningMapSpace" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/frm/frm_opening_map_space.gd" id="1_space"]
+[ext_resource type="Resource" path="res://resources/art_bindings/town-idle-frames.tres" id="2_actor"]
+
+[resource]
+script = ExtResource("1_space")
+actor_frames = {&"hanli": ExtResource("2_actor")}
+map_id = &"frm_map_qingniu_town"
+world_bounds = Rect2(0, 0, 1024, 576)
+anchors = {
+&"player_entry": Vector2(106, 405),
+&"route_arrival": Vector2(160, 398),
+&"third_uncle_town": Vector2(365, 290),
+&"wang_hufa": Vector2(666, 305),
+&"escort_exit": Vector2(908, 374)
+}
+collision_rects = {
+&"OpeningTownCourtNorthWall": Rect2(296, 238, 158, 12),
+&"OpeningTownCourtWestWall": Rect2(296, 250, 12, 84),
+&"OpeningTownCourtEastWall": Rect2(442, 250, 12, 84),
+&"OpeningTownCourtSouthWestWall": Rect2(296, 332, 45, 12),
+&"OpeningTownCourtSouthEastWall": Rect2(389, 332, 65, 12),
+&"OpeningTownWestHouseA": Rect2(0, 239, 68, 122),
+&"OpeningTownWestHouseB": Rect2(78, 234, 86, 123),
+&"OpeningTownWestHouseC": Rect2(174, 140, 88, 126),
+&"OpeningTownEastHouseA": Rect2(782, 222, 96, 116),
+&"OpeningTownEastHouseB": Rect2(884, 190, 140, 145),
+&"OpeningTownSouthShopA": Rect2(0, 455, 138, 121),
+&"OpeningTownSouthShopB": Rect2(143, 468, 115, 108),
+&"OpeningTownSouthShopC": Rect2(301, 468, 130, 108),
+&"OpeningTownSouthShopD": Rect2(474, 467, 130, 109),
+&"OpeningTownSouthShopE": Rect2(712, 455, 145, 121),
+&"OpeningTownSouthShopF": Rect2(866, 447, 158, 129)
+}
+collision_polygons = {
+&"OpeningTownInnRoof": PackedVector2Array(444, 158, 606, 158, 618, 194, 615, 276, 607, 312, 590, 330, 588, 343, 546, 343, 546, 330, 435, 330, 435, 225)
+}
+actor_art_fits = {
+&"hanli": {
+"display_height": 33.75,
+"foot_pivot": Vector2(160, 945)
+}
+}

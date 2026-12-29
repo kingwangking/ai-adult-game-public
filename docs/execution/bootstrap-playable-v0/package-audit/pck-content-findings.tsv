@@ -1,0 +1,7 @@
+path	tag	match_count
+res://content/narrative/frm_caixia_raid_cues.json	private_book_root_reference	2
+res://content/narrative/frm_mo_transfer_aftermath_cues.json	private_book_root_reference	7
+res://content/narrative/frm_mysterious_bottle_cues.json	private_book_root_reference	4
+res://content/narrative/frm_return_home_cues.json	private_book_root_reference	1
+res://entities/enemies/g08/g08_training_sling.tres.remap	license_cc0_token	1
+res://scripts/state_machine/icons/StateInputListener.svg.import	license_cc0_token	1

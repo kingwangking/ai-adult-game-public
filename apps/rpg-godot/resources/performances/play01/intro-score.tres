@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/nps/performance_score.gd" id="1"]
+[ext_resource type="PackedScene" path="res://resources/performances/play01/intro-composition.tscn" id="2"]
+[resource]
+script = ExtResource("1")
+event_id = "play01_world_opening"
+map_id = "frm_map_rural_village"
+return_label = "开始探索"
+composition_scene = ExtResource("2")
+beats = Array[Dictionary]([{"title":"人间","speaker":"","body":"村路连着家门，屋里有熟悉的人，日子在炊烟与脚步间延续。","cue":"world_daily","visual":"hanli","focus_x":250.0,"zoom":1.0},
+{"title":"天地","speaker":"","body":"天地辽阔。对一个凡人孩子而言，离开家乡意味着尚不了解的道路。","cue":"world_distance","visual":"uncle","focus_x":400.0,"zoom":1.0},
+{"title":"归家","speaker":"","body":"故事从十岁的韩立开始。现在，你可以沿路走到家门前，按 E 进屋。","cue":"world_home","visual":"hanli","focus_x":320.0,"zoom":1.0}])

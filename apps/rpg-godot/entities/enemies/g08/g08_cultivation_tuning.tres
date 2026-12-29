@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="G08CultivationTuning" load_steps=2 format=3]
+; GAMEPLAY_ADAPTATION: local costs, ranges, durations, and combat balance.
+
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_cultivation_tuning.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+wind_mana_per_second = 2.0
+wind_speed_multiplier = 1.38
+wind_cooldown_seconds = 0.6
+step_distance = 48.0
+step_max_distance = 58.0
+step_stamina_cost = 10.0
+step_cooldown_seconds = 0.8
+step_speed = 440.0
+fireball_mana_cost = 8.0
+fireball_damage = 8
+fireball_range = 46.0
+fireball_offset = 31.0
+fireball_hitbox_radius = 10.0
+fireball_target_padding = 13.0
+fireball_cooldown_seconds = 0.9
+practice_strike_damage = 4
+practice_strike_range = 50.0
+practice_strike_offset = 21.0
+practice_strike_hitbox_radius = 9.0
+practice_strike_target_padding = 20.0
+practice_strike_cooldown_seconds = 0.52

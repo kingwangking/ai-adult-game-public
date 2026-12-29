@@ -1,0 +1,34 @@
+[gd_scene load_steps=4 format=3]
+; GAMEPLAY_ADAPTATION: two existing non-canonical practice opponents for the CH0006 optional sparring drill.
+
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_practice_encounter.gd" id="1"]
+[ext_resource type="PackedScene" path="res://entities/enemies/g08/g08_practice_rusher.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://entities/enemies/g08/g08_practice_skirmisher.tscn" id="3"]
+
+[node name="G08StarterPracticeEncounter" type="Node2D" node_paths=PackedStringArray("player_spawn", "enemies")]
+script = ExtResource("1")
+encounter_id = &"g08_optional_practice"
+priority_target_id = &"practice_rusher"
+priority_target_name = "近战练习对手"
+counter_goal_required = false
+target_order_required = false
+starter_accessibility_mode = true
+player_spawn = NodePath("PlayerSpawn")
+follow_up_target_id = &"practice_skirmisher"
+follow_up_target_name = "远程练习对手"
+enemies = [NodePath("PracticeRusher"), NodePath("PracticeSkirmisher")]
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]
+position = Vector2(0, 0)
+
+[node name="PracticeRusher" parent="." instance=ExtResource("2")]
+position = Vector2(-28, -14)
+
+[node name="PracticeSkirmisher" parent="." instance=ExtResource("3")]
+position = Vector2(68, -14)
+
+[node name="HealthController" parent="PracticeRusher" index=9]
+max_hp = 8
+
+[node name="HealthController" parent="PracticeSkirmisher" index=9]
+max_hp = 8

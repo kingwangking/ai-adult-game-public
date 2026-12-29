@@ -1,0 +1,42 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://entities/enemies/g08/g08_practice_enemy_base.tscn" id="1"]
+[ext_resource type="Resource" path="res://entities/enemies/g08/g08_practice_rusher_tuning.tres" id="2"]
+[ext_resource type="Resource" path="res://entities/enemies/g08/g08_training_cudgel.tres" id="3"]
+
+[sub_resource type="RectangleShape2D" id="PracticeSweepShape"]
+size = Vector2(34, 26)
+
+[node name="G08PracticeRusher" instance=ExtResource("1")]
+weapon = ExtResource("3")
+tuning = ExtResource("2")
+
+[node name="AnimatedSprite2D" parent="." index="2"]
+self_modulate = Color(1, 0.78, 0.62, 1)
+
+[node name="CollisionShape2D" parent="HitBox" index="0"]
+shape = SubResource("PracticeSweepShape")
+
+[node name="RoleBadge" type="Node2D" parent="AnimatedSprite2D"]
+position = Vector2(26, 0)
+z_index = 12
+
+[node name="BadgeBack" type="Polygon2D" parent="AnimatedSprite2D/RoleBadge"]
+polygon = PackedVector2Array(-7, -10, 7, -10, 11, -4, 11, 4, 7, 10, -7, 10, -11, 4, -11, -4)
+color = Color(0.035, 0.045, 0.04, 0.96)
+
+[node name="BadgeFrame" type="Line2D" parent="AnimatedSprite2D/RoleBadge"]
+points = PackedVector2Array(-7, -10, 7, -10, 11, -4, 11, 4, 7, 10, -7, 10, -11, 4, -11, -4)
+closed = true
+width = 1.5
+default_color = Color(0.96, 0.63, 0.35, 1)
+
+[node name="SlashA" type="Line2D" parent="AnimatedSprite2D/RoleBadge"]
+points = PackedVector2Array(-4, -4, 4, 4)
+width = 2.2
+default_color = Color(1, 0.77, 0.48, 1)
+
+[node name="SlashB" type="Line2D" parent="AnimatedSprite2D/RoleBadge"]
+points = PackedVector2Array(4, -4, -4, 4)
+width = 2.2
+default_color = Color(1, 0.77, 0.48, 1)

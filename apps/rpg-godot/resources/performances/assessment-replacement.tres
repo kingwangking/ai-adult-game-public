@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/performance_definition.gd" id="definition"]
+[ext_resource type="PackedScene" path="res://scenes/nps/frm_formula_assessment.tscn" id="scene"]
+[ext_resource type="Resource" path="res://resources/performances/paper-alternative.tres" id="media"]
+
+[resource]
+script = ExtResource("definition")
+event_id = "frm_event_formula_assessment"
+edition_id = "assessment-replacement-v1"
+contract_version = 1
+approved_scope_ref = "SRS-CH0001-0010/program-technical-preview"
+return_policy = "preserve_world"
+stage_ids = Array[String](["assessment"])
+stages = Array[PackedScene]([ExtResource("scene")])
+media = Array[Resource]([ExtResource("media")])
+fallback_stages = Array[PackedScene]([ExtResource("scene")])

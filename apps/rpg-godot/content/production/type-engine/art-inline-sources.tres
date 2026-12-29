@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FRMOpeningMapSpace" load_steps=5 format=3]
+[ext_resource type="Script" path="res://scripts/frm/frm_opening_map_space.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/frm/reuse/frm_art_source.gd" id="2"]
+[sub_resource type="Resource" id="Source_alpha"]
+script = ExtResource("2")
+source_id = &"inline_alpha"
+file_name = "fixture.png"
+sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+source_size = Vector2i(64, 64)
+[sub_resource type="Resource" id="Source_beta"]
+script = ExtResource("2")
+source_id = &"inline_beta"
+file_name = "fixture.png"
+sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+source_size = Vector2i(64, 64)
+[resource]
+script = ExtResource("1")
+map_id = &"frm_map_rural_village"
+anchors = {&"player_start": Vector2(124, 448), &"firewood": Vector2(180, 448), &"enter_home": Vector2(220, 420), &"leave_home": Vector2(112, 442)}
+actor_art_fits = {&"hanli": {"source_size": Vector2(64, 64), "foot_pivot": Vector2(32, 60), "display_height": 48.0}}
+surface_sources = {&"alpha": SubResource("Source_alpha"), &"beta": SubResource("Source_beta")}

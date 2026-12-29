@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "story_id": "frm.mysterious_bottle",
+  "revision": "internal-cue-pass-1",
+  "asset_rights": "local_internal_unlicensed",
+  "visual_asset_rights": "local_internal_unlicensed",
+  "audio_asset_rights": "local_internal_unlicensed",
+  "novel_adaptation_rights": "internal_rnd_only_not_cleared_for_distribution",
+  "internal_asset_note": "Code-drawn vector art and a code-synthesized non-diegetic score only; no third-party image or audio files.",
+  "external_asset_refs": [],
+  "events": [
+    {
+      "key": "sealed",
+      "event_id": "frm_event_mysterious_bottle_sealed",
+      "source_chapters": ["CH0011", "CH0012"],
+      "source_refs": [
+        "BOOK-FRM/02_chapters/CH0011.txt",
+        "BOOK-FRM/02_chapters/CH0012.txt"
+      ],
+      "media": ["text", "image", "music", "motion"],
+      "outcome": "stage_only_presentation_result",
+      "host_effects": [],
+      "host_resolution_policy": "not_defined_by_this_stage_package",
+      "fallback": "embedded_text_and_vector_illustration; optional_procedural_score_can_be_silent",
+      "beats": [
+        {
+          "beat_id": "frm_bottle_shape_ch0011",
+          "cue_id": "frm_bottle_ch0011_shape",
+          "inspection_cue_id": "frm_bottle_ch0011_shape_inspected",
+          "title": "CH0011｜瓶身近看",
+          "body": "浅绿小瓶带凸起叶纹。韩立再试旋盖，瓶盖仍未松动。",
+          "detail": "材质与瓶内情况未知，也未发现机关。",
+          "visual": "sealed_surface",
+          "motion": "slow_turntable",
+          "audio": "original_non_diegetic_score"
+        },
+        {
+          "beat_id": "frm_bottle_twist_ch0011",
+          "cue_id": "frm_bottle_ch0011_failed_twists",
+          "inspection_cue_id": "frm_bottle_ch0011_failed_twists_inspected",
+          "title": "CH0011｜张铁试拧",
+          "body": "张铁也试着转瓶盖，没有打开；小瓶仍密封。",
+          "detail": "韩立没有说出小瓶来历，仍把它当作自己的秘密。",
+          "visual": "two_attempts",
+          "motion": "hands_try",
+          "audio": "original_non_diegetic_score"
+        },
+        {
+          "beat_id": "frm_bottle_hammer_ch0012",
+          "cue_id": "frm_bottle_ch0012_no_mark",
+          "inspection_cue_id": "frm_bottle_ch0012_no_mark_inspected",
+          "title": "CH0012｜锤击试验",
+          "body": "韩立把瓶子横放废砖，用小铁锤逐次加力；瓶身无裂，也没有留下锤印。",
+          "detail": "他停下试验；小瓶仍密封，未见破损。",
+          "visual": "hammer_test",
+          "motion": "hammer_swing",
+          "audio": "original_non_diegetic_score"
+        },
+        {
+          "beat_id": "frm_bottle_kept_ch0012",
+          "cue_id": "frm_bottle_ch0012_stowed",
+          "inspection_cue_id": "frm_bottle_ch0012_stowed_inspected",
+          "title": "CH0012｜收好小瓶",
+          "body": "韩立把小瓶收入贴身皮袋，暂不让旁人看见；瓶盖依旧打不开。",
+          "detail": "瓶中是否有物、用途如何，仍然未知。",
+          "visual": "leather_pouch",
+          "motion": "still",
+          "audio": "original_non_diegetic_score"
+        }
+      ]
+    },
+    {
+      "key": "night",
+      "event_id": "frm_event_mysterious_bottle_green_liquid",
+      "source_chapters": ["CH0013", "CH0014"],
+      "source_refs": [
+        "BOOK-FRM/02_chapters/CH0013.txt",
+        "BOOK-FRM/02_chapters/CH0014.txt"
+      ],
+      "media": ["text", "image", "music", "motion"],
+      "outcome": "stage_only_presentation_result",
+      "host_effects": [],
+      "host_resolution_policy": "not_defined_by_this_stage_package",
+      "fallback": "embedded_text_and_vector_illustration; optional_procedural_score_can_be_silent",
+      "beats": [
+        {
+          "beat_id": "frm_bottle_light_ch0013_indoor",
+          "cue_id": "frm_bottle_ch0013_first_white_light",
+          "inspection_cue_id": "frm_bottle_ch0013_first_white_light_inspected",
+          "title": "CH0013｜天窗下的白光",
+          "body": "夜里醒来后，韩立看见白色光丝由天窗落下，白色光点聚到手中的瓶子旁；触碰时感到冰凉。",
+          "detail": "他先躲开，观察后确认眼前没有显出的危险，再靠近查看。",
+          "visual": "night_indoor",
+          "motion": "white_points_from_skylight",
+          "audio": "original_non_diegetic_score"
+        },
+        {
+          "beat_id": "frm_bottle_light_ch0013_outdoors",
+          "cue_id": "frm_bottle_ch0013_open_air",
+          "inspection_cue_id": "frm_bottle_ch0013_open_air_inspected",
+          "title": "CH0013｜移到空旷处",
+          "body": "韩立把瓶子带到无人处。片刻后，更多白色光丝从四面汇来，瓶旁形成更大的光团。",
+          "detail": "这只是韩立所见的夜间现象；光丝来源和瓶子吸收它们的用途都未明。",
+          "visual": "night_outdoor",
+          "motion": "white_points_from_all_sides",
+          "audio": "original_non_diegetic_score"
+        },
+        {
+          "beat_id": "frm_bottle_signs_ch0014",
+          "cue_id": "frm_bottle_ch0014_eighth_day_signs",
+          "inspection_cue_id": "frm_bottle_ch0014_eighth_day_signs_inspected",
+          "title": "CH0014｜第八日的变化",
+          "body": "此后数夜反复出现光点。第八日，吸收很快停下；墨绿叶纹发亮，陌生金色字形短暂闪现后消失，瓶面留下凸起的字形。",
+          "detail": "字形没有被辨认或转写；瓶子此前一直难以打开。",
+          "visual": "unknown_glyphs",
+          "motion": "brief_gold_flash",
+          "audio": "original_non_diegetic_score"
+        },
+        {
+          "beat_id": "frm_bottle_liquid_ch0014",
+          "cue_id": "frm_bottle_ch0014_green_liquid_seen",
+          "inspection_cue_id": "frm_bottle_ch0014_green_liquid_seen_inspected",
+          "title": "CH0014｜瓶内一滴绿液",
+          "body": "这次瓶盖轻松取下。瓶内只有一滴豆粒大小的碧绿色液体；它的用途未知。",
+          "detail": "韩立没有试用这滴液体；演出在发现时结束，不推断功效或后续结果。",
+          "visual": "opened_green_drop",
+          "motion": "cap_lifts",
+          "audio": "original_non_diegetic_score"
+        }
+      ]
+    }
+  ]
+}

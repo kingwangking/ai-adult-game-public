@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://scenes/menus/start_screen.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/nps/play01_entry.tscn" id="2"]
+[node name="StartScreen" instance=ExtResource("1")]
+start_scene = ExtResource("2")
+new_game_teaser = "从家乡启程。走到家门，按 E 进屋见三叔。"

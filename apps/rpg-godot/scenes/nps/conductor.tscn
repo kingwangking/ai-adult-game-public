@@ -1,0 +1,13 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/conductor.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/nps/letter_stage.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/nps/music_stage.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/nps/comic_stage.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/nps/motion_stage.tscn" id="5"]
+
+[node name="NPSConductor" type="CanvasLayer"]
+layer = 80
+process_mode = 3
+script = ExtResource("1")
+sample_stages = Array[PackedScene]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5")])

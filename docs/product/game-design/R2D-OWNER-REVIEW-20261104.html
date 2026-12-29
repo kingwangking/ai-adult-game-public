@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>WEB-DESIGN｜深度研究 → 产品设计 · Owner 审查</title>
+<style>
+:root{--bg:#0b1120;--surface:#111e31;--muted:#a9b6c7;--ink:#f4f7fb;--gold:#dfbc76;--blue:#84b7dc;--stroke:#2e4359;--green:#80c7aa;--red:#f3a7a4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 12% 0%,#1e3346 0%,var(--bg) 37%,#0a1220 100%);color:var(--ink);font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif}a{color:#aad2f0}button,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header{max-width:1160px;margin:auto;padding:52px 26px 26px}.eyebrow{text-transform:uppercase;letter-spacing:2.6px;color:var(--gold);font-size:11px;font-weight:800}h1{font-weight:700;font-size:clamp(29px,4.7vw,48px);line-height:1.14;letter-spacing:-1.3px;margin:14px 0 16px}h2{font-size:24px;line-height:1.3;margin:0 0 17px}h3{font-size:17px;margin:0 0 9px}.lead{font-size:18px;color:#cad8e5;max-width:770px}.muted{color:var(--muted)}small{font-size:12px}.statusline{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.chip{border:1px solid var(--stroke);padding:5px 10px;border-radius:8px;color:#cdd8e5;font-size:12px}.chip.warn{border-color:#806946;color:#f4dba9}.chip.done{border-color:#427b71;color:#95d2b9}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:3px;overflow-x:auto;background:#101b2af2;border-block:1px solid var(--stroke);backdrop-filter:blur(15px);padding:8px max(18px,calc((100vw - 1150px)/2))}nav a{text-decoration:none;flex-shrink:0;color:#b4c1d2;padding:8px 14px;border-radius:8px;font-size:13px}nav a:hover{background:#283d56;color:white}
+main{max-width:1160px;margin:auto;padding:24px 26px 100px}section{margin:24px 0 50px;scroll-margin-top:75px}.card{background:linear-gradient(150deg,#16273a,#102034);border:1px solid var(--stroke);border-radius:15px;padding:22px;box-shadow:0 14px 55px #05111b22}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid.two{grid-template-columns:repeat(2,1fr)}.num{font-size:31px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}.tag{color:var(--gold);font-size:11px;letter-spacing:1px;font-weight:800}.rule{border-left:3px solid var(--gold);padding:16px 19px;background:#16283a;line-height:1.8;border-radius:0 11px 11px 0}.list{margin:10px 0;padding-left:24px}.list li{margin-bottom:9px}.thin{border:0;border-top:1px solid var(--stroke);margin:20px 0}
+.flow{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.flow span{border:1px solid #355572;background:#152b3c;border-radius:8px;padding:9px 13px;font-size:13px}.flow b{font-weight:400;color:#7890a8}
+table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}th,td{padding:13px 11px;vertical-align:top;border-bottom:1px solid #2e445c}th{font-size:12px;letter-spacing:.3px;color:#b8cfe3;background:#1a3043}td:first-child{font-weight:600}.tablewrap{overflow-x:auto;border:1px solid var(--stroke);border-radius:13px}table{min-width:660px}
+.demo-layout{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:15px}.scenario-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.pill{padding:10px 13px;background:#1c3044;border:1px solid #44607a;border-radius:8px;color:#d0dfef}.pill.active{border-color:var(--gold);background:#594c34;color:#fff3ce}.preview{height:310px;background:linear-gradient(#233b4e,#192d3d 60%,#233426 60%,#1e2e25);border:1px solid #4b6a78;border-radius:12px;overflow:hidden;position:relative}.scene-label{position:absolute;top:13px;left:13px;background:#111d2de8;border:1px solid #4b6477;padding:6px 12px;border-radius:8px;font-size:12px}.path{position:absolute;left:10%;right:10%;bottom:24%;height:20%;background:#716753;transform:skew(-8deg);border:3px solid #8e805e;border-radius:40%}.landmark{position:absolute;right:12%;top:29%;width:85px;height:92px;background:#4b534a;border:4px solid #9c8868;border-radius:5px}.landmark:after{content:"门";position:absolute;left:31px;top:24px;color:#ead0a0}.avatar{position:absolute;left:35%;top:54%;border-radius:50%;width:31px;height:31px;background:#f2cf9d;border:5px solid #5489a7;box-shadow:0 0 0 5px #19243280}.landmark.hide,.path.hide,.avatar.hide{display:none}.stage-overlay{position:absolute;inset:16% 13%;border:1px solid #d4b681;background:#0a1526c7;border-radius:18px;display:none;text-align:center;padding:36px 24px;color:#f0d7a5}.stage-overlay.show{display:block}.chapter-info{margin:13px 0;min-height:120px}.chapter-info h3{margin-bottom:7px}.buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.btn{background:#274963;color:white;border:1px solid #557c9c;padding:9px 16px;border-radius:8px}.btn.primary{background:#6d5637;border-color:#c9a770}.btn:hover{filter:brightness(1.13)}.btn:disabled{opacity:.48;cursor:not-allowed}.hint{font-size:12px;color:var(--muted);margin-top:8px}
+.deliberation{display:grid;gap:12px}.choice{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:16px;padding:15px 0;border-bottom:1px solid var(--stroke)}select{color:var(--ink);background:#203a50;padding:8px;border:1px solid #6b879d;border-radius:7px;width:100%}textarea{width:100%;min-height:100px;background:#0d1929;color:var(--ink);border:1px solid #49667e;padding:12px;border-radius:9px;resize:vertical}.entry{font-size:12px;color:#adbbca;max-width:680px}.footer-note{font-size:12px;color:#97aac0;margin-top:12px}.strong{color:#ffe0a5}.splitline{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:800px){.grid,.grid.two,.demo-layout{grid-template-columns:1fr}.choice{grid-template-columns:1fr}.preview{height:250px}main{padding:20px 15px 65px}header{padding:35px 16px 20px}.card{padding:17px}nav{padding:8px}nav a{padding:8px 10px}h1{letter-spacing:-.3px}}
+</style></head><body>
+<header><div class="eyebrow">AI-ADULT-GAME · WEB-DESIGN · R2D OWNER REVIEW / 2026-11-04</div>
+<h1>实证研究，怎样真正改变<br>游戏的玩家体验？</h1>
+<p class="lead">对《CrossCode》真实发送输入并确认角色移动；对 CC BY 4.0《Spring》完成全片视觉扫片和开头镜头两侧对照。将观察收敛为 6 项设计提议与 CH01–10 可玩合同，供 Owner 审查，而非把研究报告当作游戏完成。</p>
+<div class="statusline"><span class="chip done">OPEN-C 总体方向已定 · C2-EMOTION 主方案已选</span><span class="chip warn">本轮具体节拍与验证仍待 Owner 审查</span><span class="chip done">真实游戏移动已观察</span><span class="chip done">合法影片全片视觉抽帧已观察</span><span class="chip">没有真人玩家验收</span><span class="chip">没有启动下游生产</span></div></header>
+<nav aria-label="目录"><a href="#summary">执行摘要</a><a href="#evidence">真实证据</a><a href="#journey">体验流程</a><a href="#chapters">章节合同</a><a href="#choices">Owner 决策</a><a href="#limits">缺口/来源</a></nav>
+<main>
+<section id="summary"><h2>01 · 研究不以资料数量计进度</h2><div class="grid">
+<div class="card"><div class="tag">游戏直接观察</div><div class="num">1</div><p><strong>CrossCode 官方旧版 Demo</strong><br><span class="muted">New Game → 剧情 → 真实方向键移动/摄影机跟随 → 暂停菜单</span></p></div>
+<div class="card"><div class="tag">合法影视分析</div><div class="num">464s</div><p><strong>Spring 完整低清转码</strong><br><span class="muted">每 5 秒抽帧覆盖全片；首 77 秒对 13 个变化点做前后视觉校验</span></p></div>
+<div class="card"><div class="tag">待审设计方案</div><div class="num">6</div><p><strong>可采纳/可否决的决策卡</strong><br><span class="muted">每项都标目标、采用/拒绝、低成本替代与可验证反证</span></p></div></div>
+<p class="rule">终点是<strong>可玩的叙事 RPG</strong>：玩家能操作、探索、交互、成长；关键剧情有真实角色表演、镜头和声音；重要事件后回到同一世界。证据质量通过 ≠ 美术完成 ≠ 程序完成 ≠ 真人玩家验收。</p></section>
+<section id="evidence"><h2>02 · 先把事实与推论分开</h2><div class="grid two">
+<div class="card"><h3>实证 A · CrossCode（官方 HTML5 Demo）</h3><p class="tag">GAMEPLAY_MOVEMENT_VERIFIED · PAUSE_OBSERVED</p><p>画面标签 <strong>v0.7.1 BETA DEMO</strong>。实际输入后角色从桥中进入右侧树林、相机跟随、前景遮挡；按 Escape 显示暂停菜单，Save Game 当时灰显。</p><p class="entry">不推论零售版品质；未实测战斗、正式 NPC 互动、Save/Continue 或真人理解。画面与输入的 SHA/日志仅存于授权设备隔离研究目录。</p><p><a href="research/DIRECT-OBSERVATION-20261104.md">查看操作轨迹与证据等级</a> · <a href="https://www.radicalfishgames.com/crosscode/en/start">官方免费试玩</a></p></div>
+<div class="card"><h3>实证 B · Spring（CC BY 4.0）</h3><p class="tag">FULL_FILM_VISUAL_SAMPLED · OPENING_CUT_PAIR_REVIEWED</p><p>完整低清影片约 7:44，实际抽帧覆盖全片。开头由暗色森林转远山、狗、女孩、人物动作与越肩镜头，再进入神秘森林；前77秒的13个变化点分别观察前后帧。</p><p class="entry">74个机器变化候选 ≠ 74个确切镜头；未逐帧核对全片精确 IN/OUT，也未亲自核听声音。CC BY 4.0 素材不等于可以未经署名使用商标或其他内容。</p><p><a href="research/SPRING-SHOT-OBSERVATION-20261104.md">查看时间码/剪点对照</a> · <a href="https://studio.blender.org/projects/spring/pages/about/">官方许可</a></p></div></div></section>
+<section id="journey"><h2>03 · 玩家操作 → 演出 → 回世界（低保真设计状态演示）</h2>
+<p class="muted">这是用来审查规则的 <strong>HTML 状态原型</strong>，不是 Godot 游戏、演出成片或已批准的正式 UI。使用按钮查看每段的输入职责、反馈和事件收束。</p>
+<div class="scenario-tabs" role="tablist" aria-label="选择体验段落"><button class="pill active" data-scenario="CH01" role="tab" aria-selected="true">CH01 · 家门/O01</button><button class="pill" data-scenario="CH04" role="tab" aria-selected="false">CH04–05 · 山路</button><button class="pill" data-scenario="CH10" role="tab" aria-selected="false">CH10 · 拾瓶</button></div>
+<div class="demo-layout"><div class="card"><div id="preview" class="preview" aria-label="产品结构示意"><div class="scene-label" id="sceneLabel">设计状态示意</div><div class="path" id="path"></div><div class="landmark" id="landmark"></div><div class="avatar" id="avatar"></div><div class="stage-overlay" id="stageOverlay">演出状态</div></div><div class="hint">示意图只表示“场景 / 触发 / 演出 / 归还”，不是最终美术效果、碰撞算法或动画实现。</div></div>
+<div class="card"><div class="splitline"><div class="tag" id="stateType">PLAYABLE</div><div class="tag" id="stateCount">1/5</div></div><div class="chapter-info" aria-live="polite"><h3 id="stateTitle">状态名称</h3><p id="stateDescription" class="muted"></p><p id="stateInput"></p><p id="stateBoundary" class="entry"></p></div>
+<div class="buttons"><button class="btn" id="prevState">上一步</button><button class="btn primary" id="nextState">下一状态</button><button class="btn" id="skipState">模拟合法 Skip</button><button class="btn" id="pickupAction" hidden>模拟玩家主动拾瓶</button><button class="btn" id="resetState">重新开始</button></div>
+<div id="protoMessage" class="hint" role="status"></div></div></div>
+</section>
+<section id="chapters"><h2>04 · CH01–10 的可玩性边界</h2><div class="tablewrap"><table><thead><tr><th>章节</th><th>玩家操作不可省略</th><th>镜头/反馈目标</th><th>必须保持的故事事实</th></tr></thead><tbody>
+<tr><td>CH01</td><td>家外行走→门 E→O01</td><td>四人动作/反应→返回位置</td><td>家庭决定仅一次</td></tr>
+<tr><td>CH02</td><td>代表性路段真实移动</td><td>告别/时空压缩</td><td>合法到达青牛镇</td></tr>
+<tr><td>CH03</td><td>跟随与 NPC 正确互动</td><td>门派空间与新规则</td><td>接引/知情边界</td></tr>
+<tr><td>CH04</td><td>坡地落脚、攀行、重试</td><td>身体重心/失误反馈</td><td>正午结果不能被刷赢</td></tr>
+<tr><td>CH05</td><td>经历并理解结果</td><td>留用与他人反应</td><td>未登顶仍被留用</td></tr>
+<tr><td>CH06–07</td><td>短训练/调整/观察差异</td><td>努力、日常与时间省略</td><td>不提前获得后期境界</td></tr>
+<tr><td>CH08</td><td>主动触发合法检查</td><td>抓腕/目光/三人关系</td><td>选择仅一次、不泄密</td></tr>
+<tr><td>CH09</td><td>活动、恢复、推进目标</td><td>身体与环境变化</td><td>合法时点不被改写</td></tr>
+<tr><td>CH10</td><td>踢碰→拨叶→<strong>玩家主动拾瓶/Host 单次确认</strong>→O08→回房</td><td>O08 表达可 Skip，但不能代替拾瓶操作</td><td>未拾瓶禁止携瓶回房；瓶子打不开、无绿液、不得复制</td></tr>
+</tbody></table></div><p class="hint">玩法关键动作与章节事实源于现行 SRS/GDD 的已认可边界及待审细化。表中具体强化项仍需要 Owner 裁定。</p></section>
+<section id="choices"><h2>05 · Owner 决策草案</h2><p class="muted">可在本页逐项选择并复制审查记录；<strong>不会自动保存、提交 GitHub 或产生生产授权</strong>。设计规则只有在 Owner 明确审批并完成既定流程后才生效。</p>
+<div class="card deliberation" id="decisionHost"></div><div class="card" style="margin-top:14px"><label for="ownerNote"><strong>总体审查意见 / 需补证项</strong></label><textarea id="ownerNote" placeholder="例如：优先验证可跳过演出的真正状态；某项仅允许原型，不启动 Art..."></textarea><div class="buttons"><button class="btn primary" id="copyReview">复制审查记录</button><button class="btn" id="showReview">显示记录文本</button></div><textarea id="reviewOutput" readonly hidden aria-label="生成的审查记录"></textarea><div id="copyMessage" role="status" class="hint">审查结果为草稿；需由 Owner 在正式渠道作出明确决定。</div></div></section>
+<section id="limits"><h2>06 · 还没有验证什么</h2><div class="grid two"><div class="card"><h3>研究证据缺口</h3><ul class="list"><li>商业游戏的战斗/NPC 交互/失败/Save/Continue 尚未实玩。</li><li>Spring 只做了全片间隔抽帧，开头剪点只做两侧校验，未逐帧确认整片。</li><li>尚无真实听音/声桥分析，也无针对本项目的自然玩家理解与情绪观察。</li></ul></div><div class="card"><h3>真正游戏的验收仍独立</h3><ul class="list"><li>本项目 Godot 最新 Windows 同源包完整流程未由本角色实测。</li><li>Host/Save/Canon/AI-off、静音/字幕/跳过与真实退出 Continue 需实际运行证据。</li><li>正式美术、动画、音画、素材来源以及 Owner 产品品质判断均没有因为本研究通过。</li></ul></div></div>
+<p class="footer-note">来源与阅读路线：<a href="RESEARCH-TO-DESIGN-WORK-RULES.md">工作规则</a> · <a href="research/RESEARCH-EXECUTION-PLAN-20261104.md">执行计划</a> · <a href="RESEARCH-TO-DESIGN-DECISIONS-20261104.md">完整设计决定卡</a> · <a href="REQUIREMENTS.md">SRS</a> · <a href="GDD.md">既有 GDD</a> · <a href="https://github.com/kingwangking/ai-adult-game/pull/160">待审 PR #160</a> · <a href="https://github.com/kingwangking/ai-adult-game/pull/164">本批 Draft PR #164</a>。Spring 授权 © Blender Foundation | cloud.blender.org/spring，CC BY 4.0。</p></section>
+</main>
+<script>
+(function(){
+'use strict';
+var scenarios={
+CH01:[{kind:'SYSTEM',title:'Title 与 New Game',description:'玩家决定新游戏；Continue、Replay 是不同路径，不能把观看宣传片当作世界事实。',input:'输入：选择 New Game，确认后进入 N0；取消返回 Title。',boundary:'状态：尚未产生家庭剧情结果，不能写入任务完成。'},
+{kind:'CINEMATIC',title:'N0 · 世界级叙事（具体节拍待审）',description:'遵守已选 OPEN-C 方向：N0 承担凡人日常→天地/求道之难→十岁韩立起点的完整故事职责；P0 再桥接可控 W0，镜头长度不在此锁定。',input:'输入：合法暂停/跳过；字幕和静音可理解。',boundary:'Skip 只跳过可跳过的表达，不自动触发门 E/O01。'},
+{kind:'PLAYABLE',title:'W0 · 家外第一操作',description:'玩家实际移动，路面、门框、声景引导家门；视觉地形与碰撞一致。',input:'输入：方向键移动至门口，E 才能触发下一事件（本页为顺序模拟）。',boundary:'不能只看完 N0 就视为“玩家已经进门”。'},
+{kind:'CINEMATIC',title:'O01 · 四人家庭商议',description:'关系建立→三叔提议→韩父反应→母亲与韩立感受；动作和视线有因果。',input:'输入：按合法规则暂停、继续或 Skip；Replay 只读。',boundary:'固定家庭决定不可被影片快进重复提交 Canon。'},
+{kind:'PLAYABLE',title:'R0 · 同一世界恢复',description:'韩立回到合法位置，玩家可再行走、观察，目标转向离乡。',input:'输入：恢复移动/任务交互，存档只在真实成功时提示。',boundary:'不因切镜产生人物位置跳跃或重复剧情奖励。'}],
+CH04:[{kind:'PLAYABLE',title:'山路进入',description:'能辨认落脚点、坡度、可走线与风险。',input:'玩家自己移动/观察路径，不能靠长 CG 自动登山。',boundary:'未登顶而留用的结局不改变。'},
+{kind:'PLAYABLE',title:'攀行尝试',description:'真实输入推动位移与姿态，脚步/体力状态可见。',input:'移动、观察、选择合法的稳定点。',boundary:'本页不决定具体数值或 Godot 技术参数。'},
+{kind:'PLAYABLE',title:'失手→稳定恢复',description:'失误可见、回最近稳定点，再次尝试仍有意义。',input:'玩家重试而非单次 E 快进。',boundary:'重复失误不得改写正午剧情。'},
+{kind:'CINEMATIC',title:'O04 · 正午结果',description:'短而清楚的结果与人物反应，连接真实攀登体验。',input:'正常播放/合法 Skip；不虚构韩立赢到山顶。',boundary:'结果固定：正午未登顶仍获留用。'},
+{kind:'PLAYABLE',title:'留用后世界继续',description:'输入交还，下一任务和同伴处境可读。',input:'玩家继续探索/前往合法地点。',boundary:'Host 只记录一次稳定结果。'}],
+CH10:[{kind:'PLAYABLE',title:'山路真实接近',description:'可走石路、树叶与物件线索可辨。',input:'玩家移动、接近可碰物体。',boundary:'不提前展示瓶子神奇效果。'},
+{kind:'PLAYABLE',title:'踢碰与拨叶',description:'脚下触碰/疼痛→注意→玩家主动拨开叶片。',input:'必须实际完成合法交互。',boundary:'剪辑不可替代玩家拾取。'},
+{kind:'PLAYABLE',title:'必须主动拾瓶并取得 Host 单次确认',requiresPickup:true,description:'拾瓶是玩家实际输入和合法世界事实，不是播放物件镜头或 Skip 的副产品。',input:'本灰板请点击「模拟玩家主动拾瓶」才可进入 O08；正式 Godot 必须校验物件触发与 Host 单次持有回执。',boundary:'未拾取不能进入 O08 或携瓶回房；失败/重入/Replay 不得生成第二个瓶子。'},
+{kind:'CINEMATIC',title:'O08 · 物件近景',description:'已实际持瓶后，观察/摇晃/试开失败；演出切镜不会再添加道具。',input:'可选择正常播放或 Skip，但这两条路径都必须以已取得 Host 持有事实为前提。',boundary:'O08 只承担表达，瓶子仍打不开，无绿液/能力揭示。'},
+{kind:'PLAYABLE',title:'携瓶回房',description:'只有此前玩家已主动拾瓶并由 Host 单次确认，才可携瓶返家。',input:'移动返家并主动完成收束。',boundary:'跳过 O08 只跳表达，不修改持有状态；重复拾取/Replay 不得复制。'},
+{kind:'SYSTEM',title:'稳定 Save / Continue',description:'保存真实成功后才能提示成功，退出后继续在合法位置。',input:'退出进程→重新启动→Continue（真实工程以后实测）。',boundary:'本原型没有真正存档，这一条是测试要求而非已通过。'}]};
+var current='CH01',step=0,pickupConfirmed=false;
+function $(id){return document.getElementById(id)}
+function render(){
+var data=scenarios[current],a=data[step];
+$('stateTitle').textContent=a.title;$('stateDescription').textContent=a.description;$('stateInput').textContent=a.input;$('stateBoundary').textContent=a.boundary;
+$('stateType').textContent=a.kind==='PLAYABLE'?'PLAYER INPUT':a.kind==='CINEMATIC'?'STAGED PERFORMANCE':'SYSTEM / STATE';$('stateCount').textContent=(step+1)+' / '+data.length;
+$('sceneLabel').textContent=current+' · '+a.kind;
+var world=a.kind==='PLAYABLE';$('avatar').classList.toggle('hide',!world);$('landmark').classList.toggle('hide',!world);$('path').classList.toggle('hide',!world);
+$('stageOverlay').classList.toggle('show',!world);$('stageOverlay').textContent=a.kind==='CINEMATIC'?'多模态演出状态（仅产品规格示意）':'系统/入口状态（仅流程示意）';
+$('prevState').disabled=step===0;$('nextState').disabled=step===data.length-1||(current==='CH10'&&a.requiresPickup&&!pickupConfirmed);$('skipState').disabled=a.kind!=='CINEMATIC';
+$('pickupAction').hidden=!(current==='CH10'&&a.requiresPickup);$('pickupAction').disabled=pickupConfirmed;
+document.querySelectorAll('[data-scenario]').forEach(function(b){var yes=b.dataset.scenario===current;b.classList.toggle('active',yes);b.setAttribute('aria-selected',yes?'true':'false')});
+$('protoMessage').textContent='这是一条建议的状态合同，按“下一状态”仅用于审查，不会执行 Godot 或写入游戏事实。';
+}
+document.querySelectorAll('[data-scenario]').forEach(function(b){b.addEventListener('click',function(){current=b.dataset.scenario;step=0;pickupConfirmed=false;render()})});
+$('prevState').addEventListener('click',function(){if(step>0)step--;render()});
+$('nextState').addEventListener('click',function(){if(current==='CH10'&&!pickupConfirmed&&step>=2)return;if(step<scenarios[current].length-1)step++;render()});
+$('resetState').addEventListener('click',function(){step=0;pickupConfirmed=false;render()});
+$('pickupAction').addEventListener('click',function(){if(current!=='CH10'||!scenarios[current][step].requiresPickup||pickupConfirmed)return;pickupConfirmed=true;render();$('protoMessage').textContent='仅产品灰板模拟：玩家主动拾瓶→Host 单次确认→才允许进入 O08；本页没有实际 Host 或物品写入。'});
+$('skipState').addEventListener('click',function(){if(scenarios[current][step].kind!=='CINEMATIC')return;if(current==='CH10'&&!pickupConfirmed){$('protoMessage').textContent='未完成主动拾瓶与 Host 确认，不得 Skip 到携瓶回房。';return;}step=Math.min(step+1,scenarios[current].length-1);render();$('protoMessage').textContent='模拟：仅表达层被跳过；必须已履行的玩家动作和 Host 事实不被省略。真实游戏仍待验证。'});
+var decisions=[
+['D-ENTRY-01','已选 OPEN-C / C2-EMOTION 内的 N0→P0→首控→O01 节拍细化','Owner 已选总体方向和 C2-EMOTION 主方案；仅审完整世界 N0 的节奏、P0 衔接、首控时间和 O01 反应；A/B 只作反证，不重投方向。'],
+['D-SPACE-02','2D 地形/路线/遮挡与操作一致','实际路径、角色可见性、相机恢复与地图结构必须一起验证。'],
+['D-ACTOR-03','重要剧情用动作、目光与反应承担情绪','O01/O06/O08 坚持动作因果，单一中景可优先替代大量 CG。'],
+['D-ACTION-04','电影剪辑不能代替玩家攀行/训练/拾取','CH04/CH06–09/CH10 必须有真实动作与可见反馈。'],
+['D-INPUT-05','控制权、Skip、暂停、Save 各自验收','Title/N0/W0/O01/R0/Continue 的真实输入与状态可核对。'],
+['D-SOUND-06','声音与字幕有独立听音验收','本轮未听验，不得声称任何具体电影声桥已复用或通过。']
+];
+decisions.forEach(function(d){var div=document.createElement('div');div.className='choice';div.innerHTML='<div><strong>'+d[0]+' · '+d[1]+'</strong><div class="entry">'+d[2]+'</div></div><div><label class="tag" for="pick-'+d[0]+'">本次审查草案</label><select id="pick-'+d[0]+'"><option value="待决定">待决定</option><option value="建议采纳">建议采纳</option><option value="修改后再审">修改后再审</option><option value="暂缓">暂缓</option><option value="不采纳">不采纳</option></select></div>';$('decisionHost').appendChild(div)});
+function collect(){var lines=['AI 游戏｜WEB-DESIGN R2D-DEC-001 Owner 审查草稿','时间基线 2026-11-04；文档仅为待审设计，不自动批准或派工','','各项决定：'];decisions.forEach(function(d){lines.push(d[0]+' '+d[1]+': '+$('pick-'+d[0]).value)});lines.push('','总体意见：',$('ownerNote').value.trim()||'（无）','','此文本需 Owner 在正式渠道确认才构成决定。');return lines.join('\n')}
+$('showReview').addEventListener('click',function(){$('reviewOutput').hidden=false;$('reviewOutput').value=collect();$('copyMessage').textContent='已生成文本，可手动复制；尚未提交。'});
+$('copyReview').addEventListener('click',function(){var s=collect();$('reviewOutput').hidden=false;$('reviewOutput').value=s;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(function(){$('copyMessage').textContent='已复制文本（并未自动提交）。'},function(){$('copyMessage').textContent='自动复制受浏览器限制，请从下方文本手动复制。'});}else{$('reviewOutput').select();document.execCommand('copy');$('copyMessage').textContent='已尝试复制；如失败请手动复制。';}});
+render();
+})();
+</script></body></html>

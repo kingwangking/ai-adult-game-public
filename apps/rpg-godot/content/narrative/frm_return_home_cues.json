@@ -1,0 +1,101 @@
+{
+  "contract": {
+    "candidate_status": "registered_in_host_catalog_no_rewards",
+    "event_id": "frm_event_frm_return_home",
+    "map_id": "frm_map_rural_village",
+    "host_story_flag_target": "frm.story.frm_return_home.completed",
+    "skip_policy": "skip_and_resolve",
+    "trigger_location_note": "The proposed trigger is Han's home village. Earlier CH0096-0098 events are presented as authored summary/retrospective cues; this does not claim they all take place on the village map.",
+    "source_chapter_ids": ["CH0096", "CH0097", "CH0098", "CH0099"],
+    "book_id": "BOOK-FRM",
+    "asset_rights": "local_internal_unlicensed",
+    "external_media": [],
+    "age_and_consent_guard": "The village wedding is distant and nonsexual. Han's sister is about sixteen or seventeen in CH0099; her wishes are not stated. No encounter, dialogue, or consent claim is added."
+  },
+  "beats": [
+    {
+      "cue_id": "frm_return_home_talisman_limits",
+      "inspect_cue_id": "frm_return_home_talisman_limits_inspected",
+      "source_chapter_ids": ["CH0096"],
+      "time_mode": "authored_summary",
+      "perspective": "Han Li's own test of this gray sword talisman; observations are not universal rules for all talismans.",
+      "title": "CH0096｜小剑符的边界",
+      "body": "韩立以长春功第八层为基准测试这枚小剑符：完整驱动约一刻钟，二十丈内操纵较稳，三十丈外会坠回符箓形态。数次使用后，符纸上的寒光也逐渐减弱。这里记录的是他对这一枚符箓的亲测。",
+      "detail": "这组限制属于韩立对小剑符的观察；他对金色护罩符的相似判断仍只是推测。",
+      "visual": "talisman_limits",
+      "audio_caption": "神手谷的轻风与一声合成短音"
+    },
+    {
+      "cue_id": "frm_return_home_departure_from_seven_xuan",
+      "inspect_cue_id": "frm_return_home_departure_inspected",
+      "source_chapter_ids": ["CH0096", "CH0097"],
+      "time_mode": "authored_summary",
+      "perspective": "A retrospective of Han Li's departure; the village map is the trigger location, not the sect meeting location.",
+      "title": "CH0097｜提前离山",
+      "body": "厉飞雨带来门内对韩立的传闻后，韩立约定次日会面。天刚亮，他便提前独自去见王绝楚，提出一笔交易，并在原定中午会面前离开彩霞山。原文在此没有展开交易的具体条款。",
+      "detail": "离门是已发生的主线事实。此段不提供改写交易条件、留下门中或改变离山结果的分支。",
+      "visual": "gate_departure",
+      "audio_caption": "破晓山风与远去的脚步音"
+    },
+    {
+      "cue_id": "frm_return_home_letter_and_medicine",
+      "inspect_cue_id": "frm_return_home_letter_inspected",
+      "source_chapter_ids": ["CH0098"],
+      "time_mode": "narrative_cutaway",
+      "perspective": "A brief narrator-side view of what Li Feiyu finds after Han has left; this is not an interaction Han witnesses.",
+      "title": "CH0098｜药瓶与便笺",
+      "body": "韩立离开彩霞山后，厉飞雨在屋内发现数只小药瓶和一张简短便笺。信中说明药物是为他调配，希望能延长些寿命，也告知韩立已经离门远行。文字在此以原创摘要呈现，不复刻原信。",
+      "detail": "道具只作为叙事画面出现：Stage 不把药物加入背包、不改变人物状态，也不结算奖励。",
+      "visual": "medicine_letter",
+      "audio_caption": "室内静音，纸页与木桌的轻触音由程序合成"
+    },
+    {
+      "cue_id": "frm_return_home_later_years_timecard",
+      "inspect_cue_id": "frm_return_home_later_years_inspected",
+      "source_chapter_ids": ["CH0098"],
+      "time_mode": "summary_only_not_real_time_play",
+      "perspective": "Explicit narrator-side future summary; Han Li does not know these later events at the time of departure.",
+      "title": "CH0098｜多年后的回顾 · 时间卡",
+      "body": "【后续数年 · 叙事摘要，不作即时游玩】韩立离开后，王绝楚收厉飞雨为关门弟子并扶正其堂主之职。数年后，王绝楚曾为韩立三叔的帮规之事保下他；更久以后，王绝楚多次重伤，靠药瓶中的药丸支撑，去世后才留下药名与余药记录。",
+      "detail": "这是小说叙述的后续回顾，不是韩立当下所知，也不是要求玩家扮演多年间的即时事件。",
+      "visual": "later_years_timecard",
+      "audio_caption": "时间卡以低音合成音标记；没有多年实时模拟"
+    },
+    {
+      "cue_id": "frm_return_home_five_day_journey",
+      "inspect_cue_id": "frm_return_home_journey_inspected",
+      "source_chapter_ids": ["CH0098", "CH0099"],
+      "time_mode": "summary_only_five_day_travel",
+      "perspective": "Han Li travels toward his birthplace by carriage with Qu Hun; the five-day journey is compressed into a time card.",
+      "title": "CH0098–0099｜五日车程 · 时间卡",
+      "body": "韩立与曲魂乘车东行，目的地是韩立出生的山边小村。车程以五日时间卡压缩呈现；本舞台不把数日路途伪装成一段即时探索，也不建立未核实的沿途地图。",
+      "detail": "村庄与家人的远望来自 CH0099；马车路程与时长来自 CH0098–0099。",
+      "visual": "five_day_carriage",
+      "audio_caption": "木轮节奏与风声由代码合成，不引用外部音源"
+    },
+    {
+      "cue_id": "frm_return_home_distant_wedding_and_parents",
+      "inspect_cue_id": "frm_return_home_distant_family_inspected",
+      "source_chapter_ids": ["CH0099"],
+      "time_mode": "source_event_summary",
+      "perspective": "Han Li watches from a tree near the village wedding and recognizes his parents; he does not approach or reunite with them.",
+      "title": "CH0099｜村口远望",
+      "body": "五日后，韩立在村外停下，听见家中婚庆的乐声。他只在树后远望小妹与年迈父母；待彩车远去、记下亲人的面容后，便转身离开，没有上前相认。小妹当时约十六七岁，原文没有说明她对婚事的直接意愿。",
+      "detail": "婚礼只作为远处的家庭场景；不增添与家人的对话、重逢、亲密内容或对小妹意愿的判断。",
+      "visual": "distant_family_wedding",
+      "audio_caption": "婚庆乐器只以远处的程序化柔和音型表现"
+    },
+    {
+      "cue_id": "frm_return_home_walk_away",
+      "inspect_cue_id": "frm_return_home_walk_away_inspected",
+      "source_chapter_ids": ["CH0099"],
+      "time_mode": "source_event_summary",
+      "perspective": "The fixed closing image is Han Li leaving the village and continuing his own journey.",
+      "title": "CH0099｜继续远行",
+      "body": "韩立把父母与至亲的面容留在记忆里，再次走出村口，继续踏上远行之路。舞台以一条渐远的山路收束，不生成新的家庭会面或改变原著离开的结果。",
+      "detail": "结束按钮只结束这段演出；Stage 的完成信号不是 Host 结算或 Canon 写入。",
+      "visual": "walk_away",
+      "audio_caption": "村中声景渐远，留下原创合成的行路主题"
+    }
+  ]
+}

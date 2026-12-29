@@ -1,0 +1,90 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/comic_stage.gd" id="1"]
+
+
+[node name="Stage" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.09, 0.13, 0.96)
+
+[node name="Header" type="Label" parent="."]
+offset_left = 34.0
+offset_top = 20.0
+offset_right = 603.0
+offset_bottom = 61.0
+theme_override_font_sizes/font_size = 27
+text = "漫画 / 分格与可检查细节"
+[node name="PanelA" type="ColorRect" parent="."]
+offset_left = 34.0
+offset_top = 85.0
+offset_right = 214.0
+offset_bottom = 211.0
+color = Color(0.23, 0.31, 0.39, 1)
+
+[node name="PanelA/Text" type="Label" parent="PanelA"]
+offset_left = 14.0
+offset_top = 27.0
+offset_right = 165.0
+offset_bottom = 111.0
+text = "第一格\n主角踏上石桥"
+
+[node name="PanelB" type="ColorRect" parent="."]
+offset_left = 231.0
+offset_top = 85.0
+offset_right = 411.0
+offset_bottom = 211.0
+color = Color(0.31, 0.28, 0.39, 1)
+
+[node name="PanelB/Text" type="Label" parent="PanelB"]
+offset_left = 14.0
+offset_top = 27.0
+offset_right = 165.0
+offset_bottom = 111.0
+text = "第二格\n远处旧钟轻响"
+
+[node name="PanelC" type="ColorRect" parent="."]
+offset_left = 428.0
+offset_top = 85.0
+offset_right = 611.0
+offset_bottom = 211.0
+color = Color(0.35, 0.30, 0.24, 1)
+
+[node name="PanelC/Text" type="Label" parent="PanelC"]
+offset_left = 14.0
+offset_top = 27.0
+offset_right = 165.0
+offset_bottom = 111.0
+text = "第三格\n门楣上有纹章"
+
+[node name="Detail" type="Label" parent="."]
+offset_left = 41.0
+offset_top = 228.0
+offset_right = 603.0
+offset_bottom = 277.0
+text = "可以点击检查第三格的秘密。"
+
+[node name="Inspect" type="Button" parent="."]
+offset_left = 60.0
+offset_top = 298.0
+offset_right = 244.0
+offset_bottom = 343.0
+text = "检查第三格"
+[node name="Next" type="Button" parent="."]
+offset_left = 428.0
+offset_top = 299.0
+offset_right = 612.0
+offset_bottom = 343.0
+text = "继续 / 返回故事"

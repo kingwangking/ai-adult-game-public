@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FRMArtFrames" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/frm/reuse/frm_art_frames.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/art_bindings/home-walk-source.tres" id="2"]
+[ext_resource type="SpriteFrames" path="res://resources/art_bindings/home-walk-recipe.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+source = ExtResource("2")
+frames = ExtResource("3")
+frame_size = Vector2i(318, 699)
+required_animations = {&"walk_back": 4}
+default_animation = &"walk_back"

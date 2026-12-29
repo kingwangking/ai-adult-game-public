@@ -1,0 +1,144 @@
+{
+  "schema": "frm-nps-cue-v1",
+  "candidate_only": false,
+  "integration_status": "registered_in_host_catalog_no_rewards",
+  "event_id": "frm_event_caixia_raid",
+  "map_id": "u3_frm_map_caixia_gate_cliff",
+  "source_chapters": [
+    "CH0076", "CH0077", "CH0078", "CH0079", "CH0080", "CH0081", "CH0082",
+    "CH0083", "CH0084", "CH0085", "CH0086", "CH0087", "CH0088", "CH0089",
+    "CH0090", "CH0091", "CH0092", "CH0093", "CH0094", "CH0095"
+  ],
+  "canonical_timepoint": "After CH0074 establishes Han Li at eighteen and CH0075 establishes the eighth layer of Changchun Gong, during the Seven Xuan raid and the five-day aftermath in CH0076-0095.",
+  "provenance": {
+    "book_id": "BOOK-FRM",
+    "local_source_paths": [
+      "02_chapters/CH0076.txt", "02_chapters/CH0077.txt", "02_chapters/CH0078.txt",
+      "02_chapters/CH0079.txt", "02_chapters/CH0080.txt", "02_chapters/CH0081.txt",
+      "02_chapters/CH0082.txt", "02_chapters/CH0083.txt", "02_chapters/CH0084.txt",
+      "02_chapters/CH0085.txt", "02_chapters/CH0086.txt", "02_chapters/CH0087.txt",
+      "02_chapters/CH0088.txt", "02_chapters/CH0089.txt", "02_chapters/CH0090.txt",
+      "02_chapters/CH0091.txt", "02_chapters/CH0092.txt", "02_chapters/CH0093.txt",
+      "02_chapters/CH0094.txt", "02_chapters/CH0095.txt",
+      "03_source_packs/CH0081-0090.txt",
+      "03_source_packs/CH0091-0100.txt"
+    ],
+    "source_authority": "Direct chapter text in the local BOOK-FRM source packet; the chapter-pack paths are navigation aids.",
+    "knowledge_boundary": "Han sees the warning, his own route, the demonstrated small-hall mechanism and the fight. Li Feiyu's ambush account remains testimony. Enemy planning and hidden motives are not narrated as Han's knowledge.",
+    "asset_rights": "local_internal_unlicensed",
+    "novel_adaptation_rights": "internal_rnd_only_not_cleared_for_distribution",
+    "age_content_note": "Han Li is eighteen after the CH0074 time jump. This Stage has no sexual content. Zhang Xiu'er is not sexualized or used in relationship mechanics; the earlier source places her at about fifteen or sixteen and this range does not establish adulthood.",
+    "adaptation_note": "Reconnaissance route geometry, input timing, beat pacing, camera movement, roster counting and all numerical gameplay feedback are explicit local presentation/gameplay adaptations. They do not change the fixed story outcome."
+  },
+  "host_event_contract": {
+    "map_id": "u3_frm_map_caixia_gate_cliff",
+    "host_story_flag": "frm.story.caixia_raid.completed",
+    "skip_policy": "skip_and_resolve",
+    "rewards": [],
+    "host_effects": []
+  },
+  "media": ["text", "code_drawn_camera", "player_action", "procedural_sound"],
+  "external_asset_refs": [],
+  "beats": [
+    {
+      "beat_id": "frm_caixia_night_alarm",
+      "cue_id": "frm_caixia_warning_sound_and_firelight",
+      "source_chapters": ["CH0076"],
+      "title": "CH0076｜警声与火光",
+      "body": "尖锐警哨划破夜谷，梆声、钟声与呼喊随之响起。韩立登高，只见山上火光与混乱人影。",
+      "detail": "先听清警声，再查看山上火光。厉飞雨尚未带回谈判队的消息。",
+      "visual": "night_alarm",
+      "operation": "recon"
+    },
+    {
+      "beat_id": "frm_caixia_li_testimony_and_route",
+      "cue_id": "frm_caixia_li_report_to_li_house",
+      "source_chapters": ["CH0077", "CH0080"],
+      "title": "CH0077–CH0080｜听取回报，赶往李宅",
+      "body": "厉飞雨讲述谈判队遭连珠弩伏击、分散突围及途中听闻。韩立决定先去李宅会合。",
+      "detail": "听完厉飞雨的回报，选一条取景路线，向李宅推进三步。",
+      "visual": "route_choice",
+      "operation": "route"
+    },
+    {
+      "beat_id": "frm_caixia_forest_capture",
+      "cue_id": "frm_caixia_quhun_captures_blue_officer",
+      "source_chapters": ["CH0078", "CH0079"],
+      "title": "CH0078–CH0079｜林边伏击",
+      "body": "谷口脚步逼近。韩立止住厉飞雨，命曲魂活捉蓝衣执法，其余来敌被杀。联军动向随后由厉飞雨转述。",
+      "detail": "脚步声正在逼近。等光点进入亮区，再按下操作，跟上林边伏击的节拍。",
+      "visual": "forest_approach",
+      "operation": "timing"
+    },
+    {
+      "beat_id": "frm_caixia_peak_disguise",
+      "cue_id": "frm_caixia_disguised_peak_entry",
+      "source_chapters": ["CH0080", "CH0084"],
+      "title": "CH0080–CH0084｜混入落日峰",
+      "body": "得知李长老与张袖儿已上峰，韩立、厉飞雨换断水门衣混入；曲魂留山下。",
+      "detail": "曲魂留在山下。选好观察角度，跟随换装后的两人混入峰上。",
+      "visual": "peak_disguise",
+      "operation": "movement"
+    },
+    {
+      "beat_id": "frm_caixia_peak_trap_demo",
+      "cue_id": "frm_caixia_small_hall_trap_demonstration",
+      "source_chapters": ["CH0083", "CH0084"],
+      "title": "CH0083–CH0084｜山腹机关示警",
+      "body": "王绝楚称落日峰设有机关。二号机关启动，地面震动，小石殿塌陷成坑。",
+      "detail": "王绝楚以整峰机关相威胁；眼前实际塌陷的，只有一座小石殿。",
+      "visual": "small_hall_collapse",
+      "operation": "trap_timing"
+    },
+    {
+      "beat_id": "frm_caixia_death_contract",
+      "cue_id": "frm_caixia_fifty_each_death_contract",
+      "source_chapters": ["CH0085", "CH0086", "CH0087"],
+      "title": "CH0085–CH0087｜死契血斗",
+      "body": "双方签下死契，各出五十人混战；仅一方全灭，另一方才能离场。厉飞雨与韩立先后决定参战。",
+      "detail": "分别核对两边名册，双方各五十人。一方全灭，另一方才能离场。",
+      "visual": "death_contract",
+      "operation": "roster"
+    },
+    {
+      "beat_id": "frm_caixia_gold_shield",
+      "cue_id": "frm_caixia_yellow_talisman_shield",
+      "source_chapters": ["CH0088", "CH0089", "CH0090"],
+      "title": "CH0088–CH0090｜金色护罩",
+      "body": "黄符化作金罩。天眼只能看出金光上人法力较弱；师叔重击后，凹陷很快复原。",
+      "detail": "等光点进入亮区，跟上三次重击。金罩虽会凹陷，却随即复原。",
+      "visual": "gold_shield",
+      "operation": "shield_timing"
+    },
+    {
+      "beat_id": "frm_caixia_gray_talisman",
+      "cue_id": "frm_caixia_gray_sword_talisman_captured",
+      "source_chapters": ["CH0090", "CH0091", "CH0092"],
+      "title": "CH0090–CH0092｜夺下灰色符箓",
+      "body": "灰芒击杀一位师叔；另两位出战，儒生身亡、灰衣剑客重伤。韩立以驱物术截下灰芒，认出小剑符箓。",
+      "detail": "盯住灰芒回旋，等光点进入亮区，随韩立对准那张小剑符。",
+      "visual": "gray_talisman",
+      "operation": "talisman_timing"
+    },
+    {
+      "beat_id": "frm_caixia_fixed_victory",
+      "cue_id": "frm_caixia_goldlight_and_jia_defeated",
+      "source_chapters": ["CH0093", "CH0094"],
+      "title": "CH0093–CH0094｜七玄门胜局",
+      "body": "韩立以火弹击杀金光上人，又以身法击杀贾天龙，七玄门获胜。",
+      "detail": "先跟上撤罩后的火光，再跟上连弩之后的身法，完成两次节拍。",
+      "visual": "fixed_victory",
+      "operation": "final_timing"
+    },
+    {
+      "beat_id": "frm_caixia_withdrawal",
+      "cue_id": "frm_caixia_retreat_and_false_rumor",
+      "source_chapters": ["CH0095"],
+      "title": "CH0095｜离峰与流言",
+      "body": "联军撤离，韩立下峰找到曲魂，五日后回神手谷。其后流传他遭天雷击死的讹言。",
+      "detail": "核对亲历的战况与坊间流言：韩立已活着回到神手谷，天雷死讯只是讹传。",
+      "visual": "retreat_rumor",
+      "operation": "rumor_check"
+    }
+  ]
+}

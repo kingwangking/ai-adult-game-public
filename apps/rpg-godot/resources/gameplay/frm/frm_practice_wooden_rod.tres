@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DataWeapon" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://items/weapons/data_weapon.gd" id="1_weapon"]
+
+[resource]
+resource_name = "草人练习木条（游戏化适配）"
+script = ExtResource("1_weapon")
+power = 1
+speed = 0.45
+hide_from_inventory = false

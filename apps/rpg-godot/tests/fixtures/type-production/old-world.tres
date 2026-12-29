@@ -1,0 +1,225 @@
+[gd_resource type="Resource" script_class="SaveFileManager" format=3]
+
+[ext_resource type="Script" path="res://scripts/data_game.gd" id="1_ryd0o"]
+[ext_resource type="Script" path="res://entities/player/data_player.gd" id="2_5156w"]
+[ext_resource type="Script" path="res://items/content_item.gd" id="3_rrlxn"]
+[ext_resource type="Script" path="res://scripts/SaveFileManager.gd" id="4_ohxyu"]
+[ext_resource type="Resource" path="res://resources/gameplay/frm/frm_item_firewood.tres" id="4_rrlxn"]
+[ext_resource type="Resource" path="res://resources/gameplay/frm/frm_item_red_berries.tres" id="5_ohxyu"]
+
+[sub_resource type="Resource" id="Resource_rrlxn"]
+script = ExtResource("1_ryd0o")
+level = "res://scenes/levels/frm_han_village.tscn"
+quest_state = {
+"frm.story.departure.completed": {
+"activation_id": "frm_event_departure_from_home",
+"status": "completed"
+}
+}
+npc_personal_state = {
+"frm_char_han_third_uncle": {
+"frm_character_explore": {
+"interaction_count": 1,
+"last_topic_id": "family",
+"private_memories": ["frm_char_han_third_uncle.family"],
+"schema_version": 1,
+"topic_first_seen_at": {
+"family": 1
+},
+"topics_seen": ["family"]
+}
+}
+}
+map_exploration_state = {
+"by_map": {
+"frm_map_rural_village": ["creek_stones"]
+},
+"schema_version": 1
+}
+
+[sub_resource type="Resource" id="Resource_q0c5x"]
+script = ExtResource("3_rrlxn")
+item = ExtResource("4_rrlxn")
+quantity = 1
+
+[sub_resource type="Resource" id="Resource_xexq8"]
+script = ExtResource("3_rrlxn")
+item = ExtResource("5_ohxyu")
+quantity = 1
+
+[sub_resource type="Resource" id="Resource_2go3n"]
+script = ExtResource("2_5156w")
+position = Vector2(555, 355)
+facing = Vector2(1, 0)
+hp = 20
+max_hp = 20
+inventory = Array[ExtResource("3_rrlxn")]([SubResource("Resource_q0c5x"), SubResource("Resource_xexq8")])
+experience = 3
+
+[resource]
+script = ExtResource("4_ohxyu")
+nodes_data = Dictionary[String, Variant]({
+"/root/Level/FRMCampaignState": {
+"bottle_nights_observed": 0,
+"changchun_gong_layer": 0,
+"chapter_id": "frm_opening",
+"flags": {
+"frm_antidote_test_failed": false,
+"frm_bamboo_slope": false,
+"frm_basic_dummy_practice": false,
+"frm_bottle_cycle_confirmed": false,
+"frm_bottle_green_drop_seen": false,
+"frm_bottle_sealed_examined": false,
+"frm_caixia_infiltration_started": false,
+"frm_caixia_mechanism_observed": false,
+"frm_caixia_raid_completed": false,
+"frm_caixia_scouting_completed": false,
+"frm_capsule_poison_revealed": false,
+"frm_chapter_one_complete": false,
+"frm_chapter_two_complete": false,
+"frm_corpse_insect_threat": false,
+"frm_elder_treatment_started": false,
+"frm_eye_sight_partial_success": false,
+"frm_fifth_layer_reached": false,
+"frm_fireball_close_contact_used": false,
+"frm_fireball_partial_success": false,
+"frm_fireball_unlocked": false,
+"frm_first_layer_passed": false,
+"frm_formal_disciple": false,
+"frm_formula_exam_passed": false,
+"frm_formula_instruction": false,
+"frm_four_years_later": false,
+"frm_fourth_layer_reached": false,
+"frm_gate_briefing": false,
+"frm_gathered_firewood": true,
+"frm_gathered_herbs": false,
+"frm_gathered_red_berries": true,
+"frm_green_bottle_found": false,
+"frm_herbs_matured": false,
+"frm_iron_slave_bound": false,
+"frm_iron_slave_captured_han": false,
+"frm_last_two_layers_found": false,
+"frm_li_chang_treatment_completed": false,
+"frm_li_girl_observed": false,
+"frm_li_medical_aid": false,
+"frm_li_practice_unlocked": false,
+"frm_li_stream_found": false,
+"frm_li_threat_survived": false,
+"frm_luo_yan_step_practiced": false,
+"frm_luo_yan_step_unlocked": false,
+"frm_luo_yan_step_used": false,
+"frm_maid_offer_refused": false,
+"frm_manuals_studied": false,
+"frm_medical_duties_taken": false,
+"frm_medicine_studied": false,
+"frm_mo_confession_heard": false,
+"frm_mo_dead": false,
+"frm_mo_encounter_exhaustion": false,
+"frm_mo_encounter_started": false,
+"frm_mo_left_hand_numb": false,
+"frm_mo_letter_read": false,
+"frm_mo_medicine_instruction": false,
+"frm_mo_refused_weapon_lessons": false,
+"frm_mo_spike_grazed": false,
+"frm_mo_transfer_aftermath_event_requested": false,
+"frm_mo_transfer_failed": false,
+"frm_other_intro_spells_unlearned": false,
+"frm_peak_foot_injury": false,
+"frm_poisoned_elder_call_received": false,
+"frm_private_valley_granted": false,
+"frm_qingniu_rest": false,
+"frm_quhun_named": false,
+"frm_rabbit_test_failed": false,
+"frm_record_disciple": false,
+"frm_return_home_completed": false,
+"frm_ritual_room_destroyed": false,
+"frm_ritual_talisman_bound": false,
+"frm_rock_face": false,
+"frm_rope_climb": false,
+"frm_seven_xuan_departure_started": false,
+"frm_shenshou_arrival": false,
+"frm_six_months_later": false,
+"frm_sixth_layer_reached": false,
+"frm_spectated_li_bout": false,
+"frm_spectated_wang_bout": false,
+"frm_spies_reported_to_li": false,
+"frm_spoke_with_family": true,
+"frm_straw_practice_gear_owned": false,
+"frm_straw_practice_gear_removed": false,
+"frm_third_uncle_visit": true,
+"frm_training_dummy_unlocked": false,
+"frm_valley_bell_rule_set": false,
+"frm_wang_hufa_escort": false,
+"frm_wanted_weapon_lessons": false,
+"frm_wind_art_training_completed": false,
+"frm_wind_art_unlocked": false,
+"frm_wind_art_used": false,
+"frm_xp_dummy_awarded": false,
+"frm_xp_exam_awarded": false,
+"frm_xp_first_layer_awarded": false,
+"frm_xp_herbs_awarded": false,
+"frm_xp_peak_awarded": false,
+"frm_xp_trial_awarded": false,
+"frm_xp_village_awarded": true,
+"frm_yu_dead": false,
+"frm_yu_memory_limit_known": false,
+"frm_yu_poisoned": false,
+"frm_zhang_tie_meal": false,
+"frm_zhang_tie_observed_bout": false
+},
+"formula_sessions": 0,
+"last_map_id": "frm_map_rural_village",
+"li_sparring_replays": 0,
+"mo_encounter_phase": 0,
+"opening_ch10_bottle_state": "none",
+"opening_ch10_observations": {},
+"protagonist_age_max": 10,
+"protagonist_age_min": 10,
+"revision": 5,
+"schema_version": 3
+}
+})
+player_data = Dictionary[int, ExtResource("2_5156w")]({
+1: SubResource("Resource_2go3n")
+})
+game_data = SubResource("Resource_rrlxn")
+nps_activations = {
+"frm_event_departure_from_home": {
+"allowed_effects": {},
+"business_plan": {
+"story_flag": "frm.story.departure.completed"
+},
+"checkpoints": {},
+"contract_scope": "authored_story",
+"contract_version": 1,
+"event_id": "frm_event_departure_from_home",
+"mandatory": [],
+"outcome": {
+"activation_id": "frm_event_departure_from_home",
+"business_effects": {
+"status": "completed",
+"story_flag": "frm.story.departure.completed"
+},
+"event_id": "frm_event_departure_from_home",
+"intent": "skip",
+"reward_key": "frm_event_departure_from_home:event_reward_once",
+"status": "committed"
+},
+"skip_policy": "skip_and_resolve",
+"status": "committed",
+"version": 2
+}
+}
+nps_presentations = {
+"frm_event_departure_from_home": {
+"checkpoint": {
+"cue_id": "home_at_night",
+"event_id": "frm_event_departure_from_home",
+"local_elapsed": 0.0,
+"version": 1
+},
+"contract_version": 1,
+"edition_id": "departure-technical-v1",
+"stage_id": "departure"
+}
+}

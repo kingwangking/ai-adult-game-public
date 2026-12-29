@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/frm_world_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scripts/frm/frm_han_village_player_art_trial.gd" id="2_player_art_trial"]
+[ext_resource type="Resource" path="res://resources/maps/frm/village-assembly.tres" id="3_assembly"]
+
+[node name="Level" instance=ExtResource("1_base")]
+map_id = "frm_map_rural_village"
+map_assembly = ExtResource("3_assembly")
+source_chapters = "BOOK-FRM CH0001-CH0002 · 山边小村与青牛镇"
+
+[node name="P1" parent="Entities" index="0"]
+position = Vector2(160, 320)
+
+[node name="CH0001PlayerArtTrial" type="Node" parent="."]
+script = ExtResource("2_player_art_trial")
+

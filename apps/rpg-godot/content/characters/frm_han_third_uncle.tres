@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_han_third_uncle"
+display_name = "韩立三叔"
+source_chapters = PackedStringArray("CH0001", "CH0002")
+first_available_chapter = 1
+last_available_chapter = 2
+age_certainty = &"numeric_unknown"
+age_exact = -1
+age_minimum = -1
+age_maximum = -1
+adult_status = &"confirmed"
+age_evidence_chapter = &"CH0001"
+timepoint_ids = PackedStringArray("frm_t0_village", "frm_t1_admission")
+identity_summary = "Han Li's adult relative, a town tavern manager and a Seven Xuan outer member who recommends him for intake."
+voice_direction = "Practical and encouraging, with attention on the family's opportunity and the immediate trip."
+knowledge_scope = "The family discussion, his own recommendation, and his work in Qingniu Town; his exact age remains unknown."
+knowledge_facts = Array[Dictionary]([{"id": &"uncle.family_decision", "available_at": 1, "source_chapter": &"CH0001", "kind": &"personal", "summary": "我把参加七玄门入门试炼的机会告诉家里；家人答应后，韩立在我的支持下动身。"}, {"id": &"uncle.recommendation", "available_at": 1, "source_chapter": &"CH0001", "kind": &"personal", "summary": "我是七玄门外门弟子，可以推荐侄子参加入门试炼。"}, {"id": &"uncle.qingniu_tavern", "available_at": 2, "source_chapter": &"CH0002", "kind": &"personal", "summary": "我在青牛镇经营客店；韩立在那里等候时，我去与七玄门的接引护法会面。"}])
+explore_topics = PackedStringArray("family", "recommendation", "town", "unknown")
+presence_routes = Array[Dictionary]([{"map_id": "frm_map_rural_village", "location_id": "third_uncle", "from_chapter": 1, "through_chapter": 1, "source_chapter": "CH0001", "facing": "left"}, {"map_id": "frm_map_qingniu_town", "location_id": "third_uncle_town", "from_chapter": 2, "through_chapter": 2, "source_chapter": "CH0002", "facing": "down"}])
+world_reactions = Array[Dictionary]([{"activity_id": &"discovery", "map_id": "frm_map_rural_village", "location_id": "third_uncle", "from_chapter": 1, "through_chapter": 1, "topic_id": &"family", "text": "眼力不错，连溪边的旧石刻也留意到了。先记下来，路还长着呢。", "repeat_text": "嗯，记下就好，赶路要紧。"}])
+dialogue_path = "res://dialogues/frm_han_third_uncle.dialogue"
+asset_rights = &"local_internal_unlicensed"

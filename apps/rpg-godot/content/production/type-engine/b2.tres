@@ -1,0 +1,7 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/content/production_batch.gd" id="1"]
+[resource]
+script = ExtResource("1")
+batch_id = "type_engine_b2"
+roots = Array[String](["res://content/production/type-engine/practice-station.tscn"])
+entry_scenes = Array[String](["res://content/production/type-engine/practice-world.tscn"])

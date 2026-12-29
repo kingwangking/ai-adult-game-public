@@ -1,0 +1,31 @@
+# P1-BOOT-131-02 — actual ZIP and embedded-PCK audit
+
+2026-10-26, GAME-R audited the actual existing package; GAME-I integrates these artifacts. No game re-export, private media upload, paid dependency, custom PCK parser or new audit platform was used. Godot4.7.2's existing native pack reader mounted the actual attached PCK in an empty headless project with no game autoloads.
+
+## Artifact and scope
+
+| Artifact | Actual result |
+| --- | --- |
+| Original five-member ZIP, SHA `FB81BE595388D86C9FB50E0A71FB5F2BE92C982AC86700ECF119BACAA40A761F` | **FAIL software notices**: application/addon notices existed in Git but were absent from ZIP/PCK. Original failure retained; no safety PASS inferred from paths alone. |
+| Notice-only corrected ZIP,42,158,684B | SHA **`44485A07AC7A1799BA68D4E7D03DCBB78BAE54C099C7B17A0DFE14A5E226730A`**;8 expected members/CRC/streamed member hash and size verified. [Complete eight-member table](notice-zip-audit/notice-zip-members.tsv), [JSON](notice-zip-audit/notice-zip-members.json), [independent receipt](notice-zip-audit/notice-zip-audit-receipt.md). |
+| Unchanged GUI executable / attached PCK |114,831,280B; SHA `C6F2F283F9256735240C6DD82A30E21DF3E348CDD8E346E93F24D2561AA5CF6F`. Console50,176B; SHA `DC8BFC5F745CCAE66462E0E3109D91EA5A75409E37C7817CDC9B209C9E8910EB`. Both byte-identical to the actual GUI-tested26136 export, so no repeated full GUI/export for adding notices. |
+| Software notices | Complete app/template and Dialogue Manager MIT texts; Godot4.7.2 full engine text,19 license bodies,102 copyright component records. Captured API scalar coverage1/1,38/38,1050/1050. Source Git blobs vs working/ZIP bytes differ only by documented newline conversion. Three packaged notices also match their working source bytes exactly. No story/art/public-release permission follows. |
+| Exact provenance | Binary export source **`26136d2ef8d48dd336904d3771620c29c8c7806c`**; notice-only code/source **`cfcbc99768ddfa4adc05773b487847fb46880b0e`**. The manifest preserves both and the old ZIP SHA; it does not call the later packaging commit the exported game source. |
+
+Local corrected ordinary entry: `D:\Dev\Repos\_verification\bootstrap-playable-v0-notices-20261026\extracted\Start-Internal-Playtest.cmd`. It is a fresh isolated profile by default; the earlier GUI saves remain in their separate verification directories. Do not claim this repack has been run through new GUI simply because its binaries match; the actual GUI evidence belongs to the byte-identical26136 export and is linked in the parent packet.
+
+## Actual embedded content
+
+[PCK total receipt](pck-closure-audit/pck-total-receipt.md) and [all939 path/byte/SHA rows](pck-resource-listing.tsv) cover **939 resources /11,700,252B**, zero open failures. [Reverse closure](pck-closure-audit/pck-closure.tsv) leaves **zero unexplained paths/types**:212 generated artifacts exactly match clean staging;2 generated cache metadata entries differ and are explicitly listed;400 remaps,243 compiled-script/source paths,24 exact direct stage resources,56 import sidecars,1 exported project config and1 official engine ICU resource. Native [remap/import parsing](pck-closure-audit/godot-relations.stdout.txt) resolves all source/target references. The310 source-only/unexported files are not unknown PCK members.
+
+Actual resource-byte scanning found no high-confidence credential/private-key/workstation-path or private-art path hits. Four JSON resources contain14 `BOOK-FRM` occurrences; these were inspected as provenance/book/source-reference values, not a copied full novel. Two apparent `CC0` hits are substrings inside generated resource identifiers, not asset-rights assertions. [Finding rows](pck-content-findings.tsv), inspection scripts and stdout preserve these outcomes without copying resource payloads. Hash-only comparison against188 existing private trial files found0 exact byte matches; it is not proof against arbitrary transformed/encoded images. Native resource closure additionally traces the imported media to the permitted source assets.
+
+**Limits are part of the result:** ASCII signature matching cannot prove every possible secret/encoded payload absent; compiled GDScript is inventoried and source-mapped, not decompiled. Engine-generated caches/config and ICU data are identified, not claimed to be raw Git-source bytes. Source staging has four real non-newline differences, documented in [drift brief](pck-closure-audit/staging-drift-brief.txt): three language outputs regenerated from the tracked CSV/import recipe; project settings omit a default fractional value and the existing Dialogue Manager plugin adds a tracked dialogue to POT sources. `ui_accept/ui_cancel` are only reordered, not newly bound. No unknown content is silently classified as source-identical. Inherited adaptation/media release rights remain HOLD.
+
+## Reproduction and retained failures
+
+The total receipt gives exact commands. [Empty-project scripts/config](godot-empty-project/) use native `ProjectSettings.load_resource_pack`, `DirAccess`, `FileAccess`, `ConfigFile` and `Engine` APIs. Standard-library ZIP/hash comparison scripts and original stdout/stderr/exit files are adjacent; final enumerator/content/reference/license/ZIP/closure jobs captured actual exit0. Engine version/API outputs are preserved. Full original build logs are in [../logs/build](../logs/build), and original structured build exits remain in the parent fixed result JSON.
+
+Earlier parse failures (`int64`, warning-as-error), an invalid-UTF8 scan attempt, and the intermediate scan that included120B of audit-project configuration remain as failed/superseded artifacts. Final inventory excludes the six exact audit-program/config paths. Do not use the older940/941 counts or call those attempts PASS. No candidate EXE/PCK, private image, player Save or novel payload is committed in this audit packet.
+
+Disposition: **producer package audit complete within the stated scope; P1 closure and `BASELINE_PR_READY_FOR_OWNER_GO` await WEB-COORD's independent exact-HEAD Review.** Main is unchanged; no merge/release GO. E-dialogue ease-of-use, revision idempotence, continuous pacing, real model and final art remain separately tracked P2/product work.

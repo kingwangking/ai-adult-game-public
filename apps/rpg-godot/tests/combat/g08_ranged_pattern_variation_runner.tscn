@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tests/combat/g08_ranged_pattern_variation_runner.gd" id="1_runner"]
+
+[node name="G08RangedPatternVariationRunner" type="Node"]
+script = ExtResource("1_runner")

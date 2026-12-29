@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/frm_qingniu_town.tscn" id="1_town"]
+[ext_resource type="Script" path="res://scenes/levels/frm_opening_town.gd" id="2_opening_town"]
+[ext_resource type="Script" path="res://scripts/frm/frm_opening_town_map_art.gd" id="3_town_art"]
+[ext_resource type="Resource" path="res://resources/maps/frm/frm_opening_town_space.tres" id="4_map_space"]
+
+[node name="Level" instance=ExtResource("1_town")]
+script = ExtResource("2_opening_town")
+map_space = ExtResource("4_map_space")
+source_chapters = "BOOK-FRM CH0002–CH0003 · 青牛镇至七玄门途中"
+
+[node name="FRMMapArt" parent="Layers" index="0"]
+script = ExtResource("3_town_art")
+
+[node name="P1" parent="Entities" index="0"]
+position = Vector2(106, 405)

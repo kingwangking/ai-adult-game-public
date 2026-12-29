@@ -1,0 +1,42 @@
+Bootstrap provenance audit (Git objects only; no asset/document/save copies)
+main: 4f672a5caf1dea0c03d4ae809a4db27fb4dff73f
+source: cbd616332e2db50cd3c61516e26d6a2335f948be
+source parent: f098f32a049eeb766ca19b75f18234a21f1556a1
+merge base: 4f672a5caf1dea0c03d4ae809a4db27fb4dff73f
+Full source path/SHA/byte inventory: bootstrap-source-diff.tsv (3065 changed paths; 3054 A, 11 M, 0 D).
+Full application path/SHA/byte inventory: bootstrap-app-closure.tsv (804 paths; 804 A, 0 M).
+Diff source: local git diff --name-status --no-renames main source and source Git tree; not GitHub compare output.
+Application first-directory counts: .editorconfig=1, .gitattributes=1, .github=1, .gitignore=1, addons=118, components=16, content=19, default_bus_layout.tres=1, dialogues=18, entities=70, export_presets.cfg=1, icon.png=1, icons=5, items=12, LICENSE=1, local=4, NPS-INTEGRATION.md=1, particles=2, project.godot=1, README.md=1, resources=6, scenes=81, scripts=230, shaders=6, tests=183, tilesets=11, tools=12.
+Selected runtime dependency history: bootstrap-core-history.tsv; paths cover project.godot, SaveFileManager, campaign state, NPS Host bridge, and world level. The full 804-path inventory preserves linked scenes/resources/dialogues/addons.
+Frozen source tree contains no internal_art/ subtree, .sav/.save saves, BOOK-FRM path, or EPUB/MOBI/AZW/FB2/DOCX/RTF source-book files. This audit copied no private art, source-book content, saves, screenshots, or historical evidence.
+Tracked backup inventory (14 files; listed in app inventory, not required for smallest bootstrap):
+  enemy-1.png~
+  chara-forest.png~
+  chara-hero.png~
+  swords.png~
+  chest.png~
+  door.png~
+  gate1.png~
+  lever.png~
+  objs1.png~
+  grounds.png~
+  grounds_s.png~
+  tops.png~
+  walls.png~
+  .spikes.png-autosave.kra
+No-reference check: git grep -I -n -F for each of the 14 exact backup basenames against the frozen source returned exit 1/no matches. This checks tracked file contents for references; it does not claim backup contents are absent.
+Initializer false VERIFIED finding (frozen source): lines 104-105 only verify that approved base is an ancestor of fetched remote branch ref. Existing-destination lines 113-117 check branch name, not commit freshness. Lines 132-138 verify only that local HEAD contains approved base and then print VERIFIED; local HEAD is never compared with fetched origin/branch tip. A stale checkout can therefore be labeled VERIFIED. Separate tooling P1, excluded from source inventory and not repaired here.
+Exact relevant source lines (scripts/r2r/Initialize-CampaignWorktrees.ps1):
+104:   if (-not (Test-GitSuccess -Repo $repo -GitArguments @('merge-base','--is-ancestor',$c.Base,$ref))) {
+105:     throw "Campaign $id remote branch does not include its approved baseline. Refuse to create worktree."
+113:     $already = Invoke-GitChecked -Repo $destination -GitArguments @('branch','--show-current')
+114:     if ($already -ne $c.Branch) {
+115:       throw "Worktree at $destination is on '$already', expected '$($c.Branch)'. Refusing change."
+117:     Write-Host ("PRESENT {0}: {1}" -f $id, $destination)
+132:   $head = Invoke-GitChecked -Repo $destination -GitArguments @('rev-parse','HEAD')
+133:   $current = Invoke-GitChecked -Repo $destination -GitArguments @('branch','--show-current')
+134:   if ($current -ne $c.Branch) { throw "Campaign $id wrong local branch after worktree creation" }
+135:   if (-not (Test-GitSuccess -Repo $destination -GitArguments @('merge-base','--is-ancestor',$c.Base,'HEAD'))) {
+136:     throw "Campaign $id current HEAD does not contain required approved baseline."
+138:   Write-Host ("VERIFIED {0}: branch={1} head={2}" -f $id, $current, $head)
+The backup files are deliberately not copied by this audit; packaging/staging exclusion behavior is a separate bootstrap-tooling follow-up.

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FRMArtSource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/frm/reuse/frm_art_source.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+source_id = &"home-idle"
+file_name = "GCH-OPEN-01-B1-01-HANLI-AGE10-rear-idle-candidate-a-ART-PROVISIONAL.png"
+sha256 = "ce656ca3e9f3182170b832f363a58ac89d7c2702909acf90ec21b553ada662b6"
+source_size = Vector2i(1024, 1536)
+root_kind = 0

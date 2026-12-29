@@ -1,0 +1,106 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/frm/frm_content_map.gd" id="1_3c11a"]
+[ext_resource type="Resource" path="res://resources/maps/production/frm/content_map_b.tres" id="2_605oi"]
+[ext_resource type="PackedScene" path="res://scenes/system/game_camera.tscn" id="3_i4n1a"]
+[ext_resource type="Script" path="res://scenes/system/game_camera.gd" id="4_pjbch"]
+[ext_resource type="TileSet" path="res://tilesets/tileset_01.tres" id="5_opl52"]
+[ext_resource type="Script" path="res://scripts/tilemap_navigation.gd" id="6_ncn1h"]
+[ext_resource type="Script" path="res://scripts/frm/frm_map_art.gd" id="7_87k1e"]
+[ext_resource type="Script" path="res://scripts/frm/frm_shenshou_valley_scenery.gd" id="8_i5r1y"]
+[ext_resource type="PackedScene" path="res://entities/player/player_instantiator.tscn" id="9_4f8jx"]
+[ext_resource type="Script" path="res://entities/player/player_instantiator.gd" id="10_4ecmv"]
+[ext_resource type="PackedScene" path="res://entities/player/player.tscn" id="11_1l8lk"]
+[ext_resource type="PackedScene" path="res://scenes/nps/conductor.tscn" id="12_k2gon"]
+[ext_resource type="Script" path="res://scripts/nps/conductor.gd" id="13_wuudf"]
+[ext_resource type="PackedScene" path="res://scenes/nps/letter_stage.tscn" id="14_07nnb"]
+[ext_resource type="PackedScene" path="res://scenes/nps/music_stage.tscn" id="15_pc62d"]
+[ext_resource type="PackedScene" path="res://scenes/nps/comic_stage.tscn" id="16_bnc47"]
+[ext_resource type="PackedScene" path="res://scenes/nps/motion_stage.tscn" id="17_3r2dq"]
+[ext_resource type="Script" path="res://scripts/nps/frm_campaign_host_bridge.gd" id="18_ybv1a"]
+[ext_resource type="Script" path="res://scripts/frm/frm_campaign_state.gd" id="19_k4t0l"]
+
+[node name="Level" type="Node2D" unique_id=759137231 groups=["level"]]
+y_sort_enabled = true
+position = Vector2(-4.82253e-07, 2.05796e-08)
+script = ExtResource("1_3c11a")
+map_profile = ExtResource("2_605oi")
+map_id = "frm_map_content_fixture_b"
+source_chapters = "INTERNAL CONTENT FIXTURE · NOT CANON"
+metadata/_edit_lock_ = true
+
+[node name="GameCamera2D" type="Camera2D" parent="." unique_id=776221677 node_paths=PackedStringArray("target_manager") instance=ExtResource("3_i4n1a")]
+process_mode = 3
+position = Vector2(320, 180)
+limit_left = 0
+limit_top = 0
+script = ExtResource("4_pjbch")
+target_manager = NodePath("TargetManager")
+
+[node name="Layers" type="Node2D" parent="." unique_id=2043411117]
+unique_name_in_owner = true
+z_index = -1
+metadata/_edit_lock_ = true
+
+[node name="terrain" type="TileMapLayer" parent="Layers" unique_id=874506321]
+tile_set = ExtResource("5_opl52")
+script = ExtResource("6_ncn1h")
+metadata/_edit_lock_ = true
+
+[node name="water" type="TileMapLayer" parent="Layers" unique_id=1540898802]
+tile_set = ExtResource("5_opl52")
+metadata/_edit_lock_ = true
+
+[node name="terrain2" type="TileMapLayer" parent="Layers" unique_id=769645406]
+tile_set = ExtResource("5_opl52")
+metadata/_edit_lock_ = true
+
+[node name="walls" type="TileMapLayer" parent="Layers" unique_id=671756307]
+tile_set = ExtResource("5_opl52")
+metadata/_edit_lock_ = true
+
+[node name="top" type="TileMapLayer" parent="Layers" unique_id=1231479795]
+z_index = 10
+tile_set = ExtResource("5_opl52")
+y_sort_origin = 10
+metadata/_edit_lock_ = true
+
+[node name="FRMMapArt" type="Node2D" parent="Layers" unique_id=379583026]
+z_index = -1
+script = ExtResource("7_87k1e")
+
+[node name="FRMShenshouValleyScenery" type="Node2D" parent="Layers" unique_id=872566699]
+script = ExtResource("8_i5r1y")
+
+[node name="Props" type="Node2D" parent="." unique_id=1940806260]
+y_sort_enabled = true
+metadata/_edit_lock_ = true
+
+[node name="Entities" type="Node2D" parent="." unique_id=49017793]
+y_sort_enabled = true
+metadata/_edit_lock_ = true
+
+[node name="P1" type="Marker2D" parent="Entities" unique_id=118733667 instance=ExtResource("9_4f8jx")]
+script = ExtResource("10_4ecmv")
+player_scene = ExtResource("11_1l8lk")
+
+[node name="Transfers" type="Node2D" parent="." unique_id=1015165871]
+metadata/_edit_lock_ = true
+
+[node name="Events" type="Node2D" parent="." unique_id=826621592]
+metadata/_edit_lock_ = true
+
+[node name="NPSConductor" type="CanvasLayer" parent="." unique_id=1628352082 instance=ExtResource("12_k2gon")]
+process_mode = 3
+layer = 80
+script = ExtResource("13_wuudf")
+sample_stages = Array[PackedScene]([ExtResource("14_07nnb"), ExtResource("15_pc62d"), ExtResource("16_bnc47"), ExtResource("17_3r2dq")])
+
+[node name="FRMCampaignHostBridge" type="Node" parent="." unique_id=1785928583]
+process_mode = 3
+script = ExtResource("18_ybv1a")
+
+[node name="FRMCampaignState" type="Node" parent="." unique_id=413159404 groups=["save"]]
+script = ExtResource("19_k4t0l")
+
+[node name="WorldUIAnchor" type="Node2D" parent="." unique_id=155601782]

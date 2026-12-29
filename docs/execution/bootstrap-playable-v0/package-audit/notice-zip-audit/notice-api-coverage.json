@@ -1,0 +1,20 @@
+{
+  "Engine.get_license_text": {
+    "input": "D:\\Dev\\Repos\\_verification\\bootstrap-playable-v0-audit-20261026\\godot-engine-license-text.txt",
+    "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+    "string_values": 1,
+    "missing": 0
+  },
+  "Engine.get_license_info": {
+    "input": "D:\\Dev\\Repos\\_verification\\bootstrap-playable-v0-audit-20261026\\godot-engine-license-info.json",
+    "sha256": "41562efa71b0a9bc678948e4f447586affaad84c635f4410bbb79629751ac1ce",
+    "string_values": 38,
+    "missing": 0
+  },
+  "Engine.get_copyright_info": {
+    "input": "D:\\Dev\\Repos\\_verification\\bootstrap-playable-v0-audit-20261026\\godot-engine-copyright-info.json",
+    "sha256": "cbf491edeb19ae100506342f21a0dc4485ef9073780eca30ca14feb34079eeb3",
+    "string_values": 1050,
+    "missing": 0
+  }
+}

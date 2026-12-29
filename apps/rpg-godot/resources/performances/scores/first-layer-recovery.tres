@@ -1,0 +1,58 @@
+[gd_resource type="Resource" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/performance_score.gd" id="score_script"]
+
+[ext_resource type="PackedScene" path="res://resources/performances/compositions/recovery.tscn" id="composition"]
+[ext_resource type="Script" path="res://scripts/nps/reuse/stage_text_bindings.gd" id="text"]
+[sub_resource type="Resource" id="text_bindings"]
+script = ExtResource("text")
+entries = {"first_layer_practice_montage_body": {"source_sha256": "dabc85cdebaaf4be931133a0b719d066f705c42dec9aa5c26c3edd5ae107e2bc"}, "first_layer_small_success_body": {"source_sha256": "acbd39706b3be114c01b74c0f0a3ff498a5da0b84c6b63738bf4c2254d7e03cd"}, "first_layer_meridian_injury_body": {"source_sha256": "8fbb8d76c834269c97d76a8082c59f339ff01b5fbf155fda283583327b2b73f5"}, "first_layer_treated_body": {"source_sha256": "56828cd9a41354a44ceceb99e1283a05c9f5e5edfdca7f3dde9f3128ad25325f"}}
+
+
+[resource]
+script = ExtResource("score_script")
+contract_version = 1
+composition_scene = ExtResource("composition")
+text_bindings = SubResource("text_bindings")
+event_id = "frm_event_first_layer_recovery"
+map_id = "frm_map_shenshou_valley"
+return_label = "回到神手谷"
+composition = "stone_chamber"
+beats = Array[Dictionary]([
+	{
+		"title": "静室数月",
+		"speaker": "韩立（心声）",
+		"body": "石室隔开外界，药汤一次次送来；我仍把口诀一遍遍运转。",
+		"text_id": "first_layer_practice_montage_body", "cue": "first_layer_practice_montage",
+		"visual": "practice",
+		"focus_x": 322.0,
+		"zoom": 1.01
+	},
+	{
+		"title": "冲关成功",
+		"speaker": "韩立（心声）",
+		"body": "口诀终于冲过第一层。才松一口气，经脉间忽然传来刺痛。",
+		"text_id": "first_layer_small_success_body", "cue": "first_layer_small_success",
+		"visual": "breakthrough",
+		"focus_x": 322.0,
+		"zoom": 1.045
+	},
+	{
+		"title": "经脉受损",
+		"speaker": "韩立（心声）",
+		"body": "几处经脉险些受损。这次冲关的代价不轻，我得先静养。",
+		"text_id": "first_layer_meridian_injury_body", "cue": "first_layer_meridian_injury",
+		"visual": "strain",
+		"focus_x": 322.0,
+		"zoom": 1.055
+	},
+	{
+		"title": "伤势渐愈",
+		"speaker": "韩立（心声）",
+		"body": "墨大夫用药施治，伤势好转，没有留下后遗症。他比我更紧张，倒让我心里不安。",
+		"text_id": "first_layer_treated_body", "cue": "first_layer_treated",
+		"visual": "treatment",
+		"focus_x": 418.0,
+		"zoom": 1.025
+	}
+])

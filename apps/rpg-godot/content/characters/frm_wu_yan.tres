@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_wu_yan"
+display_name = "Wuyan"
+source_chapters = PackedStringArray("CH0003", "CH0004", "CH0005")
+first_available_chapter = 3
+last_available_chapter = 5
+age_certainty = &"exact"
+age_exact = 13
+age_minimum = 13
+age_maximum = 13
+adult_status = &"not_adult"
+age_evidence_chapter = &"CH0003"
+timepoint_ids = PackedStringArray("frm_t1_admission")
+identity_summary = "A thirteen-year-old candidate, older than the ordinary intake age, who is given a privileged placement."
+voice_direction = "Composed and self-assured in the brief intake exchange; do not invent private thoughts or a broader personality."
+knowledge_scope = "His age, candidacy, and announced placement; private thoughts and an unspoken reason for the exception are unknown."
+knowledge_facts = Array[Dictionary]([{"id": &"wuyan.age", "available_at": 3, "source_chapter": &"CH0003", "kind": &"narrated_public_fact", "summary": "I am thirteen, older than the ordinary intake age."}, {"id": &"wuyan.candidate", "available_at": 3, "source_chapter": &"CH0003", "kind": &"personal", "summary": "I am among the candidates traveling to Caixia Mountain for the intake."}, {"id": &"wuyan.placement", "available_at": 5, "source_chapter": &"CH0005", "kind": &"observed", "summary": "The gate gave me a privileged path and placed me in Seven Jue Hall."}])
+explore_topics = PackedStringArray("candidate", "placement", "unknown")
+dialogue_path = "res://dialogues/frm_wu_yan.dialogue"
+asset_rights = &"local_internal_unlicensed"

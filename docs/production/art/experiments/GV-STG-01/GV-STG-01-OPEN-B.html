@@ -1,0 +1,198 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>GV-STG-01 · OPEN-B × O01 · Low-Fi Animatic</title><style>
+:root{--ink:#1b292e;--soft:#eae4d3;--paper:#eee7d6;--jade:#456c6a;--line:#a7ab9e;--gold:#a97d37;--ui:#172b31;--light:#f7f0df; font-family: "Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:#e5e7e2}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#e1e7df,#f1e9da);min-height:100vh}.wrap{max-width:1460px;margin:auto;padding:18px 22px 40px}
+a{color:#285f67;text-decoration-thickness:1px} .kicker{font-size:12px;font-weight:800;letter-spacing:.14em;color:#6c775c}.bar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:13px}
+h1{font-size:clamp(21px,2.4vw,35px);font-weight:750;letter-spacing:.02em;margin:0 0 5px}p{margin:4px 0;line-height:1.65}
+.sub{font-size:13px;color:#55655c}.tag{background:#e3e8df;border:1px solid #bdc5b8;border-radius:50px;padding:6px 12px;font-size:12px;font-weight:700}
+.frame{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(275px,.84fr);gap:15px;align-items:start}
+.stage{position:relative;overflow:hidden;border:7px solid #1d3037;border-radius:15px;box-shadow:0 14px 35px #344f512a;background:#1b292b}
+.stage svg{display:block;width:100%;aspect-ratio:16/9;background:#d6d5c6}.stage .stamp{position:absolute;top:12px;left:13px;max-width:70%;color:#f6eee0;background:#152f34dc;border:1px solid #fff4;border-radius:7px;padding:8px 10px;font-size:12px;letter-spacing:.02em;pointer-events:none}
+.stage .lower{position:absolute;bottom:10px;left:3%;right:3%;background:#182e35e8;color:#f5efe1;padding:8px 13px;border-radius:9px;min-height:50px;pointer-events:none}
+.stage .lower strong{display:block;color:#d3ae6a;font-size:11px;font-weight:850}.stage .lower p{font-size:14px;margin:1px 0}
+.side{border:1px solid #c4c8bf;border-radius:14px;background:#f8f5eb;padding:17px;box-shadow:0 3px 9px #28392e12;min-height:360px}
+.side h2{margin:5px 0 9px;font-size:21px}.eyebrow{font-size:11px;color:#516963;font-weight:800;text-transform:uppercase}.metadata{display:grid;grid-template-columns:86px 1fr;gap:8px;margin-top:16px;font-size:12px}.metadata b{color:#6c7061}.metadata span{line-height:1.55}
+.controls{background:#f8f5eb;border:1px solid #c4c8bf;border-radius:13px;margin-top:14px;padding:14px}
+.buttons{display:flex;gap:8px;flex-wrap:wrap}.button{cursor:pointer;background:#2c555c;color:white;border:1px solid #2c555c;border-radius:7px;padding:9px 14px;font-size:13px;font-weight:750}.button.secondary{color:#274a51;background:#fff;border-color:#a2b3ae}.button:focus-visible,.segment:focus-visible{outline:3px solid #a76a24;outline-offset:2px}
+.button[disabled]{opacity:.35;cursor:not-allowed}.sliders{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:11px;font-size:12px}
+input[type=range]{accent-color:#38666b;cursor:pointer;flex:1;min-width:120px}.timeline{display:flex;gap:3px;margin-top:13px;min-height:53px;overflow:auto;padding:2px}
+.segment{min-width:74px;flex:1;border:1px solid #b6c5bf;background:#e4ebe5;color:#244047;border-radius:5px;padding:6px 3px;cursor:pointer;font-size:10px;text-align:center}.segment.active{background:#315a5e;color:#fff}.segment.prologue{background:#d9e0da}.segment.active.prologue{background:#566b86}.segment small{display:block;opacity:.8}
+.statusrow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:#375259;font-size:12px;padding-top:10px}
+.note{margin-top:14px;background:#e5ebe3;border-left:4px solid #567b70;padding:12px 14px;font-size:12px;line-height:1.6}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.panel{border:1px solid #ccd2c5;background:#f8f4e8;padding:13px;border-radius:10px}.panel h3{margin:0 0 4px;font-size:14px}.panel p{font-size:12px;line-height:1.65}
+.proof{margin-top:18px;color:#68736a;font-size:12px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}.chips span{background:#e2e8df;padding:5px 9px;font-size:11px;border-radius:7px}
+@media(max-width:920px){.frame{grid-template-columns:1fr}.side{min-height:auto}.grid{grid-template-columns:1fr}.wrap{padding:12px}} @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style></head><body data-variant="B"><div class="wrap">
+<div class="bar"><div><div class="kicker">GV-001 / CH01 / O01 · WEB-ART R2 · EXPERIMENTAL</div><h1>OPEN-B｜先可玩世界 → 家中商议</h1><div class="sub">原创低保真逐镜播放 · 同一 O01 剧情 · 非正式原画、非 Godot、非最终台词</div></div><div class="tag">R2 · LOW_FI_ANIMATIC_PREVIEW_READY（待 Owner 评审）</div></div>
+<div class="frame"><section><div class="stage"><div id="scene" aria-live="off"></div><div class="stamp" id="shotid">镜头加载中</div><div class="lower" aria-live="polite"><strong>演出语义字幕（非原著原文）</strong><p id="subtitle"></p></div></div>
+<div class="controls">
+<div class="buttons"><button class="button" id="play">▶ 播放</button><button class="button secondary" id="previous">上一镜</button><button class="button secondary" id="next">下一镜</button><button class="button secondary" id="reset">从头重看</button><button class="button secondary" id="enter">模拟 E 进门</button><button class="button secondary" id="skipIntro">跳过短序幕</button><button class="button secondary" id="skipO01">跳过 O01 演示</button></div>
+<div class="sliders"><label for="scrub"><strong>逐镜时间轴</strong></label><input id="scrub" type="range" min="0" max="40" step=".05" value="0"><strong id="timeVal">0 s</strong></div>
+<div id="timeline" class="timeline" aria-label="每个镜头可点击定位"></div>
+<div class="buttons" style="margin-top:8px"><button class="button secondary" id="mute">打开声音</button><button class="button secondary" id="motion">减少运动</button><button class="button secondary" id="manual">手动 E 触发</button></div>
+
+<div class="statusrow"><span>首个可控镜头：<b id="firstControl"></b></span><span>本次浏览器观察：<b id="observed"></b></span></div>
+<div class="note"><span id="stateText">待回放</span><br><span id="soundStatus"></span>。场内移动只是美术模拟。播放按钮模拟玩家已在 S00 选择 New Game；回放时长为试验设置值，并非真实玩家用时。</div>
+</div></section>
+<aside class="side"><div class="eyebrow">Shot / Camera / Actor / Sound / Control</div><h2 id="shotTitle"></h2><p class="sub">固定 CH01 十岁韩立、父母与三叔同场。两案共用完全相同的 O01 镜头和故事事实；C 仅在 New Game 后增加动态绘景声景序幕。</p>
+<div class="metadata"><b>构图/视点</b><span id="metaAngle"></span><b>动作起止</b><span id="metaAction"></span><b>声音/静默</b><span id="metaAudio"></span><b>控制权</b><span id="metaControl"></span><b>字幕语义</b><span id="caption"></span></div>
+<div class="chips"><span>原创矢量灰板</span><span>10岁韩立非性化</span><span>无外部媒体</span><span>模拟事件收据</span></div>
+<div class="note">关键限制：逐镜时长是预演初始设定；没有真实用户理解/情绪测试。声音只是浏览器合成短提示，场景/交互不是 Godot；不把片段播放或 Skip 冒充事件完成。真正的 Host/Save/Continue 与碰撞均待 GAME-I 后续独立授权验证。</div></aside></div>
+<div class="grid"><div class="panel"><h3>为什么选这套媒介？</h3><p>把首次体验的主要位置留给可玩世界。玩家很早就可以认识家门/地形，自己靠近并触发 O01；不强制先看较长动态片段。 O01 仍以有站位、手势、视线与停顿的场内表演为主，不是换头像的静态聊天。</p></div><div class="panel"><h3>可直接验证什么、不能验证什么？</h3><p>可逐镜观察节拍、镜头夺控与返回顺序；可比较 B/C 的第一可控时点、声景桥、Skip 和重播。不能用浏览器 SVG 证明角色真正走通地图、4 人表情演出品质、Windows FPS、可商业使用原著或玩家真实情感评价。</p></div></div>
+<p class="proof">任务：<a href="https://github.com/kingwangking/ai-adult-game/issues/157">Issue #157 GV-STG-01</a> · 上游产品 main@cf0cfdc20390026fe88687f5e3031cd5be01c06f · R1/R3 见同目录 README 与 OWNER-REVIEW.md。所有绘景为本试验原创 SVG，风格是低保真占位，不是 GV-001 正式高精美术 Golden。</p>
+</div><script>(function player(){
+"use strict";
+var el=function(id){return document.getElementById(id)},variant=(document.body.getAttribute("data-variant")==="C"?"C":"B");
+var state={intro:5, playing:false,t:0,lastFrame:null,startedWall:null,firstControlWall:null,firstControlAt:null,muted:true,lessMotion:false,manualGate:false,gateReleased:false,dx:0,dy:0,lastShot:"",audioCtx:null,notice:"",viewCount:0};
+function shot(id,kind,title,sec,angle,movement,audio,control,subtitle){return {id:id,kind:kind,title:title,sec:sec,angle:angle,movement:movement,audio:audio,control:control,subtitle:subtitle};}
+function shots(){
+var a=[shot("S00-01","title","Title / New Game",2.0,"标题界面 → 新游戏确认","菜单焦点移向新游戏、淡出","乡村远景声（文字占位）","TITLE_INPUT","点击新游戏，开始韩立的故事（预演操作）。")];
+if(variant==="C")a.push(shot("C-PRE-01","prologue","短二维情绪序幕",state.intro,"绘卷缓慢展开 → 屋檐与村道","光影与长卷缓慢平移；低动态时静帧","风声→屋檐生活声，首尾有声桥","NO_CONTROL_SKIP_AVAILABLE","一户寻常人家，一段将要开始的远行。（改编语义占位）"));
+a.push(
+shot("S01-01","handoff","同一韩家家外建立镜头",1.0,"固定高位斜俯视，地面尺度稳定","淡入院墙、屋檐厚度与道路","屋外环境底噪；无台词","WAIT_SHORT","门口、道路与人物位置清晰，尚未触发剧情。"),
+shot("S01-02","walk","可走世界：玩家接近家门",5.0,"可平移的2D场内高位镜头","十岁韩立沿路行动，脚底接地；可用 WASD 模拟偏移","脚步节奏＋风叶声（示意）","PLAYER_MOVE_SIM","目标：走近韩家家门；玩家仍可以自由观察。"),
+shot("S01-03","door","主动在门口 E 交互",1.8,"屋檐/门框/台阶同一方向","韩立停步、转身、抬手；门有回应","轻木门声（示意）","PLAYER_E_SIM","确认进门才进入 O01。重复 E 不产生第二事件。"),
+shot("O01-01","room","室内四人位置建立",3.1,"从门内视点看父母/三叔/韩立","四人均可辨，场内先有呼吸与目光","室内微弱生活声→短静默","I1_DIALOGUE","家里正在商议一次可能改变生活的机会。（非原著台词）"),
+shot("O01-02","uncle","三叔提出机会",3.0,"中景：三叔 → 倾听者","三叔起身前倾，单手指向门外；父母目光回应","轻衣物声，话语节拍提示","I1_DIALOGUE","三叔谈起了外出尝试的机会。（非原著台词）"),
+shot("O01-03","father","韩父的迟疑",2.6,"中景：韩父与桌面","父亲垂目、停顿、收手，面向韩立","停顿，杯子轻响（示意）","I1_DIALOGUE","韩父关心路途，也明白机会难得。（语义占位）"),
+shot("O01-04","mother","韩母的牵挂",2.8,"中景：韩母与韩立同画面","母亲略向前、抬手、望向孩子","声景降低，留轻呼吸静默","I1_DIALOGUE","韩母的目光里既有担心，也有期望。（语义占位）"),
+shot("O01-05","child","韩立倾听与思索",2.4,"少年近中景（不是成年精美特写）","十岁韩立抬眼、攥衣角、缓慢呼气","短静默，衣料轻响（示意）","I1_DIALOGUE","韩立认真听着，心里又期待又紧张。（语义占位）"),
+shot("O01-06","resolve","家庭商议收束",2.6,"四人同场 → 镜头归位","目光回到家人，空间关系不变","一句落点后静默，屋外声渐入","I1_DIALOGUE","商议结果依既有固定剧情推进；不允许选择改写。"),
+shot("S01-R","return","合法返回可控世界",2.2,"回到同一屋门口的高位镜头","韩立重新站在安全位置，恢复可控姿态","屋外风声接续，无奖励音","PLAYER_RESUME_SIM","剧情结束；继续探索。试验不会写入 Host/Save。")
+);
+return a;
+}
+function timeline(){var ss=shots(),sum=0;return ss.map(function(s){var z={id:s.id,kind:s.kind,title:s.title,sec:s.sec,angle:s.angle,movement:s.movement,audio:s.audio,control:s.control,subtitle:s.subtitle,start:sum,end:sum+s.sec};sum+=s.sec;return z;});}
+function total(){var a=timeline();return a[a.length-1].end;}
+function at(t){var a=timeline();return a.find(function(s){return t<s.end;})||a[a.length-1];}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function figure(x,y,name,robe,scale,gest){
+scale=scale||1;gest=gest||"";
+var arms=(gest==="hand"?'M-17,-8 Q-38,-28 -41,-49 M19,-8 Q35,-18 41,-30':gest==="bow"?'M-17,-8 L-26,15 M19,-8 L29,13':'M-17,-8 L-25,9 M19,-8 L28,9');
+return '<g transform="translate('+x+','+y+') scale('+scale+')"><ellipse cx="0" cy="23" rx="29" ry="9" fill="#243d3a" opacity=".2"/><path d="M-16,-17 L16,-17 L22,20 L-22,20Z" fill="'+robe+'" stroke="#344c52" stroke-width="2"/><path d="'+arms+'" fill="none" stroke="'+robe+'" stroke-width="9" stroke-linecap="round"/><circle cy="-33" r="15" fill="#edcb9e" stroke="#567077" stroke-width="2"/><path d="M-15,-37 Q0,-59 15,-36 L14,-44 Q-1,-61 -15,-42Z" fill="#333f3c"/><path d="M-5,21 L-8,31 M6,21 L9,31" stroke="#4c453c" stroke-width="6" stroke-linecap="round"/><text x="0" y="57" text-anchor="middle" font-size="15" font-weight="700" fill="#293e44" stroke="#f4e9d8" stroke-width="4" paint-order="stroke">'+esc(name)+'</text></g>';
+}
+function defs(){return '<defs><linearGradient id="earth" x2="1" y2="1"><stop stop-color="#e9dac0"/><stop offset="1" stop-color="#aab9a0"/></linearGradient><linearGradient id="roof" x2="0" y2="1"><stop stop-color="#5c777b"/><stop offset="1" stop-color="#304b4e"/></linearGradient><radialGradient id="sun"><stop stop-color="#f4db9a" stop-opacity=".85"/><stop offset="1" stop-color="#f4db9a" stop-opacity="0"/></radialGradient><filter id="soft"><feGaussianBlur stdDeviation="13"/></filter><pattern id="grain" width="58" height="58" patternUnits="userSpaceOnUse"><circle cx="8" cy="11" r="3" fill="#435751" opacity=".08"/><circle cx="32" cy="46" r="2.4" fill="#e8d9a3" opacity=".16"/></pattern></defs>';}
+function tree(x,y,s){return '<g transform="translate('+x+','+y+') scale('+s+')"><ellipse cy="23" rx="58" ry="21" fill="#5c6c60" opacity=".26"/><path d="M0,10 L0,-84 M0,-48 L-26,-66 M0,-58 L32,-74" stroke="#635746" stroke-width="14" fill="none" stroke-linecap="round"/><ellipse cy="-112" cx="-20" rx="65" ry="50" fill="#547976"/><ellipse cx="30" cy="-123" rx="57" ry="51" fill="#78917a"/><ellipse cx="-30" cy="-138" rx="47" ry="37" fill="#91aa84" opacity=".9"/></g>';}
+function world(kind,f){
+var x=kind==="return"?552:kind==="door"?510:kind==="walk"?(460+f*53+state.dx):461+state.dx;
+var y=kind==="return"?336:kind==="door"?323:kind==="walk"?(451-f*92+state.dy):452+state.dy;
+var house='<g><polygon points="330,160 630,160 663,250 300,250" fill="url(#roof)" stroke="#344e54" stroke-width="5"/><path d="M332,246 L634,246 L634,340 L332,340Z" fill="#e4d0ad" stroke="#7b806a" stroke-width="4"/><polygon points="300,251 663,251 625,216 343,216" fill="#637d7b" stroke="#344c55" stroke-width="4"/><path d="M465 253 H522 V340 H465Z" fill="#614e43" stroke="#293b3d" stroke-width="4"/><circle cx="510" cy="301" r="4" fill="#dcc27c"/><rect x="366" y="267" width="62" height="41" fill="#9aada3" stroke="#6a7568" stroke-width="5"/><rect x="558" y="267" width="55" height="41" fill="#9aada3" stroke="#6a7568" stroke-width="5"/><path d="M452 341 L543 341 L556 360 L439 360Z" fill="#b0ad98"/><path d="M442 360H555" stroke="#8d8774" stroke-width="3"/></g>';
+var scene='<rect width="960" height="540" fill="url(#earth)"/><path d="M0 0H960V140Q650 100 390 150Q140 95 0 120Z" fill="#a7b7a7"/><path d="M0 270L155 241L240 300L0 430Z" fill="#6f937d" opacity=".56"/><path d="M960 210L775 255L835 360L960 382Z" fill="#789180" opacity=".5"/><path d="M440 541L412 405L445 348L474 321L540 319L566 350L601 420L632 540Z" fill="#ccb994" stroke="#d8ceb1" stroke-width="6"/><path d="M425 530Q475 470 533 454Q551 396 533 345" fill="none" stroke="#f6e3b8" stroke-width="30" opacity=".23"/><path d="M0 358L332 358 M650 358L960 358" stroke="#8b8673" stroke-width="9" stroke-dasharray="26 9"/><rect width="960" height="540" fill="url(#grain)"/><ellipse cx="240" cy="160" rx="170" ry="75" fill="#e8d9a5" opacity=".18"/>';
+scene+=house+tree(178,332,1.1)+tree(805,336,1.26);
+scene+='<g><path d="M94 454Q175 386 290 435" stroke="#8a927c" stroke-width="11" stroke-dasharray="13 15" fill="none"/><path d="M710 464Q818 427 880 498" stroke="#8a927c" stroke-width="11" stroke-dasharray="13 15" fill="none"/></g>';
+scene+=figure(x,y,"韩立（十岁）","#697f87",1.04,kind==="door"?"hand":"");
+if(kind==="walk"||kind==="handoff"||kind==="door")scene+='<g><rect x="683" y="33" rx="7" width="214" height="54" fill="#193f44" opacity=".85"/><text x="790" y="55" font-size="15" fill="#f5efdf" text-anchor="middle">2D空间草图 · 非Godot地图</text><text x="790" y="75" font-size="12" fill="#c0d9d0" text-anchor="middle">道路 / 门口 / 遮挡示意</text></g>';
+if(kind==="door")scene+='<path d="M494 331 L494 282" stroke="#eac78d" stroke-width="7" stroke-dasharray="8 8"/><circle cx="494" cy="269" r="18" fill="#f8ecd1"/><text x="494" y="276" font-size="18" font-weight="800" text-anchor="middle" fill="#335b60">E</text>';
+if(kind==="return")scene+='<g><rect x="690" y="30" width="207" height="64" rx="8" fill="#20494d" opacity=".9"/><text x="794" y="57" text-anchor="middle" fill="#f6eacd" font-size="17">演出已退出</text><text x="794" y="79" text-anchor="middle" fill="#d0e2d7" font-size="13">镜头/焦点归还玩家（模拟）</text></g>';
+return scene;
+}
+function room(kind,f){
+var focus=({uncle:[487,169],father:[314,269],mother:[667,269],child:[482,411],resolve:[485,295]})[kind];
+var uncle=kind==="uncle"?"hand":"",father=kind==="father"?"bow":"",mother=kind==="mother"?"hand":"",child=kind==="child"?"bow":"";
+var scene='<rect width="960" height="540" fill="#c9c8b3"/><path d="M82,77H875V401L820 478H133L82 401Z" fill="#e5d5b9" stroke="#777f72" stroke-width="7"/><path d="M113 400L847 400L818 477H140Z" fill="#b4a88a"/><path d="M85 82H875V143H85Z" fill="#a6aca0" opacity=".72"/><rect x="179" y="146" width="155" height="132" fill="#8daba3" stroke="#56686a" stroke-width="13"/><path d="M252 150V267M182 206H331" stroke="#5b7774" stroke-width="10"/><rect x="718" y="147" width="101" height="109" fill="#a9b9a5" stroke="#5e716e" stroke-width="11"/><path d="M770 150V247M720 198H816" stroke="#5b7774" stroke-width="7"/><ellipse cx="505" cy="314" rx="173" ry="51" fill="#6d6854" opacity=".21"/><rect x="367" y="276" width="274" height="68" rx="9" fill="#846e57" stroke="#4b5650" stroke-width="7"/><ellipse cx="501" cy="270" rx="142" ry="37" fill="#af9874" stroke="#5d594c" stroke-width="6"/><circle cx="495" cy="269" r="11" fill="#dfc69c"/><rect x="469" y="246" width="46" height="13" rx="6" fill="#d4b681"/><path d="M480 475L479 512" stroke="#6e7d6e" stroke-width="11"/><path d="M457 468H505" stroke="#8d917c" stroke-width="9"/>';
+scene+=figure(486,177,"三叔","#657774",1.25,uncle)+figure(314,283,"韩父","#837e68",1.16,father)+figure(668,287,"韩母","#b38d80",1.16,mother)+figure(479,412,"韩立（十岁）","#637e88",.88,child);
+if(focus){scene+='<ellipse cx="'+focus[0]+'" cy="'+focus[1]+'" rx="'+(kind==="resolve"?200:81)+'" ry="'+(kind==="resolve"?98:116)+'" fill="none" stroke="#bd7f36" stroke-width="5" stroke-dasharray="13 8" opacity=".7"/>';}
+scene+='<text x="26" y="510" font-size="15" fill="#33535c">室内固定站位草图 · 家人共四人 · 设计对照非正式人设</text>';
+return scene;
+}
+function prologue(f){
+var shift=state.lessMotion?0:f*65;
+return '<rect width="960" height="540" fill="#d4d9cf"/><path d="M0 440L0 290Q220 215 394 322Q590 143 960 246V540H0Z" fill="#a0afaa"/><path d="M0 390Q211 285 387 387Q669 183 960 327V540H0Z" fill="#809a99" opacity=".85"/><path d="M0 472Q225 413 451 444Q680 362 960 433V540H0Z" fill="#647f80"/><circle cx="660" cy="135" r="133" fill="url(#sun)"/><g transform="translate('+shift+',0)"><path d="M124 370H416L417 449H122Z" fill="#d4c4aa"/><path d="M110 379L273 276L431 379Z" fill="#384e56"/><path d="M150 373V438M381 373V438" stroke="#6b827d" stroke-width="15"/><path d="M260 377V448" stroke="#736555" stroke-width="56"/><ellipse cx="529" cy="470" rx="184" ry="17" fill="#e8deca" opacity=".22"/></g><path d="M0 460Q310 411 960 473" stroke="#e4decc" stroke-width="57" fill="none" opacity=".4"/><text x="480" y="108" text-anchor="middle" font-size="24" letter-spacing="9" fill="#254950">薄雾 · 屋檐 · 家乡生活声</text><text x="480" y="145" text-anchor="middle" font-size="15" fill="#3d6466">短序幕仅建立情绪，不呈现未获来源支持的额外剧情</text>';
+}
+function titleScene(f){
+return '<rect width="960" height="540" fill="#263f45"/><path d="M0 360Q130 180 282 305Q453 102 609 300Q787 150 960 274V540H0Z" fill="#405f66"/><path d="M0 440Q239 310 480 387Q680 301 960 397V540H0Z" fill="#77918e"/><path d="M351 345L479 221L607 345Z" fill="#172f37"/><path d="M380 339H575V440H380Z" fill="#d7c7a7"/><path d="M461 372H503V441H461Z" fill="#5d5146"/><circle cx="481" cy="215" r="121" fill="url(#sun)"/><text x="480" y="121" fill="#f2e4c3" font-size="36" text-anchor="middle" font-weight="750" letter-spacing="5">凡人修仙传</text><text x="480" y="172" fill="#e3d8c5" font-size="15" letter-spacing="5" text-anchor="middle">首模块 · 低保真演出编排试验</text><rect x="393" y="476" width="175" height="40" rx="8" fill="#e4c28b"/><text x="480" y="503" font-size="20" fill="#27434a" text-anchor="middle" font-weight="750">新游戏（模拟）</text>';
+}
+function makeScene(s,p){
+var parts=defs();
+if(s.kind==="title")parts+=titleScene(p);
+else if(s.kind==="prologue")parts+=prologue(p);
+else if(["handoff","walk","door","return"].includes(s.kind))parts+=world(s.kind,p);
+else parts+=room(s.kind,p);
+return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="'+esc(s.title)+'：原创低保真2D分镜">'+parts+'</svg>';
+}
+function tcode(s){return Number(s).toFixed(1)+" s";}
+function render(){
+var a=timeline(),totalTime=total(),s=at(state.t),progress=Math.max(0,Math.min(1,(state.t-s.start)/s.sec));
+var first=a.find(function(x){return x.kind==="walk";});
+if(state.firstControlWall===null&&state.startedWall!==null&&s.kind==="walk"){state.firstControlWall=performance.now();state.firstControlAt=state.firstControlWall-state.startedWall;}
+el("scene").innerHTML=makeScene(s,progress);
+el("shotid").textContent=s.id+" · "+(s.kind==="prologue"?"序幕":"CH01")+" · "+s.control;
+el("shotTitle").textContent=s.title;
+el("subtitle").textContent=s.subtitle;
+el("metaAngle").textContent=s.angle;
+el("metaAction").textContent=s.movement;
+el("metaAudio").textContent=s.audio;
+el("metaControl").textContent=s.control;
+el("timeVal").textContent=tcode(state.t)+" / "+tcode(totalTime);
+el("firstControl").textContent=tcode(first.start)+"（时间轴设定，非玩家实测）";
+el("observed").textContent=state.firstControlAt===null?"NOT_MEASURED（启动回放后记录浏览器观察值）":(state.firstControlAt/1000).toFixed(2)+"s（本次预览会话，含浏览器调度）";
+el("caption").textContent=s.subtitle;
+el("soundStatus").textContent=state.muted?"静音（仍保留声景提示字幕）":"低保真合成提示音（非正式音效）";
+el("stateText").textContent=state.notice||"当前为浏览器低保真模拟，非真正 Godot/Host/Save";
+el("scrub").max=totalTime;el("scrub").value=Math.min(state.t,totalTime);
+el("play").textContent=state.playing?"⏸ 暂停":"▶ 播放";
+el("mute").textContent=state.muted?"打开声音":"关闭声音";
+el("motion").textContent=state.lessMotion?"恢复动效":"减少运动";
+el("manual").textContent=state.manualGate?"自动演示门口":"手动 E 触发";
+el("enter").disabled=s.kind!=="door";
+el("skipIntro").disabled=s.kind!=="prologue";
+el("skipO01").disabled=!["room","uncle","father","mother","child","resolve"].includes(s.kind);
+el("timeline").innerHTML=a.map(function(v){return '<button type="button" class="segment '+(s.id===v.id?"active ":"")+(v.kind==="prologue"?"prologue":"")+'" data-jump="'+v.start+'" title="'+esc(v.title)+'"><strong>'+esc(v.id)+'</strong><small>'+v.sec.toFixed(1)+'s</small></button>';}).join("");
+el("timeline").querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){seek(Number(b.getAttribute("data-jump")));});});
+if(variant==="C"){el("introSec").textContent=tcode(state.intro);}
+}
+function soundCue(kind){
+if(state.muted||!state.playing)return;
+try{
+var C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+var ctx=state.audioCtx||(state.audioCtx=new C());
+if(ctx.state==="suspended")ctx.resume();
+var o=ctx.createOscillator(),g=ctx.createGain(),freq=kind==="prologue"?174:kind==="door"?360:kind==="room"?246:kind==="return"?332:210;
+o.type="sine";o.frequency.setValueAtTime(freq,ctx.currentTime);g.gain.setValueAtTime(.0001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.028,ctx.currentTime+.03);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.25);o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+.27);
+}catch(e){state.notice="音频API不可用，改用同步声景文字；不影响无声审查。";}
+}
+function seek(t){state.t=Math.max(0,Math.min(total(),t));state.lastShot="";state.gateReleased=false;state.notice="分镜定位：并未模拟 Host Canon 提交";render();}
+function tick(now){
+if(state.lastFrame===null)state.lastFrame=now;
+var dt=Math.min(.05,Math.max(0,(now-state.lastFrame)/1000));state.lastFrame=now;
+if(state.playing){
+var current=at(state.t);
+if(state.manualGate&&!state.gateReleased&&current.kind==="door"&&state.t+dt>=current.end){
+state.t=current.end-.02;state.playing=false;state.notice="手动触发模式：必须点击「模拟 E 进门」才进入 O01。";
+}else{
+state.t=Math.min(total(),state.t+dt);
+if(state.t>=total()){state.playing=false;state.viewCount++;state.notice="试验完整播放完成；事件结果与继续操作均为示意，未写入任何正式状态。";}
+}
+var next=at(state.t);if(next.id!==state.lastShot){state.lastShot=next.id;soundCue(next.kind);}
+render();
+}
+window.requestAnimationFrame(tick);
+}
+el("play").addEventListener("click",function(){
+if(state.t>=total()){state.t=0;state.firstControlWall=null;state.firstControlAt=null;state.startedWall=null;}
+state.playing=!state.playing;state.lastFrame=performance.now();
+if(state.startedWall===null)state.startedWall=performance.now();
+state.notice=state.playing?"正在播放预演；场内行动是美术分镜模拟，非游戏引擎运行":"已暂停；时间轴与镜头保持原位";
+render();
+});
+el("reset").addEventListener("click",function(){state.playing=false;state.t=0;state.gateReleased=false;state.dx=0;state.dy=0;state.startedWall=null;state.firstControlWall=null;state.firstControlAt=null;state.notice="重放复位：模拟事件收据无实际写入";render();});
+el("previous").addEventListener("click",function(){var a=timeline(),s=at(state.t),idx=a.findIndex(function(x){return x.id===s.id;});seek(a[Math.max(0,idx-1)].start);});
+el("next").addEventListener("click",function(){var a=timeline(),s=at(state.t),idx=a.findIndex(function(x){return x.id===s.id;});seek(a[Math.min(a.length-1,idx+1)].start);});
+el("scrub").addEventListener("input",function(){state.playing=false;seek(Number(this.value));});
+el("mute").addEventListener("click",function(){state.muted=!state.muted;render();});
+el("motion").addEventListener("click",function(){state.lessMotion=!state.lessMotion;render();});
+el("manual").addEventListener("click",function(){state.manualGate=!state.manualGate;state.gateReleased=false;state.notice=state.manualGate?"手动门触发已启用（停在门口等待 E）":"自动推进示例已启用";render();});
+el("enter").addEventListener("click",function(){if(at(state.t).kind!=="door")return;var a=timeline().find(function(x){return x.kind==="room";});state.gateReleased=true;state.t=a.start;state.playing=true;state.lastFrame=performance.now();state.notice="模拟 E 触发已执行；非真实交互热区/Canon 结算";render();});
+el("skipIntro").addEventListener("click",function(){if(at(state.t).kind!=="prologue")return;var s=timeline().find(function(x){return x.kind==="handoff";});seek(s.start);state.notice="只跳过 C 序幕；未跳过家门主动交互和 O01";render();});
+el("skipO01").addEventListener("click",function(){var kind=at(state.t).kind;if(!["room","uncle","father","mother","child","resolve"].includes(kind))return;seek(timeline().find(function(x){return x.kind==="return";}).start);state.notice="O01 Skip 仅示意一次性结果与返回；没有 Host 事件提交";render();});
+document.addEventListener("keydown",function(e){
+if(["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName))return;
+var kind=at(state.t).kind;
+if((e.key==="e"||e.key==="E")&&kind==="door"){el("enter").click();e.preventDefault();}
+if(kind==="walk"&&/^[wasdWASD]$/.test(e.key)){state.dx+=e.key.toLowerCase()==="d"?7:e.key.toLowerCase()==="a"?-7:0;state.dy+=e.key.toLowerCase()==="s"?6:e.key.toLowerCase()==="w"?-6:0;state.dx=Math.max(-80,Math.min(80,state.dx));state.dy=Math.max(-60,Math.min(60,state.dy));state.notice="WASD 移动只是低保真角色锚点示意：无碰撞/寻路/保存";render();e.preventDefault();}
+if(e.key===" "){el("play").click();e.preventDefault();}
+});
+if(variant==="C"){
+el("introSlider").addEventListener("input",function(){state.intro=Number(this.value);state.t=0;state.playing=false;state.startedWall=null;state.firstControlWall=null;state.firstControlAt=null;state.notice="C 序幕时长已改为 "+state.intro+"s；重置到同一起点以公平对照";render();});
+}
+render();window.requestAnimationFrame(tick);
+})();</script></body></html>

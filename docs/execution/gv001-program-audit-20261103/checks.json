@@ -1,0 +1,109 @@
+{
+  "source_sha": "599e753e1ef2cbf8bd8e9b1f4236702e05ed170b",
+  "governance_main_sha": "43bcbb5919317dbc601e00be26fb7de16524dad4",
+  "image_sha256": "20f59304116b3e577533dc89fe292a0c371c2e35e152d675524ee91aab3507ea",
+  "engine": "4.7.2.stable.mono.official.ed1daf0bf",
+  "evidence": "headless technical; no GUI, sound-listening or Owner acceptance",
+  "results": [
+    {
+      "name": "cold-import",
+      "args": [
+        "--editor",
+        "--import",
+        "--quit"
+      ],
+      "exit": 0,
+      "seconds": 30.31,
+      "ok": true,
+      "markers": []
+    },
+    {
+      "name": "nps-smoke",
+      "args": [
+        "res://tests/nps/smoke_runner.tscn"
+      ],
+      "exit": 0,
+      "seconds": 1.61,
+      "ok": true,
+      "markers": [
+        "NPS_SMOKE_RESULT passed=22 failed=0"
+      ]
+    },
+    {
+      "name": "rpg-controls",
+      "args": [
+        "--script",
+        "res://tests/nps/rpg_controls.gd"
+      ],
+      "exit": 0,
+      "seconds": 1.93,
+      "ok": true,
+      "markers": [
+        "RPG_RESULT passed=9 failed=0"
+      ]
+    },
+    {
+      "name": "host-integration",
+      "args": [
+        "--script",
+        "res://tests/nps/p2_integration.gd"
+      ],
+      "exit": 0,
+      "seconds": 1.45,
+      "ok": true,
+      "markers": [
+        "P2_E2E_RESULT pass=17 fail=0"
+      ]
+    },
+    {
+      "name": "host-rejection",
+      "args": [
+        "--script",
+        "res://tests/nps/p2_rejection.gd"
+      ],
+      "exit": 0,
+      "seconds": 1.75,
+      "ok": true,
+      "markers": [
+        "G06_REJECT_RESULT pass=31 fail=0"
+      ]
+    },
+    {
+      "name": "frm-performance",
+      "args": [
+        "res://tests/nps/frm_performance_runner.tscn"
+      ],
+      "exit": 0,
+      "seconds": 1.73,
+      "ok": true,
+      "markers": [
+        "FRM_NPS_RESULT passed=77 failed=0"
+      ]
+    },
+    {
+      "name": "opening-stage",
+      "args": [
+        "res://tests/nps/frm_opening_ch6_9_stage_runner.tscn"
+      ],
+      "exit": 0,
+      "seconds": 3.39,
+      "ok": true,
+      "markers": [
+        "OPENING_CH6_9_STAGE_RESULT passed=92 failed=0"
+      ]
+    },
+    {
+      "name": "optional-agent-contract",
+      "args": [
+        "--script",
+        "res://tests/agents/frm_agent_contract.gd"
+      ],
+      "exit": 0,
+      "seconds": 1.08,
+      "ok": true,
+      "markers": [
+        "FRM_AGENT_RESULT passed=57 failed=0"
+      ]
+    }
+  ]
+}

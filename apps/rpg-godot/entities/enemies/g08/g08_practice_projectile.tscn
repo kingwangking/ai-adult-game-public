@@ -1,0 +1,37 @@
+[gd_scene load_steps=5 format=3]
+; GAMEPLAY_ADAPTATION: optional projectile collision geometry and simple visual.
+
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_practice_projectile.gd" id="1"]
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_combat_hit_box.gd" id="2"]
+
+[sub_resource type="CircleShape2D" id="ProjectileBodyShape"]
+radius = 5.0
+
+[sub_resource type="CircleShape2D" id="ProjectileDamageShape"]
+radius = 5.0
+
+[node name="G08PracticeProjectile" type="Area2D" node_paths=PackedStringArray("damage_hit_box", "detector_shape")]
+collision_layer = 0
+collision_mask = 5
+monitoring = true
+monitorable = false
+script = ExtResource("1")
+damage_hit_box = NodePath("DamageHitBox")
+detector_shape = NodePath("CollisionShape2D")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("ProjectileBodyShape")
+
+[node name="Glow" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-5, -3, 6, 0, -5, 3)
+color = Color(1, 0.69, 0.18, 1)
+
+[node name="DamageHitBox" type="Area2D" parent="."]
+collision_layer = 32
+collision_mask = 0
+monitoring = false
+monitorable = true
+script = ExtResource("2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DamageHitBox"]
+shape = SubResource("ProjectileDamageShape")

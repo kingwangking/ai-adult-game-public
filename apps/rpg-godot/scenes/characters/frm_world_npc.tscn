@@ -1,0 +1,174 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_npc_presence_actor.gd" id="1_actor"]
+[ext_resource type="Texture2D" path="res://entities/shadow.png" id="3_shadow"]
+[ext_resource type="Script" path="res://scripts/characters/frm_npc_action_hint_plate.gd" id="4_action_hint"]
+[ext_resource type="Script" path="res://scripts/characters/frm_npc_nameplate_backplate.gd" id="5_nameplate"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nameplate"]
+bg_color = Color(0.035, 0.05, 0.045, 0.94)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.619608, 0.537255, 0.396078, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_npc"]
+radius = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_reaction"]
+bg_color = Color(0.075, 0.086, 0.102, 0.96)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.82, 0.72, 0.52, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+content_margin_left = 8.0
+content_margin_top = 5.0
+content_margin_right = 8.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_action_hint"]
+bg_color = Color(0.075, 0.086, 0.102, 0.97)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.91, 0.78, 0.48, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+content_margin_left = 6.0
+content_margin_top = 3.0
+content_margin_right = 6.0
+content_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_action_key"]
+bg_color = Color(0.94, 0.82, 0.55, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.93, 0.73, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+
+[node name="FRMWorldNPC" type="StaticBody2D" groups=["frm_world_npc"]]
+visible = false
+y_sort_enabled = true
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_actor")
+
+[node name="Shadow" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(-1, 6)
+modulate = Color(1, 1, 1, 0.235294)
+texture = ExtResource("3_shadow")
+
+[node name="Portrait" type="Sprite2D" parent="."]
+position = Vector2(0, -16)
+
+[node name="NameplatePlate" type="Panel" parent="."]
+offset_left = -68.0
+offset_top = -66.0
+offset_right = 68.0
+offset_bottom = -38.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nameplate")
+script = ExtResource("5_nameplate")
+
+[node name="Nameplate" type="Label" parent="."]
+offset_left = -62.0
+offset_top = -64.0
+offset_right = 62.0
+offset_bottom = -40.0
+theme_override_colors/font_color = Color(0.96, 0.92, 0.8, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.1, 0.08, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 14
+text = "NPC"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ActionHintPlate" type="PanelContainer" parent="."]
+visible = false
+offset_left = -54.0
+offset_top = -90.0
+offset_right = 54.0
+offset_bottom = -64.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_action_hint")
+script = ExtResource("4_action_hint")
+
+[node name="PromptRow" type="HBoxContainer" parent="ActionHintPlate"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Keycap" type="PanelContainer" parent="ActionHintPlate/PromptRow"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_action_key")
+
+[node name="Key" type="Label" parent="ActionHintPlate/PromptRow/Keycap"]
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.07, 0.075, 0.07, 1)
+theme_override_font_sizes/font_size = 12
+text = "Q"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ActionText" type="Label" parent="ActionHintPlate/PromptRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.69, 1)
+theme_override_font_sizes/font_size = 12
+text = "对话"
+vertical_alignment = 1
+
+[node name="ActionHint" type="Label" parent="."]
+visible = false
+offset_left = -48.0
+offset_top = -86.0
+offset_right = 48.0
+offset_bottom = -68.0
+mouse_filter = 2
+modulate = Color(1, 1, 1, 0)
+text = "Q 对话"
+horizontal_alignment = 1
+
+[node name="ReactionBubble" type="PanelContainer" parent="."]
+visible = false
+offset_left = -104.0
+offset_top = -112.0
+offset_right = 104.0
+offset_bottom = -64.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_reaction")
+
+[node name="ReactionText" type="Label" parent="ReactionBubble"]
+custom_minimum_size = Vector2(192, 32)
+theme_override_colors/font_color = Color(0.98, 0.95, 0.85, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.08, 0.08, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 14
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -4)
+shape = SubResource("CircleShape2D_npc")

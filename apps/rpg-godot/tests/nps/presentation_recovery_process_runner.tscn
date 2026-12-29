@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://tests/nps/presentation_recovery_process_runner.gd" id="script"]
+[node name="PresentationRecoveryProcessRunner" type="Node"]
+script = ExtResource("script")

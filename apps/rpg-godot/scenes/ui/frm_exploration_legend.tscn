@@ -1,0 +1,232 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scenes/ui/frm_exploration_legend.gd" id="1_legend"]
+[ext_resource type="Script" path="res://scenes/ui/frm_exploration_legend_swatch.gd" id="2_swatch"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.055, 0.08, 0.07, 0.94)
+border_color = Color(0.62, 0.54, 0.4, 0.92)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+content_margin_left = 7.0
+content_margin_top = 4.0
+content_margin_right = 7.0
+content_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button"]
+bg_color = Color(0.055, 0.08, 0.07, 0.96)
+border_color = Color(0.62, 0.54, 0.4, 0.9)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_hover"]
+bg_color = Color(0.09, 0.12, 0.095, 0.98)
+border_color = Color(0.82, 0.72, 0.48, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_pressed"]
+bg_color = Color(0.12, 0.14, 0.105, 1)
+border_color = Color(0.82, 0.72, 0.48, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[node name="FRMExplorationLegend" type="CanvasLayer"]
+layer = 16
+script = ExtResource("1_legend")
+
+[node name="Screen" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LegendToggle" type="Button" parent="Screen"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 104.0
+offset_right = 124.0
+offset_bottom = 132.0
+text = "地图图例  ?"
+theme_override_colors/font_color = Color(0.843137, 0.741176, 0.509804, 1)
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_button_pressed")
+theme_override_styles/focus = SubResource("StyleBoxFlat_button_hover")
+mouse_filter = 0
+
+[node name="LegendPanel" type="PanelContainer" parent="Screen"]
+visible = false
+layout_mode = 0
+offset_left = 8.0
+offset_top = 136.0
+offset_right = 164.0
+offset_bottom = 244.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Content" type="VBoxContainer" parent="Screen/LegendPanel"]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="Header" type="HBoxContainer" parent="Screen/LegendPanel/Content"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Screen/LegendPanel/Content/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "路标说明"
+theme_override_colors/font_color = Color(0.843137, 0.741176, 0.509804, 1)
+theme_override_font_sizes/font_size = 10
+mouse_filter = 2
+
+[node name="Close" type="Button" parent="Screen/LegendPanel/Content/Header"]
+custom_minimum_size = Vector2(42.0, 20.0)
+layout_mode = 2
+text = "关闭"
+theme_override_colors/font_color = Color(0.882353, 0.866667, 0.792157, 1)
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_button_pressed")
+theme_override_styles/focus = SubResource("StyleBoxFlat_button_hover")
+mouse_filter = 0
+
+[node name="ContentScroll" type="ScrollContainer" parent="Screen/LegendPanel/Content"]
+custom_minimum_size = Vector2(0.0, 0.0)
+layout_mode = 2
+size_flags_vertical = 3
+vertical_scroll_mode = 5
+follow_focus = true
+
+[node name="Entries" type="VBoxContainer" parent="Screen/LegendPanel/Content/ContentScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="WorldInteractionRow" type="HBoxContainer" parent="Screen/LegendPanel/Content/ContentScroll/Entries"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="WorldInteractionSwatch" type="Control" parent="Screen/LegendPanel/Content/ContentScroll/Entries/WorldInteractionRow"]
+custom_minimum_size = Vector2(34.0, 12.0)
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_swatch")
+path_kind = 3
+
+[node name="WorldInteraction" type="Label" parent="Screen/LegendPanel/Content/ContentScroll/Entries/WorldInteractionRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "E 圆标：可互动目标"
+theme_override_colors/font_color = Color(0.882353, 0.741176, 0.439216, 1)
+theme_override_font_sizes/font_size = 9
+mouse_filter = 2
+
+[node name="PrimaryRow" type="HBoxContainer" parent="Screen/LegendPanel/Content/ContentScroll/Entries"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="PrimarySwatch" type="Control" parent="Screen/LegendPanel/Content/ContentScroll/Entries/PrimaryRow"]
+custom_minimum_size = Vector2(34.0, 12.0)
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_swatch")
+path_kind = 0
+
+[node name="PrimaryRoute" type="Label" parent="Screen/LegendPanel/Content/ContentScroll/Entries/PrimaryRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "地图线 A 主路·实线"
+theme_override_colors/font_color = Color(0.843137, 0.741176, 0.509804, 1)
+theme_override_font_sizes/font_size = 9
+mouse_filter = 2
+
+[node name="AlternateRow" type="HBoxContainer" parent="Screen/LegendPanel/Content/ContentScroll/Entries"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="AlternateSwatch" type="Control" parent="Screen/LegendPanel/Content/ContentScroll/Entries/AlternateRow"]
+custom_minimum_size = Vector2(34.0, 12.0)
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_swatch")
+path_kind = 1
+
+[node name="AlternateRoute" type="Label" parent="Screen/LegendPanel/Content/ContentScroll/Entries/AlternateRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "地图线 B 绕行·虚线"
+theme_override_colors/font_color = Color(0.647059, 0.756863, 0.67451, 1)
+theme_override_font_sizes/font_size = 9
+mouse_filter = 2
+
+[node name="ApproachRow" type="HBoxContainer" parent="Screen/LegendPanel/Content/ContentScroll/Entries"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ApproachSwatch" type="Control" parent="Screen/LegendPanel/Content/ContentScroll/Entries/ApproachRow"]
+custom_minimum_size = Vector2(34.0, 12.0)
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_swatch")
+path_kind = 2
+
+[node name="ApproachTrail" type="Label" parent="Screen/LegendPanel/Content/ContentScroll/Entries/ApproachRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "接驳目标（粗虚线）"
+theme_override_colors/font_color = Color(0.768627, 0.709804, 0.556863, 1)
+theme_override_font_sizes/font_size = 9
+mouse_filter = 2
+
+[node name="Undiscovered" type="Label" parent="Screen/LegendPanel/Content/ContentScroll/Entries"]
+layout_mode = 2
+text = "○ 金色：未探寻"
+theme_override_colors/font_color = Color(0.882353, 0.741176, 0.439216, 1)
+theme_override_font_sizes/font_size = 9
+mouse_filter = 2
+
+[node name="Discovered" type="Label" parent="Screen/LegendPanel/Content/ContentScroll/Entries"]
+layout_mode = 2
+text = "○ 青色：已记录"
+theme_override_colors/font_color = Color(0.545098, 0.72549, 0.627451, 1)
+theme_override_font_sizes/font_size = 9
+mouse_filter = 2
+
+[node name="Hazard" type="Label" parent="Screen/LegendPanel/Content/ContentScroll/Entries"]
+layout_mode = 2
+text = "△ 琥珀色：需留意"
+theme_override_colors/font_color = Color(0.823529, 0.635294, 0.368627, 1)
+theme_override_font_sizes/font_size = 9
+mouse_filter = 2
+
+[connection signal="pressed" from="Screen/LegendToggle" to="." method="_on_legend_toggle_pressed"]
+[connection signal="pressed" from="Screen/LegendPanel/Content/Header/Close" to="." method="_on_close_pressed"]

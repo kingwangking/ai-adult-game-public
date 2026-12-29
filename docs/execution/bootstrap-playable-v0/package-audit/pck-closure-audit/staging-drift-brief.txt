@@ -1,0 +1,13 @@
+Staging-vs-Git project/translation drift (sanitized evidence)
+source_commit=26136d2ef8d48dd336904d3771620c29c8c7806c
+project.godot source bytes=14936 sha256=0b858339e639f6fa8a99acc49e7b94b603609255809e30b4bb8b2af628d78605; Git blob SHA-1=97fb7e987a65d5d4867ee6f3af372793b89cb918
+project.godot stage bytes=14941 sha256=75d137b9704844cdc873e00e03f2b6e550226c3c719064a82622639e83b18821; net_bytes=+5
+Redacted project.godot diff facts: stage omits the default window/stretch/scale_mode="fractional". ui_accept/ui_cancel already exist in Git at later positions (around lines 115/123) and are relocated earlier by stage serialization (around lines 83/91); extracted action sections are byte-identical, so no binding was added and no input behavior changed. The only added POT source is the already tracked res://dialogues/frm_jin_dongbao.dialogue; Dialogue Manager plugin.gd lines 387-404 appends cached dialogue files missing from the configured POT list, then saves ProjectSettings.
+Sanitized diff excerpt: source has window/stretch/scale_mode="fractional"; stage omits it as the default. Source ui_accept/ui_cancel sections at about 115/123 move to stage about 83/91 with identical section bytes. Source POT suffix is frm_ch0001_family_meeting.dialogue; stage suffix adds frm_jin_dongbao.dialogue.
+No input binding values or dialogue contents are duplicated in this brief.
+project.godot-only scan counts: drive-root markers=0; workstation/POSIX-root markers=0; high-confidence credential assignment markers=0. Scope is source/stage project.godot only, not the entire PCK.
+translations.csv source bytes=11567 sha256=c78a7113b5433be032c5421d9bf6edaed19defa9def8e1a66fa762eb4fe20eb4; stage bytes=11677 sha256=33417ea73c90bbfe7139a623fa914ae5fdaab51717735b057994ecfbf2205cb4; LF-normalized_equal=True; source LF count=110, stage LF count=110.
+Actual stage importer recipe in local/translations.csv.import: importer=csv_translation; source_file=res://local/translations.csv; outputs=res://local/translations.it.translation, res://local/translations.en.translation, res://local/translations.zh_CN.translation; compress=1; delimiter=0; unescape_keys=false; unescape_translations=true.
+Each PCK language .translation output resolves through that tracked CSV and generated .import recipe; the Git-committed .translation blobs are not byte-identical to the staged/imported outputs. The current PCK output hashes/sizes are in pck-resource-listing.tsv. Translation row text is omitted.
+PCK project.binary is export-generated from the staged project settings. Neither project.godot nor language outputs are claimed byte-identical to their original Git blobs.
+new_dialogue_source_tracked_at_source_commit=True

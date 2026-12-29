@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/nps/performance_score.gd" id="1"]
+[ext_resource type="PackedScene" path="res://resources/performances/play01/family-composition.tscn" id="2"]
+[resource]
+script = ExtResource("1")
+event_id = "frm_event_departure_from_home"
+map_id = "frm_map_rural_village"
+return_label = "回到家外"
+composition_scene = ExtResource("2")
+beats = Array[Dictionary]([{"title":"入房","speaker":"韩立","body":"三叔，我回来了。","cue":"family_arrive","visual":"hanli","focus_x":280.0,"zoom":1.0},
+{"title":"机会","speaker":"三叔","body":"下个月门里收徒，我能荐一个孩子去应试。","cue":"family_offer","visual":"uncle","focus_x":410.0,"zoom":1.0},
+{"title":"权衡","speaker":"父亲","body":"门派的事我不熟，孩子还小，容我想想。","cue":"family_father","visual":"father","focus_x":235.0,"zoom":1.0},
+{"title":"牵挂","speaker":"母亲","body":"到了外面，也要照顾好自己。","cue":"family_mother","visual":"mother","focus_x":310.0,"zoom":1.0},
+{"title":"倾听","speaker":"韩立","body":"韩立听着家人的话，望向三叔，又看了看父母。","cue":"family_hanli","visual":"hanli","focus_x":355.0,"zoom":1.0},
+{"title":"决定","speaker":"父亲","body":"既然有这机会，就让他去试试。","cue":"family_decision","visual":"father","focus_x":320.0,"zoom":1.0}])

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DataWeapon" load_steps=2 format=3]
+; GAMEPLAY_ADAPTATION: non-inventory practice damage and cooldown values.
+
+[ext_resource type="Script" path="res://items/weapons/data_weapon.gd" id="1"]
+
+[resource]
+resource_name = "Practice Sling"
+script = ExtResource("1")
+power = 1
+speed = 0.95
+hide_from_inventory = true

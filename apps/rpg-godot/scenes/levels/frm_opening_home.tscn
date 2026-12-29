@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/Level.tscn" id="1_level"]
+[ext_resource type="Script" path="res://scenes/levels/frm_opening_home.gd" id="2_home"]
+[ext_resource type="Script" path="res://scripts/frm/frm_campaign_state.gd" id="3_campaign"]
+[ext_resource type="Script" path="res://scripts/frm/frm_map_art.gd" id="4_map_art"]
+[ext_resource type="Resource" path="res://resources/maps/frm/frm_opening_home_space.tres" id="5_map_space"]
+
+[node name="Level" instance=ExtResource("1_level")]
+script = ExtResource("2_home")
+map_space = ExtResource("5_map_space")
+map_id = "frm_map_rural_village"
+source_chapters = "BOOK-FRM CH0001 · 韩家院落"
+
+[node name="GameCamera2D" parent="." index="0"]
+position = Vector2(512, 288)
+zoom = Vector2(0.625, 0.625)
+
+[node name="P1" parent="Entities" index="0"]
+position = Vector2(314, 432)
+
+[node name="FRMCampaignState" type="Node" parent="." groups=["save"]]
+script = ExtResource("3_campaign")
+
+[node name="FRMMapArt" type="Node2D" parent="Layers"]
+z_index = -1
+script = ExtResource("4_map_art")

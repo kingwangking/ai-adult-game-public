@@ -1,0 +1,14 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Script" path="res://scripts/nps/opening_entry.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/nps/conductor.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/nps/play01_intro.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/levels/play01_home.tscn" id="4"]
+[node name="Play01Entry" type="Node"]
+script = ExtResource("1")
+presentation_id = "play01_world_opening"
+map_id = "frm_map_rural_village"
+destination = ExtResource("4")
+stages = Array[PackedScene]([ExtResource("3")])
+[node name="NPSConductor" type="CanvasLayer" parent="."]
+script = ExtResource("2")
+layer = 50

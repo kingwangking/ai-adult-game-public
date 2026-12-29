@@ -1,0 +1,11 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/frm_world_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scripts/frm/frm_content_map.gd" id="2_consumer"]
+[ext_resource type="Resource" path="res://resources/maps/production/frm/content_map_a.tres" id="3_profile"]
+
+[node name="Level" instance=ExtResource("1_base")]
+script = ExtResource("2_consumer")
+map_id = "frm_map_content_fixture_a"
+source_chapters = "INTERNAL CONTENT FIXTURE · NOT CANON"
+map_profile = ExtResource("3_profile")

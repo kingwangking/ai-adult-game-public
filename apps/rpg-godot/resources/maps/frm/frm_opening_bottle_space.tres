@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="FRMMapAnchorProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/frm/reuse/frm_map_anchor_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+map_id = &"frm_map_red_water_peak"
+world_bounds = Rect2(0, 0, 1024, 576)
+anchors = {
+&"player_entry": Vector2(106, 450),
+&"bottle": Vector2(890, 405),
+&"return_route": Vector2(164, 494)
+}
+required_anchors = Array[StringName]([&"player_entry", &"bottle", &"return_route"])

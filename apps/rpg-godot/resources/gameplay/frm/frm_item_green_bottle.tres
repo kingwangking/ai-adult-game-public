@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataItem" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://items/data_item.gd" id="1_item"]
+
+[resource]
+resource_name = "无名绿色小瓶"
+script = ExtResource("1_item")
+description = "剧情物件：韩立在地图中的对应目标里逐步观察与验证；不能从背包直接使用或消耗。"
+hide_from_inventory = false

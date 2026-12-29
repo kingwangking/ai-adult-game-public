@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/stage_media.gd" id="media"]
+[ext_resource type="Texture2D" path="res://particles/smoke.png" id="texture"]
+
+[resource]
+script = ExtResource("media")
+usage_id = "gv001-technical-narrative-ui"
+revision = "paper-alternative"
+edition_caption = "替换验证 · 同一剧情"
+accent = Color(0.5, 0.75, 0.82, 1)
+source_scope = "technical-placeholder"
+texture = ExtResource("texture")
+expected_texture_size = Vector2i(71, 60)
+texture_role = "paper_overlay"
+sha256 = "1000349d3d2b51a4876994d3b7d1cc404a0bcd06cce70d640202976077ee3c32"

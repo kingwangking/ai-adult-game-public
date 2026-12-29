@@ -1,0 +1,65 @@
+{
+  "source_commit": "26136d2ef8d48dd336904d3771620c29c8c7806c",
+  "source_manifest_count": 790,
+  "stage_source_verification": {
+    "tracked_source_file": 790,
+    "stage_matches_git_after_newline_normalization": 740,
+    "stage_raw_equals_git_blob": 46,
+    "stage_other_difference": 4
+  },
+  "stage_source_other_differences": [
+    {
+      "path": "local/translations.en.translation",
+      "git_blob_sha1": "28d3ac6b788e5a452e294e326682595bb4de4426",
+      "git_blob_bytes": 5792,
+      "stage_bytes": 5788,
+      "stage_sha256": "9ef9e73e172c118df3ec0de2761ae10f0d59cda3c4db9135ad34f5c18c7a17a6"
+    },
+    {
+      "path": "local/translations.it.translation",
+      "git_blob_sha1": "7e07a31318ed7a863fa03a5291618c6a12d9ea97",
+      "git_blob_bytes": 6215,
+      "stage_bytes": 6203,
+      "stage_sha256": "488fb5a61b79265b17ca407617f411fb39cabc657eb7af1f7c001f29e804b55b"
+    },
+    {
+      "path": "local/translations.zh_CN.translation",
+      "git_blob_sha1": "462c7575473e760986c763444c12664214a2a260",
+      "git_blob_bytes": 1926,
+      "stage_bytes": 1918,
+      "stage_sha256": "ea20c099b60b1099848d247e6cb9508aec467d31a59bb2e3ee58a0bd6b9ad68a"
+    },
+    {
+      "path": "project.godot",
+      "git_blob_sha1": "97fb7e987a65d5d4867ee6f3af372793b89cb918",
+      "git_blob_bytes": 14936,
+      "stage_bytes": 14941,
+      "stage_sha256": "75d137b9704844cdc873e00e03f2b6e550226c3c719064a82622639e83b18821"
+    }
+  ],
+  "stage_generated_file_count": 459,
+  "pck_resource_count": 939,
+  "pck_resource_bytes": 11700252,
+  "pck_class_counts": {
+    "stage_generated_exact_sha": 212,
+    "godot_generated_export_metadata": 2,
+    "godot_remap_for_source": 400,
+    "compiled_gdscript_source": 243,
+    "source_exact_sha": 24,
+    "godot_import_metadata_for_source": 56,
+    "godot_engine_icu_resource": 1,
+    "godot_exported_project_metadata": 1
+  },
+  "unexplained": [],
+  "remap_import_relation_validation": {
+    "relation_rows": 456,
+    "counts_by_type": {
+      "remap": 400,
+      "import": 56
+    },
+    "missing_tracked_sources": [],
+    "missing_pck_targets": [],
+    "parse_error_rows": 0
+  },
+  "exact_sha_match_count": 236
+}

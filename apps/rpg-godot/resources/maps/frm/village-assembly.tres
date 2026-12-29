@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="FRMWorldMapAssembly" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/frm/reuse/frm_world_map_assembly.gd" id="1"]
+[resource]
+script = ExtResource("1")
+map_id = "frm_map_rural_village"
+source_chapters = "BOOK-FRM CH0001 · 山边小村"
+targets = Array[Dictionary]([{
+"id": "gather_firewood", "action": "gather_firewood", "label": "拾取柴捆", "position": Vector2(250, 374), "color": Color(0.7764706, 0.5686275, 0.3647059, 1)
+}, {
+"id": "pick_red_berries", "action": "pick_red_berries", "label": "采下红果", "position": Vector2(424, 275), "color": Color(0.7215686, 0.3176471, 0.2901961, 1)
+}, {
+"id": "speak_family", "action": "speak_family", "label": "回家与家人说话", "position": Vector2(146, 262), "color": Color(0.8352941, 0.7215686, 0.4705882, 1)
+}, {
+"id": "third_uncle", "action": "third_uncle", "label": "三叔来访", "position": Vector2(555, 355), "color": Color(0.5176471, 0.6352941, 0.5490196, 1)
+}, {
+"id": "frm_return_home", "action": "frm_return_home", "label": "返乡后查看家书与记述", "position": Vector2(608, 217), "color": Color(0.8352941, 0.7647059, 0.5803922, 1)
+}])
+arrivals = Array[Dictionary]([{"id": "VillageFromTown", "position": Vector2(80, 430)}, {"id": "VillageFromSevenXuan", "position": Vector2(846, 440)}])
+routes = Array[Dictionary]([{"id": "leave_village", "label": "随三叔前往青牛镇", "position": Vector2(904, 392), "path_key": "town", "destination": "QingniuFromVillage", "gate": "village_departure"}])

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_wu_mingrui"
+display_name = "Wu Mingrui"
+source_chapters = PackedStringArray("CH0005")
+first_available_chapter = 5
+last_available_chapter = 5
+age_certainty = &"numeric_unknown"
+age_exact = -1
+age_minimum = -1
+age_maximum = -1
+adult_status = &"unknown"
+age_evidence_chapter = &"CH0005"
+timepoint_ids = PackedStringArray("frm_t1_admission")
+identity_summary = "A named senior disciple accompanying the new pupils; the packet supplies no additional biography or private dialogue for him."
+voice_direction = "Restrained and literal. Speak only to the visible escort duty; do not invent agreement with another disciple's rumor."
+knowledge_scope = "Visible escort duty only; exact age, private biography, and other disciples' claims remain unknown."
+knowledge_facts = Array[Dictionary]([{"id": &"wu_mingrui.senior_escort", "available_at": 5, "source_chapter": &"CH0005", "kind": &"observed", "summary": "I am one of the senior disciples escorting the new pupils toward Shen Shou Valley."}])
+explore_topics = PackedStringArray("escort", "arrival", "unknown")
+dialogue_path = "res://dialogues/frm_wu_mingrui.dialogue"
+asset_rights = &"local_internal_unlicensed"

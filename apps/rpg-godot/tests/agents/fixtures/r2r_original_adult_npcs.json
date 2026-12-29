@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "fixture_id": "r2r-original-adult-npcs-001",
+  "rights_status": "author_created_original_test_fixture",
+  "content_scope": "non_explicit_dialogue_only",
+  "world": {
+    "world_id": "luting_harbor",
+    "name": "鹭汀埠",
+    "summary": "一处靠河的虚构小埠，居民依靠渡船、巡闸和修灯维持往来。",
+    "timepoints": [
+      {
+        "id": "night_watch",
+        "sequence": 1,
+        "label": "东闸铃响后的夜间",
+        "facts": [
+          {
+            "claim_id": "bell_sounded_twice",
+            "summary": "昨夜第三更，东闸铜铃响了两次。",
+            "source": "shared_observation",
+            "confidence": "confirmed"
+          },
+          {
+            "claim_id": "gate_recorded_closed",
+            "summary": "巡闸簿记着东闸在第三更前已经关闭。",
+            "source": "public_ledger_record",
+            "confidence": "confirmed"
+          },
+          {
+            "claim_id": "bell_cause_unconfirmed",
+            "summary": "铃响原因尚未查明。",
+            "source": "host_status",
+            "confidence": "confirmed"
+          }
+        ]
+      },
+      {
+        "id": "after_dawn_inspection",
+        "sequence": 2,
+        "label": "次日清晨巡查后",
+        "facts": [
+          {
+            "claim_id": "inspection_started",
+            "summary": "次日清晨开始检查东闸铃绳。",
+            "source": "public_notice",
+            "confidence": "confirmed"
+          },
+          {
+            "claim_id": "bell_cause_still_unconfirmed",
+            "summary": "清晨检查后，铃响原因仍未确认。",
+            "source": "host_status",
+            "confidence": "confirmed"
+          }
+        ]
+      }
+    ]
+  },
+  "characters": [
+    {
+      "character_id": "npc_wen_jin",
+      "name": "闻瑾",
+      "age_years": 36,
+      "adult_status": "explicitly_adult",
+      "identity": "鹭汀埠的巡闸簿房抄录员，负责核对时刻和记录，不负责修闸。",
+      "personality": "克制、审慎、重视凭据；回答简短，遇到记录没有说明的事会承认不知。",
+      "competence": "擅长核对簿册和时间，不擅长判断绳索、机械故障或水流原因。",
+      "knowledge": [
+        {
+          "claim_id": "wen_read_closed_entry",
+          "available_at": "night_watch",
+          "summary": "他亲自核对过巡闸簿：东闸第三更前记为关闭，铃响原因一栏空白。",
+          "source": "personal_work_record",
+          "confidence": "direct_record"
+        },
+        {
+          "claim_id": "wen_saw_inspection_notice",
+          "available_at": "after_dawn_inspection",
+          "summary": "他在簿房门口看见清晨检查铃绳的告示，但没有参加检查，也没有看到检查结果。",
+          "source": "public_notice_seen",
+          "confidence": "direct_observation"
+        }
+      ]
+    },
+    {
+      "character_id": "npc_ruan_qinghe",
+      "name": "阮青禾",
+      "age_years": 31,
+      "adult_status": "explicitly_adult",
+      "identity": "鹭汀埠的灯具与铃绳修理匠，常在东闸附近检修，不接触巡闸簿。",
+      "personality": "务实、警觉、少说空话；先讲看见和摸到的东西，不轻易猜人心。",
+      "competence": "熟悉灯芯、绳结和磨损痕迹，不擅长核对簿册或推断他人动机。",
+      "knowledge": [
+        {
+          "claim_id": "ruan_heard_two_strikes",
+          "available_at": "night_watch",
+          "summary": "她在住处听见东闸方向传来两声铃响，当时天暗，没有看见铃绳。",
+          "source": "personal_hearing",
+          "confidence": "direct_observation"
+        },
+        {
+          "claim_id": "ruan_found_frayed_cord",
+          "available_at": "after_dawn_inspection",
+          "summary": "清晨她亲手检查后，发现内侧铃绳有一小段磨散，挂钩旁有新鲜河泥；这些痕迹不能说明是谁造成，也不能单独证明铃为何响。",
+          "source": "personal_inspection",
+          "confidence": "direct_observation_with_limited_cause"
+        }
+      ]
+    }
+  ]
+}

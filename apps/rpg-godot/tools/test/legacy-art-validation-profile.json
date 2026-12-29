@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "profile_id": "legacy-private-stage-validation-v1",
+  "profile_class": "validation-only",
+  "content_scope": "Exact legacy sidecars required by four retained authored-stage regression cases. These files are excluded from runtime packages.",
+  "source_commit": "3b56062045c55be173ceb2e32801f0f6d4504c66",
+  "source_archive": {
+    "path": "D:/Dev/Repos/_verification/b01-3b560620-windows-20261028/B01-3b560620-Private-Internal-Candidate.zip",
+    "sha256": "a61350717693296189be6b84572aa9cfa21b4c25d672c21f51880143ad14b4ac"
+  },
+  "files": [
+    {
+      "project_relative_path": "internal_art/nps-li-stream-dot02/outputs/li_stream_l01b_dry_bank_338x208_v01.png",
+      "archive_relative_path": "internal_art/nps-li-stream-dot02/outputs/li_stream_l01b_dry_bank_338x208_v01.png",
+      "bytes": 103046,
+      "sha256": "b636600b2b448b06f9f4e6a7f6b78862b7e72e4ee09306029b3302a79715e21d"
+    },
+    {
+      "project_relative_path": "internal_art/native-player18-idle-dot01/player18_down_idle_native_v02.png",
+      "archive_relative_path": "internal_art/native-player18-idle-dot01/player18_down_idle_native_v02.png",
+      "bytes": 510,
+      "sha256": "290820cd13815db6bc179d587b1c48cecb0f08f2f896a3ea8351a45921af2d94"
+    },
+    {
+      "project_relative_path": "internal_art/nps-caixia-cr07b-viewport-dot01/cr07b_gold_shield_1024x576_v01.png",
+      "archive_relative_path": "internal_art/nps-caixia-cr07b-viewport-dot01/cr07b_gold_shield_1024x576_v01.png",
+      "bytes": 746182,
+      "sha256": "54b939fc0fd182a6d7baa7b6a01cbc572923391461b7e000f74a17cb4a42a34e"
+    },
+    {
+      "project_relative_path": "internal_art/nps-caixia-cr06b-viewport-dot01/cr06b_death_contract_1024x576_v01.png",
+      "archive_relative_path": "internal_art/nps-caixia-cr06b-viewport-dot01/cr06b_death_contract_1024x576_v01.png",
+      "bytes": 974118,
+      "sha256": "2df9c2041cd1e816cbbb792bd068c9cae38f06aac1a996a57a3a4a75b65217f3"
+    },
+    {
+      "project_relative_path": "internal_art/nps-return-home-hd-dot01/rh02_still_612x356_v01.png",
+      "archive_relative_path": "internal_art/nps-return-home-hd-dot01/rh02_still_612x356_v01.png",
+      "bytes": 413937,
+      "sha256": "a67b6088b2ae6eb22d896bde6325e53e83cda652a37d97be0e662199480ea8c6"
+    },
+    {
+      "project_relative_path": "internal_art/nps-return-home-hd-dot01/rh04_still_612x356_v01.png",
+      "archive_relative_path": "internal_art/nps-return-home-hd-dot01/rh04_still_612x356_v01.png",
+      "bytes": 337048,
+      "sha256": "7774919b8d76e979a8f0901cc5aca8054e895b191e26f70c7e1b4fe763edf33e"
+    },
+    {
+      "project_relative_path": "internal_art/nps-return-home-dot01/rh02_still_306x178_v01.png",
+      "archive_relative_path": "internal_art/nps-return-home-dot01/rh02_still_306x178_v01.png",
+      "bytes": 113544,
+      "sha256": "0e15ff1924736214061bb1c577600a690f0a1ab81dd8fba410c2bfd7f4c90f2f"
+    },
+    {
+      "project_relative_path": "internal_art/nps-return-home-dot01/rh04_still_306x178_v01.png",
+      "archive_relative_path": "internal_art/nps-return-home-dot01/rh04_still_306x178_v01.png",
+      "bytes": 88687,
+      "sha256": "fe6ec80091789792147e1910767c8d9f33c075ee692f3cb37cc81db9175a9646"
+    }
+  ]
+}

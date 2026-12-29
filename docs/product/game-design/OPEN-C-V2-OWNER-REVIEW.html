@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OPEN-C v2｜WEB-DESIGN 演出编排 Owner 审查</title>
+<style>
+:root{color-scheme:light;--ink:#203238;--sub:#617477;--jade:#27605d;--gold:#a57c39;--edge:#d3ded8;--cream:#f6f2e9;--paper:#fffdf8;font-family:system-ui,"Microsoft YaHei","Noto Sans SC",sans-serif;background:#ebeee9;color:var(--ink)}
+*{box-sizing:border-box}body{margin:0}a{color:#1a6265}.layout{max-width:1360px;margin:auto;padding:28px 22px 64px}.hero{background:#203f43;color:#f8f6ed;border-radius:18px;padding:27px 31px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-65px;top:-100px;width:330px;height:330px;border:1px solid #547b79;border-radius:100%;box-shadow:0 0 0 46px #ffffff08,0 0 0 98px #ffffff08;pointer-events:none}.kicker{font-size:12px;letter-spacing:.12em;font-weight:800;color:#d6bf84}.hero h1{font-size:clamp(25px,3.5vw,42px);margin:8px 0;line-height:1.23}.hero p{max-width:840px;line-height:1.78;font-size:14px;color:#dbe6e0}.statusline{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pill{border:1px solid #84a4a2;color:#e8f3ea;border-radius:5px;padding:5px 8px;font-size:11px;font-weight:750}.paper{background:var(--paper);border:1px solid var(--edge);border-radius:14px;margin-top:18px;padding:21px}.paper h2{font-size:19px;margin:0 0 10px}.lead{line-height:1.78;color:#40575a;font-size:14px}.flow{display:flex;flex-wrap:wrap;gap:7px;align-items:stretch;margin-top:12px}.phase{padding:11px 13px;flex:1 1 140px;border:1px solid #cbd9d4;border-top:3px solid #59938d;background:#edf4ef;border-radius:8px}.phase b{display:block;font-size:13px}.phase small{font-size:11px;color:#54726b}.arrow{align-self:center;color:#7c9790}.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}.controls label{font-size:13px;font-weight:700}.controlChoice{display:flex;gap:8px;flex-wrap:wrap;margin-right:auto}button,select,textarea{font:inherit}button{border:1px solid #b0c5bd;border-radius:8px;background:#fff;padding:10px 13px;color:var(--ink);cursor:pointer;font-weight:720}button:disabled{opacity:.42;cursor:not-allowed}.primary{background:#286661;color:white;border-color:#286661}.selected{background:#e0efe8;border-color:#3d8179;color:#175f59}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #c79743;outline-offset:2px}.twocol{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(270px,.9fr);gap:16px}.stage{background:#183b43;border-radius:10px;overflow:hidden;position:relative}.stage svg{display:block;width:100%;height:auto;aspect-ratio:16 / 9}.chip{background:#183b43;color:#dcebe7;display:inline-block;border-radius:6px;padding:5px 8px;font:700 12px system-ui}.meta{padding:13px 14px;background:#ecf1eb;border-radius:9px;margin-top:11px;border:1px solid #d6e0d8}.meta strong{font-size:15px}.meta p{margin:6px 0;font-size:12px;line-height:1.62}.shotlist{margin-top:13px;display:flex;gap:5px;flex-wrap:wrap}.shot{font-size:11px;padding:6px 8px;background:#f1f4ef;white-space:normal}.shot.on{background:#286661;color:white}.meter{height:8px;border-radius:6px;overflow:hidden;background:#cedbd3;margin:12px 0}.meter>div{height:100%;background:#5a9787;width:0;transition:width .15s}.compact{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.note{color:#526d6c;font-size:12px;line-height:1.7}.warning{padding:12px 14px;background:#faf2e1;border-left:4px solid #b08c52;border-radius:7px;font-size:13px;line-height:1.7}.facts{display:grid;gap:9px}.fact{padding:13px;background:#f2f5ef;border-radius:8px}.fact label{color:#5e7371;font-size:12px;display:block}.fact strong{font-size:15px}.reviews{display:grid;grid-template-columns:1fr 1fr;gap:12px}.reviews label{display:block;font-size:13px;font-weight:740;margin:8px 0}.reviews textarea{width:100%;min-height:100px;border:1px solid #bdcfc7;border-radius:9px;padding:11px;resize:vertical}.reviews select{width:100%;border:1px solid #bdcfc7;border-radius:8px;background:#fff;padding:10px}.reviews .colwide{grid-column:1 / -1}.copybox{background:#f3f6f1;border:1px solid #cedbd3;border-radius:8px;padding:12px;margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.65}.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:11px;border-bottom:1px solid #dbe4dc;text-align:left;vertical-align:top;line-height:1.55}th{background:#edf3ee;font-size:12px}footer{font-size:12px;color:#657875;margin-top:20px;line-height:1.72}code{overflow-wrap:anywhere}input[type=checkbox]{accent-color:#286661}
+@media(max-width:840px){.twocol,.reviews{grid-template-columns:1fr}.layout{padding:12px}.hero{padding:20px}.paper{padding:15px}.phase{flex:1 1 120px}}
+</style>
+</head>
+<body>
+<main class="layout">
+<header class="hero">
+<div class="kicker">GV-001 / WEB-DESIGN / CH01 / O01 / OWNER REVIEW — v2 DESIGN ONLY</div>
+<h1>OPEN-C v2 · 电影感从可玩世界中生长</h1>
+<p>Owner 已选定 OPEN-C 方向。<strong>上方 N0 是全游戏故事级电影的设计分场，下方原型只对应局部 P0＋O01。</strong> 本页比较的是同一 OPEN-C 内部的两种新节拍：<b>C2-LITE（更早进入可玩世界）</b>与 <b>C2-EMOTION（更完整的家庭情绪建立）</b>。本页用原创几何灰板显示镜头逻辑和玩家控制权，不是 Art 成片、不是 Godot，也没有改写 CH01 Canon。</p>
+<div class="statusline"><span class="pill">OPEN-C DIRECTION SELECTED</span><span class="pill">V2 STAGING DESIGN PROPOSED</span><span class="pill">ART PRODUCTION NOT AUTHORIZED</span><span class="pill">SIMULATION ONLY</span></div>
+</header>
+<section class="paper" id="n0-world">
+<h2>N0｜全游戏世界背景与故事级开篇电影（新确定的 DESIGN 层）</h2>
+<p class="lead"><strong>与《巫师3》的开场电影相同，我们采用的是“引入世界、故事格局与核心悬念”的职责，而不是复制该片任何画面。</strong> N0 必须是有起承转合的世界级叙事，不能用几秒屋檐和风声代替；允许 CG、二维动画、动态绘本、漫画/卷轴与声音混合。完整叙事长度 <strong>60～120 秒仅是待验证的设计区间</strong>，不是批准时长或已经制作的影片。</p>
+<div class="flow">
+<div class="phase"><b>N0-01 · 凡人日常</b><small> ordinary life, family, village / 情感地面</small></div>
+<span class="arrow">→</span><div class="phase"><b>N0-02 · 天地与求道</b><small>scale, aspiration, cost / 世界格局</small></div>
+<span class="arrow">→</span><div class="phase"><b>N0-03 · 回到少年韩立</b><small>why follow this child / 开局悬念</small></div>
+<span class="arrow">→</span><div class="phase"><b>P0 · 家门入场桥</b><small>same house / sound → W0</small></div>
+</div>
+<div style="margin-top:15px">
+<details open><summary><strong>N0-01｜凡人的日常：这个世界有什么值得留恋？</strong></summary><p class="lead">山野、村路、人间生活与家庭关系建立现实感，声音来源可追溯。不要凭空给韩家增设灾难、赌债、任务或未批准台词。<em>这是一幕原创剧本/场面目的，不是正式原画。</em></p></details>
+<details><summary><strong>N0-02｜天地与求道：世界为何宏大、道路为何艰难？</strong></summary><p class="lead">以山川尺度、岁月意象、近远声景与象征性对比建立对修仙之途的向往与代价。不得提前泄漏灵瓶能力、成年韩立、角色命运、宗门秘密或全知未来剧情。</p></details>
+<details><summary><strong>N0-03｜从世界落到韩家：为何现在由十岁韩立开始？</strong></summary><p class="lead">视线与声音从世界格局逐步收束到同一村路、屋檐与门口；将 P0 合入收尾，再进入可操作的 W0 2D 世界。Skip 世界电影后也应进入相同 W0，玩家仍须自己按 E 触发 O01。</p></details>
+</div>
+<div class="warning"><strong>明确两层职责：</strong><code>N0</code> = 完整世界/故事级叙事电影；<code>P0</code> = 几秒内向韩家可玩世界交接的局部情绪桥。下方 C2-LITE/EMOTION 播放器<strong>只模拟 P0＋O01，不是 N0 成片</strong>。参照规则与拒绝范围见 <a href="REFERENCE-TO-DESIGN.md">REF-DISTILL-001</a>；具体 N0 原创分场见 <a href="OPEN-C-V2-DESIGN.md">OPEN-C v2 §0</a>；一手来源见 <a href="research/OPENING-CINEMATIC-REFERENCES-20261103.md">SRC 证据档</a>。目前尚无正式动画、声音或玩家实看测试。</div>
+</section>
+<section class="paper">
+<h2>玩家完整旅程：控制权一定回到现实世界</h2>
+<div class="flow"><div class="phase"><b>Title / New Game</b><small>确认后才进入新游戏</small></div><span class="arrow">→</span><div class="phase"><b>短序幕</b><small>可跳过、有情绪目的</small></div><span class="arrow">→</span><div class="phase"><b>韩家家外可控</b><small>道路、家门、脚底接地</small></div><span class="arrow">→</span><div class="phase"><b>玩家按 E 进门</b><small>真实游戏中由 Host 校验</small></div><span class="arrow">→</span><div class="phase"><b>O01 家庭表演</b><small>四人动作、反应、声景</small></div><span class="arrow">→</span><div class="phase"><b>回到可玩世界</b><small>位置、输入、目标连续</small></div></div>
+</section>
+<section class="paper">
+<h2>两种 v2 编排 · 操作灰板播放器</h2>
+<div class="controls">
+<div class="controlChoice"><button class="selected" id="lite" type="button">C2-LITE · 精简节拍</button><button id="emotion" type="button">C2-EMOTION · 情绪增强</button></div>
+<label><input id="manual" type="checkbox" checked> 门口必须模拟 E</label>
+<label><input id="reduce" type="checkbox"> 减少动态</label>
+</div>
+<div class="twocol">
+<div>
+<div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="scene" role="img" aria-label="OPEN-C v2 原创几何分镜预览">
+<rect width="960" height="540" fill="#274852"/><text x="480" y="255" text-anchor="middle" font-size="34" fill="#fff6dd">OPEN-C v2 原创分镜</text><text x="480" y="292" text-anchor="middle" font-size="20" fill="#d3e7df">选择节拍与镜头进行产品试验</text>
+</svg></div>
+<div class="meta"><div class="compact"><strong id="shot-title">镜头准备中</strong><span id="shot-id" class="chip">DESIGN_PROPOSED</span></div><p id="shot-action"></p><p id="shot-sound"></p><p><b>玩家输入/事实：</b><span id="shot-control"></span></p></div>
+<div class="meter"><div id="fill"></div></div>
+<div class="compact"><span id="clock" class="note">时间轴设定 / 非玩家实测</span><span id="first" class="note"></span></div>
+<div class="controls" style="margin-top:12px">
+<button class="primary" id="play" type="button">▶ 播放编排</button>
+<button id="previous" type="button">上一镜</button><button id="next" type="button">下一镜</button>
+<button id="enter" type="button">模拟 E 进门</button>
+<button id="skipIntro" type="button">跳过序幕</button>
+<button id="skipO01" type="button">跳过 O01 表现</button>
+<button id="reset" type="button">重放</button>
+</div>
+<div class="shotlist" id="shots" aria-label="分镜选择"></div>
+</div>
+<aside>
+<div class="facts">
+<div class="fact"><label>当前方案的目的</label><strong id="purpose">尽快交还控制权</strong></div>
+<div class="fact"><label>首个可控镜头 · 时间轴配置</label><strong id="control-time"></strong></div>
+<div class="fact"><label>预览合计时长 · 包含代理行走</label><strong id="total-time"></strong></div>
+<div class="fact"><label>玩家真实体验/情绪分数</label><strong>NOT_MEASURED</strong></div>
+<div class="fact"><label>Godot 实际移动、Host、Save</label><strong>NOT_VERIFIED</strong></div>
+</div>
+<div class="warning" style="margin-top:12px" id="event-notice">此页不提交 Canon，也不改变存档。演出时间、情绪效果和接地/碰撞都是设计假设。</div>
+<div class="note" style="margin-top:12px">图中屋檐、道路、树影与室内人位都用于说明世界与舞台的位置关系。SVG 灰板没有 Godot Camera2D、碰撞或正式音视频。声音仅提供脚本提示，不实际播放任何已有影视音乐。</div>
+</aside>
+</div>
+</section>
+<section class="paper">
+<h2>两种方案的真实产品差别</h2>
+<div class="table-scroll"><table><thead><tr><th>项目</th><th>C2-LITE</th><th>C2-EMOTION</th><th>Owner 需要判断</th></tr></thead><tbody>
+<tr><td>短序幕</td><td>同一家门/道路建立→快速交接</td><td>家乡空间→生活声/屋檐→交还角色</td><td>每多一个镜头有没有更多信息/情绪？</td></tr>
+<tr><td>O01</td><td>三叔提出后，<strong>韩父在同一镜头看向孩子与三叔→收手→短停顿</strong>；韩母/韩立反应仍可见。仅省独立切镜，不省人物动作</td><td>韩父迟疑独立成镜，父母与韩立各有额外反应停顿</td><td>两案同时变化了序幕节拍和 O01 切镜密度；情绪差异<strong>不能仅归因于前置序幕秒数</strong></td></tr>
+<tr><td>第一控制权</td><td>更早交还，仍保留序幕</td><td>序幕稍充分、交还稍晚</td><td>情绪收益是否值得等待？不要凭数值下结论</td></tr>
+<tr><td>世界返回／消费 ID</td><td>相同的独立 <code>R0</code> 状态</td><td>相同的独立 <code>R0</code> 状态</td><td>设计中曾称第七功能拍 <code>C2-O01-07</code>，正式消费映射 <code>C2-R0 ↔ R0</code>；不是第七段 O01 剧情镜头或第二次 Host 提交</td></tr>
+<tr><td>声音/字幕</td><td>场景环境声与必要字幕</td><td>增加短静默/声景节奏（未制正式音轨）</td><td>静音、140%字号、低动态是否仍完整可理解？</td></tr>
+<tr><td>制作成本（仅假设）</td><td>较低，少镜头</td><td>更多表演与音画协调，待 Art 评估</td><td>应删掉哪些没价值的镜头？</td></tr>
+</tbody></table></div>
+<p class="lead">参考来源、<strong>LITE 合镜不能删韩父反应</strong>、稳定 <code>C2-O01-01～06 ↔ O01-01～06</code> 和 <code>C2-R0 ↔ R0</code> 映射，请看 <a href="OPEN-C-V2-DESIGN.md">同版 OPEN-C v2 设计源文档</a>。两种 C 内部方案不只差序幕长度，还差 O01 的切镜密度；不能把主观情绪差异仅归因于秒数。本页不重开已被 Owner 选定的 B/C 方向。</p>
+</section>
+<section class="paper">
+<h2>Owner 设计审查意见（只在本机生成文本，不自动提交/批准）</h2>
+<div class="reviews">
+<div><label for="worldChoice">全游戏开篇电影 N0 的设计方向</label><select id="worldChoice"><option value="PENDING">待审/未选择</option><option value="N0_THREE_ACT_DIRECTION">认可 N0 三幕方向，具体电影待审</option><option value="REWORK_N0">N0 世界背景内容需要调整</option><option value="COMPARE_FULL_COMPACT">先比较完整与紧凑剪辑</option><option value="HOLD_N0">暂缓 N0 具体分镜</option></select></div>
+<div><label for="choice">对两种 v2 节拍的取舍</label>
+<select id="choice"><option value="PENDING">待审 / 未选择</option><option value="LITE">倾向 C2-LITE，更早交还操作</option><option value="EMOTION">倾向 C2-EMOTION，保留更多情绪铺垫</option><option value="REWORK">需返工 / 两者都需要修改</option><option value="HOLD">暂缓具体编排</option></select></div>
+<div><label for="artGo">下一步消费门禁</label><select id="artGo"><option value="PENDING">尚未批准交 WEB-ART</option><option value="REVIEW_DESIGN">先补 Design 修订</option><option value="APPROVE_DESIGN_TO_ART">提议批准 Design→Art（须 Owner 正式确认）</option></select></div>
+<div class="colwide"><label for="notes">镜头/角色/节奏/声桥的具体修改意见</label><textarea id="notes" placeholder="例如：序幕保留屋檐与风声，但缩短第二拍；母亲与韩立同镜更有力；返回门前的音场需要更自然……"></textarea></div>
+</div>
+<button class="primary" id="showFeedback" type="button">生成可复制审查记录</button>
+<div id="feedback" class="copybox" aria-live="polite">这里只生成本地文本。不会写入 GitHub、不会批准动画或启动美术。</div>
+</section>
+<footer>WEB-DESIGN / GV-001 OPEN-C v2 DESIGN-001 · 离线单文件、无外部 JS/CSS/字体/影音请求 · 工具只验证结构、状态与设计假设 · 最新 Owner 已撤回错误的 #159 Art 派工，必须先审 DESIGN。图片/舞台视觉以 WEB-ART 与 Owner 后续正式决定为准。</footer>
+</main>
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id);};
+var base=[
+{id:"T0",stage:"title",title:"Title → New Game 合法确认",d:1.2,action:"Title 不自动播放片头；仅在用户真正确认新游戏后进入序幕。",sound:"声音：场景入场前保持安静；既有音乐由 Title 系统管理。",control:"TITLE_INPUT / 不能更改现有Save与覆盖确认。"},
+{id:"W0",stage:"world",title:"家外世界建立、玩家获得控制",d:2.5,action:"十岁韩立站在真实道路上，家门、屋檐、树影和可走入口同源；预演中的移动只是代理画面。",sound:"声音：序幕环境声自然落到同一个屋外音场。",control:"WORLD_PLAYER_MOVE / 浏览器只模拟地图，不声称实际可走。"},
+{id:"W1",stage:"door",title:"玩家主动靠近门并按 E",d:1.4,action:"主角站定→转身→抬手→门响应；必须由玩家真实靠近触发。",sound:"声音：木门接触声与屋外风声向室内过渡。",control:"PLAYER_E_SIM / 未经E不得进入O01；重复触发必须去重。"},
+{id:"O01-01",stage:"room",focus:"all",title:"全景：室内四人与门的方向",d:2.1,action:"同一室内四人的脚底站位、桌面及门方向被建立。",sound:"声音：屋外声下降，家常生活声轻轻接上。",control:"NPS_I1 / 世界输入应停止穿透。"},
+{id:"O01-02",stage:"room",focus:"uncle",title:"三叔：主动提出外出机会",d:2.4,action:"三叔前倾并指向门的方向；父母看向他，形成主动者与反应者。",sound:"声音：衣物声/语义占位台词；不使用原著原文。",control:"NPS_I1 / 可控字幕节奏。"},
+{id:"O01-03",stage:"room",focus:"father",title:"韩父：停顿与权衡",d:2.0,action:"韩父看向孩子，再向三叔，沉思并收住手势。",sound:"声音：生活声可暂时降低，为犹豫让出空间。",control:"NPS_I1 / 镜头只传达已有情绪，不追加故事动机。"},
+{id:"O01-04",stage:"room",focus:"mother",title:"韩母：牵挂的回应",d:2.0,action:"韩母转向少年；可用整理衣袖等自然动作，少年用视线接住。",sound:"声音：安静、动作拟音，必要字幕同等可读。",control:"NPS_I1 / 未成年角色必须非性化。"},
+{id:"O01-05",stage:"room",focus:"hanli",title:"韩立：倾听与期待",d:1.8,action:"十岁少年抬眼，轻握衣角，保持少年的身形与知识边界。",sound:"声音：短静默，不能用未来剧情旁白。",control:"NPS_I1 / 玩家始终扮演韩立。"},
+{id:"O01-06",stage:"room",focus:"all",title:"家庭商议收束",d:2.2,action:"镜头回到完整空间，四人的位置与情感动作连贯。",sound:"声音：室内收束、屋外风声预先回入。",control:"HOST_SINGLE_COMMIT_CONTRACT / 固定Canon一次、浏览器不真实提交。"},
+{id:"R0",stage:"return",title:"返回合法家门前，焦点归还（C2-R0）",d:1.5,action:"韩立出现在合法家门/稳定点，可查看后续任务并继续行走；此为设计历史第七功能拍 C2-O01-07 的实际状态 R0，不是 O01 第七镜。",sound:"声音：恢复原地图音场，等待 E 键释放。",control:"WORLD_RESUME / C2-R0 ↔ R0，仅归还输入/HUD/音场；O01由Host唯一结算，网页未写入Save。"}
+];
+var preLite=[
+{id:"P01",stage:"prologue",title:"短序幕：家门与道路同向建立",d:1.1,action:"以家门、屋檐和村路建立家庭所在空间，镜头有目的地引向实际可玩地图。",sound:"声音：村外风叶与远处日常气息，均为未来音效提示。",control:"PROLOGUE_SKIP_ALLOWED / 跳过应直达W0。"},
+{id:"P03",stage:"prologue",title:"序幕收束：把控制权交还玩家",d:.8,action:"门与道路的方向没有改变；回到可操作的高位2D世界镜头。",sound:"声音：不切断环境声，回到地图后提示真实移动。",control:"PROLOGUE_END / 不提交O01。"}
+];
+var preEmotion=[
+{id:"P01",stage:"prologue",title:"短序幕：从家乡日常接近家门",d:1.6,action:"山林与路只是同一空间的气氛层，不暗示未来修仙；主角不知道的信息不入镜。",sound:"声音：近处风叶/生活声代替空泛大音乐。",control:"PROLOGUE_SKIP_ALLOWED。"},
+{id:"P02",stage:"prologue",title:"短序幕：屋檐生活气息与静默",d:1.8,action:"屋檐与门槛有体量，家人存在感通过生活气息和声音暗示，不新增对话或秘密。",sound:"声音：场内的细小动作声与短停顿；不使用商业音乐。",control:"PROLOGUE_SKIP_ALLOWED / 低动态等价静帧。"},
+{id:"P03",stage:"prologue",title:"短序幕：视线与声音回归世界",d:1.1,action:"镜头靠近与可走家门同构的地点，HUD与玩家行动权随后恢复。",sound:"声音：室外音场连续，不突变为另一处背景。",control:"PROLOGUE_END / 没有事件结算。"}
+];
+var state={variant:"lite",shots:[],idx:0,elapsed:0,playing:false,previous:0,manual:true,reduced:false,notice:"v2 为设计灰板，不会写游戏状态。"};
+var frame=0;
+function shots(){var list=base.map(function(x){return Object.assign({},x);});list.splice.apply(list,[1,0].concat(state.variant==="lite"?preLite:preEmotion));if(state.variant==="lite"){list=list.filter(function(x){return x.id!=="O01-03";});var combined=list.find(function(x){return x.id==="O01-02";});if(combined){combined.title="三叔提议 → 韩父同镜可见迟疑";combined.d=2.9;combined.focus="uncle";combined.liteFatherReaction=true;combined.action="三叔前倾提出机会后，韩父在同一镜头先看孩子、再看三叔→收手→短暂停顿；韩母视线随之转移。C2-LITE 仅合并独立切镜，不删除父亲反应。";combined.sound="三叔衣物声/语义占位台词后保留短静默；父亲反应须可见且静音仍可读，不使用原著原文。";}}return list;}
+function total(){return state.shots.reduce(function(sum,x){return sum+x.d;},0);}
+function elapsed(){var t=state.elapsed;for(var i=0;i<state.idx;i++)t+=state.shots[i].d;return t;}
+function firstControl(){var t=0;for(var i=0;i<state.shots.length;i++){if(state.shots[i].stage==="world")return t;t+=state.shots[i].d;}return 0;}
+function clickVariant(v){state.variant=v;state.shots=shots();state.idx=0;state.elapsed=0;state.playing=false;state.previous=0;state.notice="已切换为 "+(v==="lite"?"C2-LITE":"C2-EMOTION")+"：本页比较 C 内部节拍，不重新选 B/C。";render();}
+function fmt(n){return n.toFixed(1)+"s";}
+function actor(x,y,name,tone,scale){return '<g transform="translate('+x+','+y+') scale('+scale+')"><ellipse cx="0" cy="28" rx="23" ry="7" fill="#263e3e" opacity=".29"/><path d="M-12,-23 L12,-23 L20,23 L-21,23Z" fill="'+tone+'" stroke="#425353" stroke-width="2"/><path d="M-13,23 L-12,33 M13,23 L12,33" stroke="#625345" stroke-width="6" stroke-linecap="round"/><circle cx="0" cy="-38" r="15" fill="#ead0a9" stroke="#7c6d55" stroke-width="2"/><path d="M-15,-41 Q-5,-62 14,-42 L13,-49 Q0,-62 -14,-49Z" fill="#263b3b"/><text x="0" y="52" font-size="13" text-anchor="middle" fill="#314950" stroke="#f6efdc" stroke-width="3" paint-order="stroke">'+name+'</text></g>';}
+function scenery(shot){
+ var isWorld=["world","door","return"].includes(shot.stage);
+ var isRoom=shot.stage==="room";
+ var svg='<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dce9d8"/><stop offset="1" stop-color="#95aca5"/></linearGradient><linearGradient id="earth" x2="0" y2="1"><stop stop-color="#d1d0b4"/><stop offset="1" stop-color="#b5ba97"/></linearGradient><linearGradient id="roof" x2="0" y2="1"><stop stop-color="#456f70"/><stop offset="1" stop-color="#24494d"/></linearGradient></defs>';
+ if(shot.stage==="title"){svg+='<rect width="960" height="540" fill="#1f3e49"/><path d="M0 440Q250 255 480 375Q650 230 960 402V540H0Z" fill="#597875"/><circle cx="650" cy="155" r="90" fill="#c0a776" opacity=".37"/><text x="480" y="195" text-anchor="middle" font-size="34" fill="#f4ead7">凡人修仙传 · 首模块</text><text x="480" y="240" text-anchor="middle" font-size="19" fill="#d7e7d8">Title / New Game · DESIGN 灰板</text><rect x="375" y="310" width="210" height="55" rx="10" fill="#e2c78e"/><text x="480" y="347" font-size="22" fill="#28484c" text-anchor="middle">新游戏（模拟）</text>';}
+ if(shot.stage==="prologue"){svg+='<rect width="960" height="540" fill="url(#sky)"/><path d="M0 350Q200 155 420 340Q680 150 960 310V540H0Z" fill="#83a79a"/><path d="M0 420Q235 276 510 407Q685 298 960 398V540H0Z" fill="#6b8a82"/><path d="M0 488L430 394L530 395L960 510V540H0Z" fill="#cdbca0"/><path d="M275 383L430 280L585 383Z" fill="url(#roof)"/><rect x="302" y="386" width="257" height="80" fill="#e5d5b9" stroke="#7e8880" stroke-width="5"/><rect x="420" y="399" width="58" height="68" fill="#806853"/><ellipse cx="460" cy="467" rx="220" ry="23" fill="#b3b394" opacity=".4"/><text x="480" y="92" text-anchor="middle" font-size="26" fill="#284d50">同一片乡土、同一座家门</text><text x="480" y="125" text-anchor="middle" font-size="14" fill="#527470">原创空间与情绪示意 / 无未来剧情</text>';}
+ if(isWorld){svg+='<rect width="960" height="540" fill="url(#earth)"/><path d="M375 540L415 345L540 345L600 540Z" fill="#e0ceac" stroke="#c6b99e" stroke-width="7"/><path d="M330 235L475 118L618 235Z" fill="url(#roof)" stroke="#456265" stroke-width="5"/><rect x="358" y="235" width="229" height="127" fill="#e1d1b3" stroke="#748b7d" stroke-width="6"/><path d="M434 362V270H499V362" fill="#8f7157" stroke="#6b5548" stroke-width="7"/><rect x="315" y="220" width="30" height="142" fill="#7c9b8b"/><rect x="603" y="220" width="30" height="142" fill="#7c9b8b"/><ellipse cx="190" cy="343" rx="112" ry="35" fill="#4f7770" opacity=".34"/><ellipse cx="760" cy="330" rx="115" ry="35" fill="#4f7770" opacity=".34"/><path d="M182 345V208M760 338V215" stroke="#6b614c" stroke-width="16"/><ellipse cx="180" cy="188" rx="85" ry="67" fill="#668e7d"/><ellipse cx="750" cy="191" rx="96" ry="71" fill="#74947f"/><text x="735" y="57" font-size="17" fill="#345e61">韩家家外 · 空间灰板</text>';svg+=actor(490,shot.stage==="door"?340:shot.stage==="return"?420:446,"韩立（十岁）","#5a8290",1.2);if(shot.stage==="door")svg+='<circle cx="469" cy="326" r="25" fill="#fff7d9" stroke="#9b8c64" stroke-width="4"/><text x="469" y="336" text-anchor="middle" fill="#315d60" font-size="27">E</text>';if(shot.stage==="return")svg+='<rect x="645" y="420" width="260" height="63" rx="8" fill="#275b58"/><text x="775" y="457" font-size="18" text-anchor="middle" fill="#fff2d1">返回玩家控制（模拟）</text>';}
+ if(isRoom){svg+='<rect width="960" height="540" fill="#d8d5bd"/><path d="M80 55H880V420L825 486H135L80 420Z" fill="#e4d6b7" stroke="#799086" stroke-width="8"/><path d="M150 412H806L829 492H128Z" fill="#aeb3a0"/><rect x="148" y="130" width="158" height="139" fill="#9bbcb4" stroke="#657d7d" stroke-width="12"/><path d="M225 130V269" stroke="#708d89" stroke-width="8"/><ellipse cx="490" cy="322" rx="186" ry="43" fill="#797664" opacity=".22"/><path d="M349 284H631V328H349Z" fill="#947f62" stroke="#6e6650" stroke-width="6"/><ellipse cx="490" cy="281" rx="143" ry="36" fill="#b7a17c"/>';
+ svg+=actor(479,186,"三叔","#577a71",1.35)+actor(305,306,"韩父","#867e6d",1.2)+actor(672,307,"韩母","#b88c7d",1.2)+actor(492,424,"韩立（十岁）","#608591",.92);
+ const focus=shot.focus||"all",pos={uncle:[479,176],father:[305,292],mother:[672,292],hanli:[492,411]};
+ if(pos[focus])svg+='<ellipse cx="'+pos[focus][0]+'" cy="'+pos[focus][1]+'" rx="80" ry="115" fill="none" stroke="#b88d4b" stroke-width="6" stroke-dasharray="14 10"/>';
+ if(shot.liteFatherReaction)svg+='<ellipse cx="305" cy="292" rx="90" ry="121" fill="none" stroke="#286b66" stroke-width="6" stroke-dasharray="7 8"/><rect x="72" y="452" width="411" height="44" rx="7" fill="#254c4c"/><text x="277" y="481" text-anchor="middle" fill="#fff2d4" font-size="18">韩父同镜反应：看向孩子 → 收手 → 停顿</text>';
+ svg+='<text x="489" y="55" text-anchor="middle" font-size="21" fill="#33565b">室内四人站位与情绪接力 · 非最终美术</text>';}
+ return svg;
+}
+function render(){
+ var s=state.shots[state.idx],time=elapsed(),tt=total();
+ $("scene").innerHTML=scenery(s);
+ $("scene").style.filter=state.reduced?"none":"";
+ $("shot-title").textContent=s.title;
+ $("shot-id").textContent=s.id+" / "+s.stage.toUpperCase();
+ $("shot-action").textContent=s.action;
+ $("shot-sound").textContent=s.sound;
+ $("shot-control").textContent=s.control;
+ $("clock").textContent=fmt(time)+" / "+fmt(tt)+"（实验时间轴，不是玩家实测）";
+ $("first").textContent="第一可控镜头 "+fmt(firstControl())+"（配置）";
+ $("control-time").textContent=fmt(firstControl())+"（非玩家实测）";
+ $("total-time").textContent=fmt(tt)+"（代理镜头时间总和）";
+ $("fill").style.width=Math.min(100,time/tt*100)+"%";
+ $("purpose").textContent=state.variant==="lite"?"情绪准确、尽快交还操作":"较丰富的家乡气氛与人物回应";
+ $("lite").className=state.variant==="lite"?"selected":"";
+ $("emotion").className=state.variant==="emotion"?"selected":"";
+ $("play").textContent=state.playing?"⏸ 暂停预演":"▶ 播放编排";
+ $("enter").disabled=s.stage!=="door";
+ $("skipIntro").disabled=s.stage!=="prologue";
+ $("skipO01").disabled=s.stage!=="room";
+ $("event-notice").textContent=state.notice;
+ $("shots").innerHTML="";
+ var running=0;state.shots.forEach(function(x,i){var btn=document.createElement("button");btn.type="button";btn.className="shot"+(i===state.idx?" on":"");btn.textContent=x.id+" · "+fmt(x.d);btn.title=x.title;btn.addEventListener("click",function(){state.idx=i;state.elapsed=0;state.playing=false;state.notice="手动定位镜头：预演不会进行任何真实游戏状态提交。";render()});$("shots").appendChild(btn);running+=x.d;});
+}
+function advance(){if(state.idx>=state.shots.length-1){state.playing=false;state.elapsed=state.shots[state.idx].d;state.notice="预演已结束；不证明真实玩家体验或游戏状态。";return;}state.idx++;state.elapsed=0;}
+function seek(stage){var idx=state.shots.findIndex(function(x){return x.stage===stage;});if(idx<0)return;state.idx=idx;state.elapsed=0;state.playing=false;}
+function tick(time){if(!state.playing)return;var dt=state.previous?(time-state.previous)/1000:0;state.previous=time;state.elapsed+=Math.min(dt,.15);
+ var s=state.shots[state.idx];if(state.elapsed>=s.d){if(s.stage==="door"&&state.manual){state.elapsed=s.d-.01;state.playing=false;state.notice="已到模拟门口：必须点击「模拟 E 进门」才能播放 O01；真实游戏由 Host 校验。";}
+ else advance();}
+ render();if(state.playing)requestAnimationFrame(tick);
+}
+$("lite").addEventListener("click",function(){clickVariant("lite")});
+$("emotion").addEventListener("click",function(){clickVariant("emotion")});
+$("play").addEventListener("click",function(){state.playing=!state.playing;state.previous=0;state.notice=state.playing?"正在播放产品灰板，角色动作与声音均非 Art 成品。":"播放已暂停；等待玩家操作。";render();if(state.playing)requestAnimationFrame(tick)});
+$("next").addEventListener("click",function(){state.playing=false;advance();state.notice="逐镜跳转仅用于产品审片，真实剧情不能靠 Next 取代玩家行为。";render()});
+$("previous").addEventListener("click",function(){state.playing=false;state.idx=Math.max(0,state.idx-1);state.elapsed=0;render()});
+$("reset").addEventListener("click",function(){state.playing=false;state.idx=0;state.elapsed=0;state.notice="重新开始低保真设计预演（不会修改存档）。";render()});
+$("manual").addEventListener("change",function(){state.manual=this.checked;state.notice="门口 E 限制为预演选项；真实游戏始终必须玩家合法主动交互。";render()});
+$("reduce").addEventListener("change",function(){state.reduced=this.checked;state.notice=this.checked?"减少动态：所有信息仍可通过静态镜头与文字阅读。":"恢复普通镜头预览。";render()});
+$("enter").addEventListener("click",function(){if(state.shots[state.idx].stage!=="door")return;seek("room");state.notice="模拟 E 已进入合法 O01：本原型未校验实际碰撞、未写 Host/Save。";render()});
+$("skipIntro").addEventListener("click",function(){if(state.shots[state.idx].stage!=="prologue")return;seek("world");state.notice="序幕 Skip：正确落到 W0 家外；门口 E 与 O01 未被自动完成。";render()});
+$("skipO01").addEventListener("click",function(){if(state.shots[state.idx].stage!=="room")return;seek("return");state.notice="跳过 O01 的仅是已经合法触发的视觉表现。真实 Canon 提交/回放只由 Host，网页没有状态写入。";render()});
+$("showFeedback").addEventListener("click",function(){
+ var text="GV-001 / OPEN-C v2 / DESIGN-001\n"+
+ "Scope: CH01 / S00-S02 / O01\n"+
+ "Owner: OPEN-C direction already selected; B/C not reopened\n"+
+ "N0 full-game cinematic: "+$("worldChoice").value+" (local review only)\n"+
+ "Design beat choice: "+$("choice").value+"\n"+
+ "Design-to-Art gate: "+$("artGo").value+" (selection in this HTML is not an approval)\n"+
+ "Specific notes: "+($("notes").value||"(未填写)")+"\n"+
+ "Status: DESIGN_REVIEW_NOTE_ONLY / NOT_GITHUB_SAVED / NOT_ART_GO\n";
+ $("feedback").textContent=text;
+});
+state.shots=shots();render();
+})();
+</script>
+</body></html>

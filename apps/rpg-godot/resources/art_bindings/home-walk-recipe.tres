@@ -1,0 +1,42 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3]
+
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bfdv0"]
+region = Rect2(134, 44, 297, 699)
+margin = Rect2(10, 0, 21, 0)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ewotv"]
+region = Rect2(579, 43, 302, 679)
+margin = Rect2(8, 20, 16, 20)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_45a6i"]
+region = Rect2(140, 779, 318, 681)
+margin = Rect2(0, 18, 0, 18)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0lvgh"]
+region = Rect2(571, 779, 314, 671)
+margin = Rect2(2, 28, 4, 28)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bfdv0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ewotv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_45a6i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0lvgh")
+}],
+"loop": 1,
+"name": &"walk_back",
+"speed": 6.0
+}]

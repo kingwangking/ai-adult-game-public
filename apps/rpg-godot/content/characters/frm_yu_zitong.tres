@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_yu_zitong"
+display_name = "Yu Zitong"
+source_chapters = PackedStringArray("CH0058", "CH0059", "CH0060", "CH0061")
+first_available_chapter = 58
+last_available_chapter = 60
+availability_windows = Array[Dictionary]([{"from_chapter": 58, "through_chapter": 60}])
+age_certainty = &"numeric_unknown"
+age_exact = -1
+age_minimum = -1
+age_maximum = -1
+adult_status = &"unknown"
+age_evidence_chapter = &"CH0058"
+timepoint_ids = PackedStringArray("frm_t9_ritual_aftermath", "frm_t9_yu_testimony")
+identity_summary = "A weakened spirit who identifies himself as Yu Zitong and describes his past to Han. His history and rules are interested testimony, and he is gone by the end of CH0061."
+voice_direction = "Proud and persuasive; distinguishes what he claims from what Han can verify."
+knowledge_scope = "Only Yu's own claims and disclosures in CH0058–CH0060. His exact age is unstated, his adult status is unknown, and he cannot speak after the CH0061 confrontation."
+knowledge_facts = Array[Dictionary]([
+	{"id": &"yu.name", "available_at": 58, "source_chapter": &"CH0058", "kind": &"self_report", "summary": "我自称余子童。"},
+	{"id": &"yu.past", "available_at": 58, "source_chapter": &"CH0058-CH0060", "kind": &"self_report", "summary": "我讲述了自己过去的经历和修炼之路；这些是我的自述。"},
+	{"id": &"yu.mo_conflict", "available_at": 58, "source_chapter": &"CH0058-CH0060", "kind": &"self_report", "summary": "我说墨大夫曾用毒物和秘法控制我。韩立能拿墨大夫先前的话来核对，但这仍是我的说法。"},
+	{"id": &"yu.possession_claim", "available_at": 59, "source_chapter": &"CH0058-CH0060", "kind": &"self_report", "summary": "我向韩立解释夺舍与修炼的一些说法；这些规则来自我的陈述，并非他亲自验证的事实。"},
+	{"id": &"yu.memory_claim", "available_at": 60, "source_chapter": &"CH0058-CH0060", "kind": &"self_report", "summary": "我说别人的记忆和经历无法轻易变成韩立自己的本领。"}
+])
+explore_topics = PackedStringArray("name", "past", "mo_conflict", "possession", "memory", "trust")
+dialogue_path = "res://dialogues/frm_yu_zitong.dialogue"
+asset_rights = &"local_internal_unlicensed"
+adult_content_authorized = false
+consent_scope_confirmed = false

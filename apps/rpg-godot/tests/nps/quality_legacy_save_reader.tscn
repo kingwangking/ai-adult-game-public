@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://tests/nps/quality_legacy_save_reader.gd" id="1"]
+[node name="QualityLegacySaveReader" type="Node"]
+script = ExtResource("1")

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/nps/stages/frm_opening_ch6_9_event.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/performances/play01/family-score.tres" id="2"]
+[node name="Play01family" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+score = ExtResource("2")

@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/frm_world_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scripts/frm/frm_opening_bottle_route.gd" id="2_route"]
+[ext_resource type="Resource" path="res://resources/maps/frm/frm_opening_bottle_space.tres" id="3_map_profile"]
+
+[node name="Level" instance=ExtResource("1_base")]
+script = ExtResource("2_route")
+map_id = "frm_map_red_water_peak"
+source_chapters = "BOOK-FRM CH0009–CH0010 · 赤水峰山路与拾瓶"
+map_profile = ExtResource("3_map_profile")
+
+[node name="P1" parent="Entities" index="0"]
+position = Vector2(106, 450)

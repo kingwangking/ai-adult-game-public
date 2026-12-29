@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>行旅 · 章节循环设计原型</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><span class="eyebrow">产品设计 / 交互线框 v0.1</span><h1>行旅</h1></div><p>从一段处境，到一次自己的选择。</p><button id="menu" hidden>旅程菜单</button></header>
+<aside class="scope">PROTO_NON_CANON · 抽象机制原型 · 非正式剧情与美术 · 挑战结果为规则模拟，不能证明动作手感。存档只在此浏览器内。</aside>
+<main id="app" aria-live="polite"></main>
+<section class="notice" id="notice" role="status">开始一段旅程，或继续上次的原型记录。</section>
+<details class="designer"><summary>设计验证范围与操作</summary><p>方向键在节点间移动；Enter 在当前地点交互；Esc 打开/关闭旅程菜单。也可以点击地图上的地点。挑战模拟用于验证准备、失败、重试与反馈，正式动作战斗另做 Godot 灰盒。存档和读档不接触原游戏文件。</p><p>验证目标：开局 → 调查/交谈/练习 → 挑战失败或成功 → 事件收束 → 自由行动 → 保存退出 → 重新打开 Continue → 只读重播。地图、挑战与内容均为测试用抽象数据。</p><button id="bad-save">验证损坏记录回退</button><p id="record">尚无原型存档。</p></details>
+<footer>设计先于素材选择。此原型不使用旧神手谷地图，不接入正式 Host、模型或第三方资源。</footer>
+<script src="app.js"></script></body></html>

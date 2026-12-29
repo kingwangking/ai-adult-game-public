@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_li_feiyu"
+display_name = "Li Feiyu"
+source_chapters = PackedStringArray("CH0017", "CH0018", "CH0019", "CH0020", "CH0021", "CH0033", "CH0034", "CH0035", "CH0036", "CH0037", "CH0038", "CH0039", "CH0040", "CH0041", "CH0042", "CH0043", "CH0069")
+first_available_chapter = 21
+last_available_chapter = 69
+availability_windows = Array[Dictionary]([{"from_chapter": 21, "through_chapter": 21}, {"from_chapter": 33, "through_chapter": 40}, {"from_chapter": 41, "through_chapter": 43}, {"from_chapter": 69, "through_chapter": 69}])
+age_certainty = &"unconfirmed_youth"
+age_exact = -1
+age_minimum = -1
+age_maximum = -1
+adult_status = &"unknown"
+age_evidence_chapter = &"CH0018"
+age_timepoints = Array[Dictionary]([{"from_chapter": 18, "through_chapter": 18, "age": -1, "certainty": &"described_as_young_no_numeric_age", "source_chapter": &"CH0018"}])
+timepoint_ids = PackedStringArray("frm_t3_four_years_later", "frm_t4_li_meeting", "frm_t5_training_exchange", "frm_t6_gate_protector", "frm_t10_valley_physician")
+identity_summary = "A young Seven Xuan Gate disciple known among peers as Li Shixiong. Han learns his name during the illness encounter, later trains with him in private, and sees him again at a patient's courtyard. His exact age is unknown."
+voice_direction = "Terse, proud, guarded about private reasons; accepts a practical debt without becoming instantly familiar."
+knowledge_scope = "Only Li's own words and choices are represented as personal knowledge. His exact age and reason for taking the pill are unstated; Jin Dongbao's account of his reputation is not treated as Li's testimony."
+knowledge_facts = Array[Dictionary]([
+	{"id": &"li.name", "available_at": 21, "source_chapter": &"CH0021", "kind": &"personal", "summary": "我告訴韓立，我叫厉飞雨。"},
+	{"id": &"li.pill_choice", "available_at": 21, "source_chapter": &"CH0021", "kind": &"observed_choice", "summary": "我听懂了他对药丸代价的判断，仍选择服下。至于我为何如此决定，我没有告诉他。"},
+	{"id": &"li.private_debt", "available_at": 21, "source_chapter": &"CH0021", "kind": &"personal", "summary": "韩立替我处理急症，也答应替我保守此事。我承诺在能力所及之处还他这个人情。"},
+	{"id": &"li.training_exchange", "available_at": 33, "source_chapter": &"CH0033", "kind": &"personal", "summary": "韩立用止痛药换我指点功夫，我们选了不易被人发现的地方见面。"},
+	{"id": &"li.hand_instruction", "available_at": 35, "source_chapter": &"CH0035", "kind": &"personal", "summary": "我教了韩立一些短打手法，也看出他更适合观察和借势的路子。"},
+	{"id": &"li.manual_collection", "available_at": 35, "source_chapter": &"CH0035", "kind": &"personal", "summary": "我把几本七绝堂藏书偷带出来交给韩立，让他自己挑合适的练法。"},
+	{"id": &"li.spies_captured", "available_at": 43, "source_chapter": &"CH0043", "kind": &"personal", "summary": "我抓到了两名打探门内操练名册的野狼帮探子，之后被安排做门中护法。韩立当时不在现场。"}
+])
+explore_topics = PackedStringArray("medicine", "name", "promise", "private_reason", "unknown", "training", "manuals", "spies", "spies_report_reaction", "threat_aftermath")
+presence_routes = Array[Dictionary]([{"map_id": "u3_frm_map_caixia_gate_cliff", "location_id": "find_li_at_stream", "from_chapter": 21, "through_chapter": 21, "source_chapter": "CH0021", "facing": "down"}, {"map_id": "u3_frm_map_hidden_pool", "location_id": "spar_li_feiyu", "from_chapter": 33, "through_chapter": 33, "source_chapter": "CH0033", "facing": "down"}, {"map_id": "u3_frm_map_hidden_pool", "location_id": "practice_li_months", "from_chapter": 34, "through_chapter": 38, "source_chapter": "CH0034-CH0038", "facing": "down"}, {"map_id": "u3_frm_map_hidden_pool", "location_id": "study_li_manuals", "from_chapter": 39, "through_chapter": 40, "source_chapter": "CH0039-CH0040", "facing": "down"}, {"map_id": "u3_frm_map_hidden_pool", "location_id": "enter_hidden_ravine", "from_chapter": 41, "through_chapter": 41, "source_chapter": "CH0041", "facing": "left"}, {"map_id": "u3_frm_map_li_chang_courtyard", "location_id": "observe_li_and_girl", "from_chapter": 69, "through_chapter": 69, "source_chapter": "CH0069", "facing": "left"}])
+dialogue_path = "res://dialogues/frm_li_feiyu.dialogue"
+asset_rights = &"local_internal_unlicensed"
+adult_content_authorized = false
+consent_scope_confirmed = false

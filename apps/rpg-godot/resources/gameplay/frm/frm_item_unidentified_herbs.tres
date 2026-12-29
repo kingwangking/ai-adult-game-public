@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="DataItem" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://items/data_item.gd" id="1_item"]
+
+[resource]
+resource_name = "药草（未命名）"
+script = ExtResource("1_item")
+hide_from_inventory = false

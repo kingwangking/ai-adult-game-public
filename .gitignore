@@ -1,0 +1,106 @@
+# credentials and local settings
+.env
+.env.*
+!.env.example
+*.pfx
+*.pem
+*.key
+secrets/
+credentials/
+
+# OS/editor/cache
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
+.cache/
+node_modules/
+dist/
+build/
+out/
+[Bb]in/
+[Oo]bj/
+
+# Engines may extend this after stack selection
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# WEB-ART 2026-11-06: unintegrated source media belong to authorized shared assets.
+# This is prospective only: .gitignore never removes already tracked historical files.
+# Godot runtime files are versioned by GAME-I's scoped Git/LFS and Godot resource contracts;
+# do not ignore apps/rpg-godot/** or invalidate its approved LFS pointers/import settings.
+# Rare necessary evidence exceptions require Owner-authorized documented source/usage.
+# Keep readable Markdown/JSON/HTML and lightweight technical SVG diagrams trackable.
+/docs/production/art/**/*.png
+/docs/production/art/**/*.jpg
+/docs/production/art/**/*.jpeg
+/docs/production/art/**/*.webp
+/docs/production/art/**/*.gif
+/docs/production/art/**/*.psd
+/docs/production/art/**/*.kra
+/docs/production/art/**/*.ora
+/docs/production/art/**/*.mp4
+/docs/production/art/**/*.mov
+/docs/production/art/**/*.wav
+/docs/production/art/**/*.ogg
+/docs/production/art/**/*.mp3
+/docs/production/art/**/*.flac
+/docs/production/art/**/*.zip
+/docs/production/art/**/*.ase
+/docs/production/art/**/*.aseprite
+/docs/production/art/**/*.ttf
+/docs/production/art/**/*.otf
+/docs/production/art/**/*.ttc
+/docs/production/art/**/*.woff
+/docs/production/art/**/*.woff2
+/docs/product/game-design/art/candidates/**/*.png
+/docs/product/game-design/art/candidates/**/*.jpg
+/docs/product/game-design/art/candidates/**/*.jpeg
+/docs/product/game-design/art/candidates/**/*.webp
+/docs/product/game-design/art/candidates/**/*.gif
+/docs/product/game-design/art/candidates/**/*.psd
+/docs/product/game-design/art/candidates/**/*.kra
+/docs/product/game-design/art/candidates/**/*.ora
+/docs/product/game-design/art/candidates/**/*.ase
+/docs/product/game-design/art/candidates/**/*.aseprite
+/docs/product/game-design/art/candidates/**/*.ttf
+/docs/product/game-design/art/candidates/**/*.otf
+/docs/product/game-design/art/candidates/**/*.ttc
+/docs/product/game-design/art/candidates/**/*.woff
+/docs/product/game-design/art/candidates/**/*.woff2
+/docs/product/game-design/art/candidates/**/*.mp4
+/docs/product/game-design/art/candidates/**/*.mov
+/docs/product/game-design/art/candidates/**/*.wav
+/docs/product/game-design/art/candidates/**/*.ogg
+/docs/product/game-design/art/candidates/**/*.mp3
+/docs/product/game-design/art/candidates/**/*.flac
+/docs/product/game-design/art/candidates/**/*.zip
+
+# Public snapshot: do not add media, logs or binary packages.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+*.gif
+*.wav
+*.mp3
+*.ogg
+*.mp4
+*.webm
+*.mov
+*.glb
+*.fbx
+*.blend
+*.zip
+*.7z
+*.log
+*.pck

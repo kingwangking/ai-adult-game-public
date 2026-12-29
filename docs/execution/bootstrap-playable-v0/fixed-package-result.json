@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "source_commit": "26136d2ef8d48dd336904d3771620c29c8c7806c",
+  "source_project_tree_sha256": "8384650CF8AD2064A7511F7D03507FEBDC32380B94AF11137755505E54AE36BD",
+  "source_project_file_count": 790,
+  "source_tree_dirty": false,
+  "runtime_baseline_commit": "82427a06bdd6d9766f1a6b51199f26df4f074687",
+  "branch": "integration/bootstrap-playable-v0",
+  "godot": "4.7.2.stable.official.ed1daf0bf",
+  "clean_import_exit": 0,
+  "package_profile_test_exit": 0,
+  "debug_export_exit": 0,
+  "zip": "D:\\Dev\\Repos\\_verification\\bootstrap-playable-v0-gatefix-20261026\\Bootstrap-Playable-v0-Internal-Candidate.zip",
+  "zip_bytes": 42127566,
+  "zip_sha256": "FB81BE595388D86C9FB50E0A71FB5F2BE92C982AC86700ECF119BACAA40A761F",
+  "package_headless_startup_exit": 0,
+  "package_log": "D:\\Dev\\Repos\\_verification\\bootstrap-playable-v0-gatefix-20261026\\extracted\\profile\\logs\\godot.log",
+  "profile_root": "D:\\Dev\\Repos\\_verification\\bootstrap-playable-v0-gatefix-20261026\\extracted\\profile",
+  "gui_status": "NOT VERIFIED"
+}

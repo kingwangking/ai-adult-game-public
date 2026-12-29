@@ -1,0 +1,50 @@
+[gd_scene load_steps=6 format=3]
+; GAMEPLAY_ADAPTATION: close-contact fireball and unarmed strike hitboxes.
+
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_cultivation_combat_adapter.gd" id="1"]
+[ext_resource type="Resource" path="res://entities/enemies/g08/g08_cultivation_tuning.tres" id="2"]
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_combat_hit_box.gd" id="3"]
+
+[sub_resource type="CircleShape2D" id="FireballCircle"]
+radius = 10.0
+
+[sub_resource type="CircleShape2D" id="PracticeStrikeCircle"]
+radius = 9.0
+
+[node name="G08CultivationCombatAdapter" type="Node2D" node_paths=PackedStringArray("fireball_hit_box", "fireball_shape", "practice_strike_hit_box", "practice_strike_shape", "step_trail")]
+script = ExtResource("1")
+tuning = ExtResource("2")
+fireball_hit_box = NodePath("FireballHitBox")
+fireball_shape = NodePath("FireballHitBox/CollisionShape2D")
+practice_strike_hit_box = NodePath("PracticeStrikeHitBox")
+practice_strike_shape = NodePath("PracticeStrikeHitBox/CollisionShape2D")
+step_trail = NodePath("StepTrail")
+
+[node name="FireballHitBox" type="Area2D" parent="."]
+collision_layer = 32
+collision_mask = 0
+monitoring = false
+monitorable = false
+script = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FireballHitBox"]
+disabled = true
+shape = SubResource("FireballCircle")
+
+[node name="PracticeStrikeHitBox" type="Area2D" parent="."]
+collision_layer = 32
+collision_mask = 0
+monitoring = false
+monitorable = false
+script = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PracticeStrikeHitBox"]
+disabled = true
+shape = SubResource("PracticeStrikeCircle")
+
+[node name="StepTrail" type="Line2D" parent="."]
+visible = false
+z_index = 5
+points = PackedVector2Array(0, 0, 0, 0)
+width = 6.0
+default_color = Color(0.7, 0.94, 1, 0.82)

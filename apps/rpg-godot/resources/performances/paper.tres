@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/stage_media.gd" id="media"]
+[ext_resource type="Texture2D" path="res://content/narrative/visuals/frm_cinematic_focus.svg" id="texture"]
+
+[resource]
+script = ExtResource("media")
+usage_id = "gv001-technical-narrative-ui"
+revision = "paper"
+edition_caption = "技术预览 · 旧资产"
+accent = Color(0.78, 0.68, 0.47, 1)
+source_scope = "technical-placeholder"
+texture = ExtResource("texture")
+expected_texture_size = Vector2i(640, 360)
+texture_role = "paper_overlay"
+sha256 = "f271a171ef3d40c08d33475f7c6db23ab2f3c58c0302430939dbd8649d898c73"

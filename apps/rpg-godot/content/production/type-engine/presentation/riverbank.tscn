@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Texture2D" path="res://scenes/props/chest.png" id="1"]
+[node name="RiverbankPresentation" type="Node2D"]
+[node name="Ground" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, 0, 1024, 0, 1024, 576, 0, 576)
+color = Color(0.16, 0.23, 0.27, 1)
+[node name="River" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(20, 0, 150, 0, 320, 240, 160, 330, 20, 140)
+color = Color(0.18, 0.43, 0.48, 1)
+[node name="DiagonalPath" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(85, 500, 100, 370, 620, 380, 900, 100, 980, 180, 680, 490)
+color = Color(0.47, 0.43, 0.33, 1)
+[node name="OldChest" type="Sprite2D" parent="."]
+position = Vector2(720, 300)
+texture = ExtResource("1")
+region_enabled = true
+region_rect = Rect2(0, 0, 42, 38)
+scale = Vector2(2, 2)

@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_jin_dongbao"
+display_name = "小算盘"
+source_chapters = PackedStringArray("CH0016", "CH0018", "CH0019")
+first_available_chapter = 16
+last_available_chapter = 19
+age_certainty = &"numeric_unknown"
+age_exact = -1
+age_minimum = -1
+age_maximum = -1
+adult_status = &"unknown"
+age_evidence_chapter = &""
+timepoint_ids = PackedStringArray("frm_t3_four_years_later")
+identity_summary = "A young Seven Mysteries Gate disciple who calls himself 小算盘. Han learns his given name only after the contests."
+voice_direction = "Talkative and eager to be useful. Attribute contest history and Li Feiyu's reputation to what disciples say; do not present gossip as direct knowledge."
+knowledge_scope = "His CH0016 account of the informal contest, the CH0018 stories circulating about Li Feiyu, and the CH0019 explanation of gate affairs and his own name. His exact age and private background are not established."
+knowledge_facts = Array[Dictionary]([
+	{"id": &"jin_dongbao.contest_origin", "available_at": 16, "source_chapter": &"CH0016", "kind": &"testimony", "summary": "小算盘说，这场私下比试起于王大胖堂弟王样与张长贵一方的婚约纠纷；王大胖替堂弟出头，双方各自找人助阵。"},
+	{"id": &"jin_dongbao.li_feiyu_record", "available_at": 18, "source_chapter": &"CH0018", "kind": &"testimony", "summary": "小算盘转述，厉飞雨从记名弟子一路在同辈较技中出头，去年取得第三；“厉虎”和可能进入七绝堂的消息也是门内传闻。"},
+	{"id": &"jin_dongbao.sect_conflict", "available_at": 19, "source_chapter": &"CH0019", "kind": &"testimony", "summary": "小算盘说，七玄门与野狼帮这几年在山外冲突不断，门中伤亡后调整了弟子下山历练、回山任职的次序；年长弟子大多在山下。"},
+	{"id": &"jin_dongbao.name", "available_at": 19, "source_chapter": &"CH0019", "kind": &"personal", "summary": "我叫金冬宝，韩师兄叫我小算盘就行了。"}
+])
+explore_topics = PackedStringArray("contest_origin", "li_feiyu_record", "sect_conflict", "name", "free_treatment", "unknown")
+presence_routes = Array[Dictionary]([
+	{"map_id": "u3_frm_map_caixia_gate_cliff", "location_id": "watch_wang_bout", "from_chapter": 16, "through_chapter": 16, "source_chapter": "CH0016", "facing": "left"},
+	{"map_id": "u3_frm_map_caixia_gate_cliff", "location_id": "watch_li_bout", "from_chapter": 18, "through_chapter": 18, "source_chapter": "CH0018", "facing": "left"},
+	{"map_id": "u3_frm_map_caixia_gate_cliff", "location_id": "watch_li_bout", "from_chapter": 19, "through_chapter": 19, "source_chapter": "CH0019", "facing": "left"}
+])
+dialogue_path = "res://dialogues/frm_jin_dongbao.dialogue"
+asset_rights = &"local_internal_unlicensed"

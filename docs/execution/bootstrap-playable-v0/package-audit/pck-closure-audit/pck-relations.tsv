@@ -1,0 +1,457 @@
+path	type	importer	source_path	target_paths	targets_in_candidate_pck	parse_error
+res://addons/dialogue_manager/compiler/compilation.gd.remap	remap		res://addons/dialogue_manager/compiler/compilation.gd	res://addons/dialogue_manager/compiler/compilation.gdc	true	
+res://addons/dialogue_manager/compiler/compiled_line.gd.remap	remap		res://addons/dialogue_manager/compiler/compiled_line.gd	res://addons/dialogue_manager/compiler/compiled_line.gdc	true	
+res://addons/dialogue_manager/compiler/compiler.gd.remap	remap		res://addons/dialogue_manager/compiler/compiler.gd	res://addons/dialogue_manager/compiler/compiler.gdc	true	
+res://addons/dialogue_manager/compiler/compiler_regex.gd.remap	remap		res://addons/dialogue_manager/compiler/compiler_regex.gd	res://addons/dialogue_manager/compiler/compiler_regex.gdc	true	
+res://addons/dialogue_manager/compiler/compiler_result.gd.remap	remap		res://addons/dialogue_manager/compiler/compiler_result.gd	res://addons/dialogue_manager/compiler/compiler_result.gdc	true	
+res://addons/dialogue_manager/compiler/expression_parser.gd.remap	remap		res://addons/dialogue_manager/compiler/expression_parser.gd	res://addons/dialogue_manager/compiler/expression_parser.gdc	true	
+res://addons/dialogue_manager/compiler/resolved_goto_data.gd.remap	remap		res://addons/dialogue_manager/compiler/resolved_goto_data.gd	res://addons/dialogue_manager/compiler/resolved_goto_data.gdc	true	
+res://addons/dialogue_manager/compiler/resolved_line_data.gd.remap	remap		res://addons/dialogue_manager/compiler/resolved_line_data.gd	res://addons/dialogue_manager/compiler/resolved_line_data.gdc	true	
+res://addons/dialogue_manager/compiler/resolved_tag_data.gd.remap	remap		res://addons/dialogue_manager/compiler/resolved_tag_data.gd	res://addons/dialogue_manager/compiler/resolved_tag_data.gdc	true	
+res://addons/dialogue_manager/compiler/tree_line.gd.remap	remap		res://addons/dialogue_manager/compiler/tree_line.gd	res://addons/dialogue_manager/compiler/tree_line.gdc	true	
+res://addons/dialogue_manager/constants.gd.remap	remap		res://addons/dialogue_manager/constants.gd	res://addons/dialogue_manager/constants.gdc	true	
+res://addons/dialogue_manager/dialogue_label.gd.remap	remap		res://addons/dialogue_manager/dialogue_label.gd	res://addons/dialogue_manager/dialogue_label.gdc	true	
+res://addons/dialogue_manager/dialogue_label.tscn.remap	remap		res://addons/dialogue_manager/dialogue_label.tscn	res://.godot/exported/133200997/export-e41b7d5321416240678013b406b79557-dialogue_label.scn	true	
+res://addons/dialogue_manager/dialogue_line.gd.remap	remap		res://addons/dialogue_manager/dialogue_line.gd	res://addons/dialogue_manager/dialogue_line.gdc	true	
+res://addons/dialogue_manager/dialogue_manager.gd.remap	remap		res://addons/dialogue_manager/dialogue_manager.gd	res://addons/dialogue_manager/dialogue_manager.gdc	true	
+res://addons/dialogue_manager/dialogue_processor.gd.remap	remap		res://addons/dialogue_manager/dialogue_processor.gd	res://addons/dialogue_manager/dialogue_processor.gdc	true	
+res://addons/dialogue_manager/dialogue_resource.gd.remap	remap		res://addons/dialogue_manager/dialogue_resource.gd	res://addons/dialogue_manager/dialogue_resource.gdc	true	
+res://addons/dialogue_manager/dialogue_response.gd.remap	remap		res://addons/dialogue_manager/dialogue_response.gd	res://addons/dialogue_manager/dialogue_response.gdc	true	
+res://addons/dialogue_manager/dialogue_responses_menu.gd.remap	remap		res://addons/dialogue_manager/dialogue_responses_menu.gd	res://addons/dialogue_manager/dialogue_responses_menu.gdc	true	
+res://addons/dialogue_manager/editor_translation_parser_plugin.gd.remap	remap		res://addons/dialogue_manager/editor_translation_parser_plugin.gd	res://addons/dialogue_manager/editor_translation_parser_plugin.gdc	true	
+res://addons/dialogue_manager/example_balloon/example_balloon.gd.remap	remap		res://addons/dialogue_manager/example_balloon/example_balloon.gd	res://addons/dialogue_manager/example_balloon/example_balloon.gdc	true	
+res://addons/dialogue_manager/example_balloon/example_balloon.tscn.remap	remap		res://addons/dialogue_manager/example_balloon/example_balloon.tscn	res://.godot/exported/133200997/export-57fc9b32a4ae3d4a3041b46baf4b8f92-example_balloon.scn	true	
+res://addons/dialogue_manager/example_balloon/small_example_balloon.tscn.remap	remap		res://addons/dialogue_manager/example_balloon/small_example_balloon.tscn	res://.godot/exported/133200997/export-25872080cd204f02261b5746b425708f-small_example_balloon.scn	true	
+res://addons/dialogue_manager/export_plugin.gd.remap	remap		res://addons/dialogue_manager/export_plugin.gd	res://addons/dialogue_manager/export_plugin.gdc	true	
+res://addons/dialogue_manager/import_plugin.gd.remap	remap		res://addons/dialogue_manager/import_plugin.gd	res://addons/dialogue_manager/import_plugin.gdc	true	
+res://addons/dialogue_manager/inspector_plugin.gd.remap	remap		res://addons/dialogue_manager/inspector_plugin.gd	res://addons/dialogue_manager/inspector_plugin.gdc	true	
+res://addons/dialogue_manager/plugin.gd.remap	remap		res://addons/dialogue_manager/plugin.gd	res://addons/dialogue_manager/plugin.gdc	true	
+res://addons/dialogue_manager/settings.gd.remap	remap		res://addons/dialogue_manager/settings.gd	res://addons/dialogue_manager/settings.gdc	true	
+res://addons/dialogue_manager/test_scene.gd.remap	remap		res://addons/dialogue_manager/test_scene.gd	res://addons/dialogue_manager/test_scene.gdc	true	
+res://addons/dialogue_manager/test_scene.tscn.remap	remap		res://addons/dialogue_manager/test_scene.tscn	res://.godot/exported/133200997/export-74a175fe1e216df3bdf79c5c27a2ac2c-test_scene.scn	true	
+res://addons/dialogue_manager/utilities/builtins.gd.remap	remap		res://addons/dialogue_manager/utilities/builtins.gd	res://addons/dialogue_manager/utilities/builtins.gdc	true	
+res://addons/dialogue_manager/utilities/dialogue_cache.gd.remap	remap		res://addons/dialogue_manager/utilities/dialogue_cache.gd	res://addons/dialogue_manager/utilities/dialogue_cache.gdc	true	
+res://addons/dialogue_manager/utilities/translations.gd.remap	remap		res://addons/dialogue_manager/utilities/translations.gd	res://addons/dialogue_manager/utilities/translations.gdc	true	
+res://addons/dialogue_manager/utilities/waiter.gd.remap	remap		res://addons/dialogue_manager/utilities/waiter.gd	res://addons/dialogue_manager/utilities/waiter.gdc	true	
+res://components/debug_window.gd.remap	remap		res://components/debug_window.gd	res://components/debug_window.gdc	true	
+res://components/debug_window.tscn.remap	remap		res://components/debug_window.tscn	res://.godot/exported/133200997/export-fcc7dfa663e4382a9bd41c0d4cdf0c19-debug_window.scn	true	
+res://components/health_controller.gd.remap	remap		res://components/health_controller.gd	res://components/health_controller.gdc	true	
+res://components/inventory.gd.remap	remap		res://components/inventory.gd	res://components/inventory.gdc	true	
+res://components/inventory.tscn.remap	remap		res://components/inventory.tscn	res://.godot/exported/133200997/export-a0b02acad26be4f3e5f486825aa5010f-inventory.scn	true	
+res://components/jumper.gd.remap	remap		res://components/jumper.gd	res://components/jumper.gdc	true	
+res://components/jumper.tscn.remap	remap		res://components/jumper.tscn	res://.godot/exported/133200997/export-ba0a7e3642e0769b75229a7c6bf7ffa0-jumper.scn	true	
+res://components/target_manager.gd.remap	remap		res://components/target_manager.gd	res://components/target_manager.gdc	true	
+res://components/transfer.gd.remap	remap		res://components/transfer.gd	res://components/transfer.gdc	true	
+res://components/transfer.tscn.remap	remap		res://components/transfer.tscn	res://.godot/exported/133200997/export-f3d6ee3d45f2796da7a53634f9033903-transfer.scn	true	
+res://content/characters/frm_han_li.tres.remap	remap		res://content/characters/frm_han_li.tres	res://.godot/exported/133200997/export-c8f039157cdc4366d9dbe80cdc1314a4-frm_han_li.res	true	
+res://content/characters/frm_han_third_uncle.tres.remap	remap		res://content/characters/frm_han_third_uncle.tres	res://.godot/exported/133200997/export-ecd81eba3fe30f1fc11c683ef463b9ad-frm_han_third_uncle.res	true	
+res://content/characters/frm_jin_dongbao.tres.remap	remap		res://content/characters/frm_jin_dongbao.tres	res://.godot/exported/133200997/export-9efed2ab62f56e09b41b305da3c530ef-frm_jin_dongbao.res	true	
+res://content/characters/frm_li_feiyu.tres.remap	remap		res://content/characters/frm_li_feiyu.tres	res://.godot/exported/133200997/export-eecdef8393e4c9a4b68448d14faa1547-frm_li_feiyu.res	true	
+res://content/characters/frm_mo_dafu.tres.remap	remap		res://content/characters/frm_mo_dafu.tres	res://.godot/exported/133200997/export-8cec56cb1b6ebe1ed6d08ed399167a26-frm_mo_dafu.res	true	
+res://content/characters/frm_wang_hufa.tres.remap	remap		res://content/characters/frm_wang_hufa.tres	res://.godot/exported/133200997/export-9e1b2703efc3fd3e2a659cc819cf4ee6-frm_wang_hufa.res	true	
+res://content/characters/frm_wu_mingrui.tres.remap	remap		res://content/characters/frm_wu_mingrui.tres	res://.godot/exported/133200997/export-ade02a23824220742954def51af0056d-frm_wu_mingrui.res	true	
+res://content/characters/frm_wu_yan.tres.remap	remap		res://content/characters/frm_wu_yan.tres	res://.godot/exported/133200997/export-85c694ccd255c28a3b5233e2cbe5fbee-frm_wu_yan.res	true	
+res://content/characters/frm_yu_zitong.tres.remap	remap		res://content/characters/frm_yu_zitong.tres	res://.godot/exported/133200997/export-b7dbbfb98080e441d988038a958ef638-frm_yu_zitong.res	true	
+res://content/characters/frm_yue_tangzhu.tres.remap	remap		res://content/characters/frm_yue_tangzhu.tres	res://.godot/exported/133200997/export-afda947c0c39ff69ab8ac4d62e893654-frm_yue_tangzhu.res	true	
+res://content/characters/frm_zhang_jun.tres.remap	remap		res://content/characters/frm_zhang_jun.tres	res://.godot/exported/133200997/export-0bfe104c863e200838d8139f97a2cc36-frm_zhang_jun.res	true	
+res://content/characters/frm_zhang_tie.tres.remap	remap		res://content/characters/frm_zhang_tie.tres	res://.godot/exported/133200997/export-4f2791fc5c781631f9668af672706e6a-frm_zhang_tie.res	true	
+res://content/narrative/visuals/frm_caixia_raid_atlas.svg.import	import	texture	res://content/narrative/visuals/frm_caixia_raid_atlas.svg	res://.godot/imported/frm_caixia_raid_atlas.svg-a6eec4e77f9555e5bd316ba959052c42.ctex	true	
+res://content/narrative/visuals/frm_cinematic_focus.svg.import	import	texture	res://content/narrative/visuals/frm_cinematic_focus.svg	res://.godot/imported/frm_cinematic_focus.svg-427e9bee3c46f0d272b96dc73f71bf91.ctex	true	
+res://content/narrative/visuals/frm_li_treatment_atlas.svg.import	import	texture	res://content/narrative/visuals/frm_li_treatment_atlas.svg	res://.godot/imported/frm_li_treatment_atlas.svg-8ed3ce4cbf6eb35013a75c388e912faf.ctex	true	
+res://default_bus_layout.tres.remap	remap		res://default_bus_layout.tres	res://.godot/exported/133200997/export-19246414aa9fb561ced4b8dce477acec-default_bus_layout.res	true	
+res://dialogues/balloons/dialogue_balloon.gd.remap	remap		res://dialogues/balloons/dialogue_balloon.gd	res://dialogues/balloons/dialogue_balloon.gdc	true	
+res://dialogues/balloons/dialogue_balloon.tscn.remap	remap		res://dialogues/balloons/dialogue_balloon.tscn	res://.godot/exported/133200997/export-efd02ec6e55101c72dda2449b076dd8a-dialogue_balloon.scn	true	
+res://dialogues/commons.dialogue.import	import	dialogue_manager	res://dialogues/commons.dialogue	res://.godot/imported/commons.dialogue-a6e18bd966b2ca739f4cd0af4d794db8.tres	true	
+res://dialogues/frm_ch0001_family_meeting.dialogue.import	import	dialogue_manager	res://dialogues/frm_ch0001_family_meeting.dialogue	res://.godot/imported/frm_ch0001_family_meeting.dialogue-1c3de4cf0670cfc73721f182082dd106.tres	true	
+res://dialogues/frm_han_li.dialogue.import	import	dialogue_manager	res://dialogues/frm_han_li.dialogue	res://.godot/imported/frm_han_li.dialogue-6acbbed2bc44a89c17ef5d92a4022eb3.tres	true	
+res://dialogues/frm_han_third_uncle.dialogue.import	import	dialogue_manager	res://dialogues/frm_han_third_uncle.dialogue	res://.godot/imported/frm_han_third_uncle.dialogue-1039f9f5b40fba77a6d52f8718aa80fb.tres	true	
+res://dialogues/frm_jin_dongbao.dialogue.import	import	dialogue_manager	res://dialogues/frm_jin_dongbao.dialogue	res://.godot/imported/frm_jin_dongbao.dialogue-6a0cd7b3a1a828d7a3f1a3b205246bc0.tres	true	
+res://dialogues/frm_li_feiyu.dialogue.import	import	dialogue_manager	res://dialogues/frm_li_feiyu.dialogue	res://.godot/imported/frm_li_feiyu.dialogue-5864914c5a8322b70a4a2c2911e01a7a.tres	true	
+res://dialogues/frm_mo_dafu.dialogue.import	import	dialogue_manager	res://dialogues/frm_mo_dafu.dialogue	res://.godot/imported/frm_mo_dafu.dialogue-167ca7b9d5ad4fc2384b12a6c165bcd0.tres	true	
+res://dialogues/frm_wang_hufa.dialogue.import	import	dialogue_manager	res://dialogues/frm_wang_hufa.dialogue	res://.godot/imported/frm_wang_hufa.dialogue-efd1a9249c13a347ca1b9dcc1420f54d.tres	true	
+res://dialogues/frm_wu_mingrui.dialogue.import	import	dialogue_manager	res://dialogues/frm_wu_mingrui.dialogue	res://.godot/imported/frm_wu_mingrui.dialogue-11acd6593f6a24eaef78e52550023ef2.tres	true	
+res://dialogues/frm_wu_yan.dialogue.import	import	dialogue_manager	res://dialogues/frm_wu_yan.dialogue	res://.godot/imported/frm_wu_yan.dialogue-c52f740b83e52f0a553ee0113209ff3e.tres	true	
+res://dialogues/frm_yu_zitong.dialogue.import	import	dialogue_manager	res://dialogues/frm_yu_zitong.dialogue	res://.godot/imported/frm_yu_zitong.dialogue-ebc7b8c824c074d5c7380b99b638bb71.tres	true	
+res://dialogues/frm_yue_tangzhu.dialogue.import	import	dialogue_manager	res://dialogues/frm_yue_tangzhu.dialogue	res://.godot/imported/frm_yue_tangzhu.dialogue-5ee82e704568dac3d2fc05e609f2db44.tres	true	
+res://dialogues/frm_zhang_jun.dialogue.import	import	dialogue_manager	res://dialogues/frm_zhang_jun.dialogue	res://.godot/imported/frm_zhang_jun.dialogue-1c4af2435b7c5a90e394b636d19d1097.tres	true	
+res://dialogues/frm_zhang_tie.dialogue.import	import	dialogue_manager	res://dialogues/frm_zhang_tie.dialogue	res://.godot/imported/frm_zhang_tie.dialogue-7acf587ce65141e0d3ac3adb6ca606ca.tres	true	
+res://dialogues/start.dialogue.import	import	dialogue_manager	res://dialogues/start.dialogue	res://.godot/imported/start.dialogue-a88e51b58d7e2dbc5c23210d931f9a49.tres	true	
+res://entities/animations/char_anim_states.tres.remap	remap		res://entities/animations/char_anim_states.tres	res://.godot/exported/133200997/export-feb63e5feb48b497eaa8b57d86fd9879-char_anim_states.res	true	
+res://entities/character_entity.gd.remap	remap		res://entities/character_entity.gd	res://entities/character_entity.gdc	true	
+res://entities/data_entity.gd.remap	remap		res://entities/data_entity.gd	res://entities/data_entity.gdc	true	
+res://entities/enemies/enemy-1.png.import	import	texture	res://entities/enemies/enemy-1.png	res://.godot/imported/enemy-1.png-6a0d794e7523c83f2bb2bfb421bc7b31.ctex	true	
+res://entities/enemies/enemy.tscn.remap	remap		res://entities/enemies/enemy.tscn	res://.godot/exported/133200997/export-6fadb753982c850c34172545686a1b18-enemy.scn	true	
+res://entities/enemies/g08/g08_combat_hit_box.gd.remap	remap		res://entities/enemies/g08/g08_combat_hit_box.gd	res://entities/enemies/g08/g08_combat_hit_box.gdc	true	
+res://entities/enemies/g08/g08_combat_hurt_box.gd.remap	remap		res://entities/enemies/g08/g08_combat_hurt_box.gd	res://entities/enemies/g08/g08_combat_hurt_box.gdc	true	
+res://entities/enemies/g08/g08_cultivation_combat_adapter.gd.remap	remap		res://entities/enemies/g08/g08_cultivation_combat_adapter.gd	res://entities/enemies/g08/g08_cultivation_combat_adapter.gdc	true	
+res://entities/enemies/g08/g08_cultivation_combat_adapter.tscn.remap	remap		res://entities/enemies/g08/g08_cultivation_combat_adapter.tscn	res://.godot/exported/133200997/export-f143c61387a327c518adbf2f10719876-g08_cultivation_combat_adapter.scn	true	
+res://entities/enemies/g08/g08_cultivation_tuning.gd.remap	remap		res://entities/enemies/g08/g08_cultivation_tuning.gd	res://entities/enemies/g08/g08_cultivation_tuning.gdc	true	
+res://entities/enemies/g08/g08_cultivation_tuning.tres.remap	remap		res://entities/enemies/g08/g08_cultivation_tuning.tres	res://.godot/exported/133200997/export-2c528524ad19454e36f2381e37dd100c-g08_cultivation_tuning.res	true	
+res://entities/enemies/g08/g08_enemy_health_meter.gd.remap	remap		res://entities/enemies/g08/g08_enemy_health_meter.gd	res://entities/enemies/g08/g08_enemy_health_meter.gdc	true	
+res://entities/enemies/g08/g08_enemy_phase.gd.remap	remap		res://entities/enemies/g08/g08_enemy_phase.gd	res://entities/enemies/g08/g08_enemy_phase.gdc	true	
+res://entities/enemies/g08/g08_enemy_tuning.gd.remap	remap		res://entities/enemies/g08/g08_enemy_tuning.gd	res://entities/enemies/g08/g08_enemy_tuning.gdc	true	
+res://entities/enemies/g08/g08_optional_practice_encounter.tscn.remap	remap		res://entities/enemies/g08/g08_optional_practice_encounter.tscn	res://.godot/exported/133200997/export-e3318096188abf0a4d30f8adee5b8aa9-g08_optional_practice_encounter.scn	true	
+res://entities/enemies/g08/g08_practice_defeat_presentation.gd.remap	remap		res://entities/enemies/g08/g08_practice_defeat_presentation.gd	res://entities/enemies/g08/g08_practice_defeat_presentation.gdc	true	
+res://entities/enemies/g08/g08_practice_encounter.gd.remap	remap		res://entities/enemies/g08/g08_practice_encounter.gd	res://entities/enemies/g08/g08_practice_encounter.gdc	true	
+res://entities/enemies/g08/g08_practice_enemy.gd.remap	remap		res://entities/enemies/g08/g08_practice_enemy.gd	res://entities/enemies/g08/g08_practice_enemy.gdc	true	
+res://entities/enemies/g08/g08_practice_enemy_base.tscn.remap	remap		res://entities/enemies/g08/g08_practice_enemy_base.tscn	res://.godot/exported/133200997/export-2ea6c3bee77572920b0450b3b43d506b-g08_practice_enemy_base.scn	true	
+res://entities/enemies/g08/g08_practice_projectile.gd.remap	remap		res://entities/enemies/g08/g08_practice_projectile.gd	res://entities/enemies/g08/g08_practice_projectile.gdc	true	
+res://entities/enemies/g08/g08_practice_projectile.tscn.remap	remap		res://entities/enemies/g08/g08_practice_projectile.tscn	res://.godot/exported/133200997/export-4c5222edc10891e3c8f454ef980e853f-g08_practice_projectile.scn	true	
+res://entities/enemies/g08/g08_practice_rusher.tscn.remap	remap		res://entities/enemies/g08/g08_practice_rusher.tscn	res://.godot/exported/133200997/export-f36e6b4bbb80110496a99b6b0721a9ae-g08_practice_rusher.scn	true	
+res://entities/enemies/g08/g08_practice_rusher_tuning.tres.remap	remap		res://entities/enemies/g08/g08_practice_rusher_tuning.tres	res://.godot/exported/133200997/export-054df8e2b74407fade7ab52351cd1ece-g08_practice_rusher_tuning.res	true	
+res://entities/enemies/g08/g08_practice_skirmisher.tscn.remap	remap		res://entities/enemies/g08/g08_practice_skirmisher.tscn	res://.godot/exported/133200997/export-5c668f387b74974b596b5f667271321b-g08_practice_skirmisher.scn	true	
+res://entities/enemies/g08/g08_practice_skirmisher_tuning.tres.remap	remap		res://entities/enemies/g08/g08_practice_skirmisher_tuning.tres	res://.godot/exported/133200997/export-1ad52a0a158b80b7ce9c7b46cc54abde-g08_practice_skirmisher_tuning.res	true	
+res://entities/enemies/g08/g08_starter_practice_encounter.tscn.remap	remap		res://entities/enemies/g08/g08_starter_practice_encounter.tscn	res://.godot/exported/133200997/export-035403d49b1d7a2c37224e642f53a4f5-g08_starter_practice_encounter.scn	true	
+res://entities/enemies/g08/g08_training_cudgel.tres.remap	remap		res://entities/enemies/g08/g08_training_cudgel.tres	res://.godot/exported/133200997/export-1048ac6c930548477bc14d504ac7176b-g08_training_cudgel.res	true	
+res://entities/enemies/g08/g08_training_sling.tres.remap	remap		res://entities/enemies/g08/g08_training_sling.tres	res://.godot/exported/133200997/export-eb310a0f25feadcdcc0de2fefaa12ade-g08_training_sling.res	true	
+res://entities/entity.png.import	import	texture	res://entities/entity.png	res://.godot/imported/entity.png-bcbc4df885a1f045ee305fa2fc02cf87.ctex	true	
+res://entities/entity.tscn.remap	remap		res://entities/entity.tscn	res://.godot/exported/133200997/export-f93ebaa296e2c1ee41059ddce905107a-entity.scn	true	
+res://entities/hit_box.gd.remap	remap		res://entities/hit_box.gd	res://entities/hit_box.gdc	true	
+res://entities/hurt_box.gd.remap	remap		res://entities/hurt_box.gd	res://entities/hurt_box.gdc	true	
+res://entities/npcs/chara-forest.png.import	import	texture	res://entities/npcs/chara-forest.png	res://.godot/imported/chara-forest.png-344127da423184fc6f8c03d748c084cd.ctex	true	
+res://entities/player/chara-hero.png.import	import	texture	res://entities/player/chara-hero.png	res://.godot/imported/chara-hero.png-1570bdab835552032b33226fe6667d87.ctex	true	
+res://entities/player/data_player.gd.remap	remap		res://entities/player/data_player.gd	res://entities/player/data_player.gdc	true	
+res://entities/player/player.tscn.remap	remap		res://entities/player/player.tscn	res://.godot/exported/133200997/export-21b780c0d4e68e8c35280599c3e67de2-player.scn	true	
+res://entities/player/player_entity.gd.remap	remap		res://entities/player/player_entity.gd	res://entities/player/player_entity.gdc	true	
+res://entities/player/player_instantiator.gd.remap	remap		res://entities/player/player_instantiator.gd	res://entities/player/player_instantiator.gdc	true	
+res://entities/player/player_instantiator.tscn.remap	remap		res://entities/player/player_instantiator.tscn	res://.godot/exported/133200997/export-d5b69b4a005246474df3865d8d56a095-player_instantiator.scn	true	
+res://entities/shadow.png.import	import	texture	res://entities/shadow.png	res://.godot/imported/shadow.png-838f1fbfa928356b7f306f61f3691de0.ctex	true	
+res://icon.png.import	import	texture	res://icon.png	res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex	true	
+res://icons/ChangeStateListener.svg.import	import	texture	res://icons/ChangeStateListener.svg	res://.godot/imported/ChangeStateListener.svg-8766da71ef095836c71e8f58652185aa.ctex	true	
+res://icons/HealthController.svg.import	import	texture	res://icons/HealthController.svg	res://.godot/imported/HealthController.svg-6eca6c712686491d14a6a43bbfe9bcff.ctex	true	
+res://icons/Inventory.svg.import	import	texture	res://icons/Inventory.svg	res://.godot/imported/Inventory.svg-9e7f7b18e613732effeab31fe1ebb58a.ctex	true	
+res://icons/TargetManager.svg.import	import	texture	res://icons/TargetManager.svg	res://.godot/imported/TargetManager.svg-da8f60f73af79819f4529327e885ee62.ctex	true	
+res://icons/Transfer.svg.import	import	texture	res://icons/Transfer.svg	res://.godot/imported/Transfer.svg-510a44b2e3c7cacbd5a0b64434cce12c.ctex	true	
+res://items/content_item.gd.remap	remap		res://items/content_item.gd	res://items/content_item.gdc	true	
+res://items/data_item.gd.remap	remap		res://items/data_item.gd	res://items/data_item.gdc	true	
+res://items/key.tres.remap	remap		res://items/key.tres	res://.godot/exported/133200997/export-0890c7b7e14697bee026bf4462258749-key.res	true	
+res://items/potion.tres.remap	remap		res://items/potion.tres	res://.godot/exported/133200997/export-7cdcfb5bf3c75ade4c0b8a5b13541546-potion.res	true	
+res://items/quest/old_seal.tres.remap	remap		res://items/quest/old_seal.tres	res://.godot/exported/133200997/export-2292e150678bd03ab53534c769562fe2-old_seal.res	true	
+res://items/weapons/data_weapon.gd.remap	remap		res://items/weapons/data_weapon.gd	res://items/weapons/data_weapon.gdc	true	
+res://items/weapons/sword_1.tres.remap	remap		res://items/weapons/sword_1.tres	res://.godot/exported/133200997/export-f694ba77da30beb0de9d240673a922f1-sword_1.res	true	
+res://items/weapons/swords.png.import	import	texture	res://items/weapons/swords.png	res://.godot/imported/swords.png-9a34721c76f110b2a6f898235b34fe09.ctex	true	
+res://local/translations.csv.import	import	csv_translation	res://local/translations.csv	res://local/translations.en.translation;res://local/translations.it.translation;res://local/translations.zh_CN.translation	true	
+res://particles/smoke.png.import	import	texture	res://particles/smoke.png	res://.godot/imported/smoke.png-3153a2b0922e69449d9dba43487656ce.ctex	true	
+res://particles/smoke_particles.tscn.remap	remap		res://particles/smoke_particles.tscn	res://.godot/exported/133200997/export-395ad60801338fbbbf06bdfe5d09d7f6-smoke_particles.scn	true	
+res://resources/gameplay/frm/frm_item_firewood.tres.remap	remap		res://resources/gameplay/frm/frm_item_firewood.tres	res://.godot/exported/133200997/export-432ffb16f569728f809f3347e7dedf34-frm_item_firewood.res	true	
+res://resources/gameplay/frm/frm_item_green_bottle.tres.remap	remap		res://resources/gameplay/frm/frm_item_green_bottle.tres	res://.godot/exported/133200997/export-4a7e65ee62b2f930dbf75f99cf1de003-frm_item_green_bottle.res	true	
+res://resources/gameplay/frm/frm_item_red_berries.tres.remap	remap		res://resources/gameplay/frm/frm_item_red_berries.tres	res://.godot/exported/133200997/export-afde6752bc008569ab4ce391268928e5-frm_item_red_berries.res	true	
+res://resources/gameplay/frm/frm_item_steamed_buns.tres.remap	remap		res://resources/gameplay/frm/frm_item_steamed_buns.tres	res://.godot/exported/133200997/export-a4ddcdb5c9e9f94b0663f129dfebeabb-frm_item_steamed_buns.res	true	
+res://resources/gameplay/frm/frm_item_unidentified_herbs.tres.remap	remap		res://resources/gameplay/frm/frm_item_unidentified_herbs.tres	res://.godot/exported/133200997/export-258586c10f9071c8c3a7f8f2e64c51c0-frm_item_unidentified_herbs.res	true	
+res://resources/gameplay/frm/frm_practice_wooden_rod.tres.remap	remap		res://resources/gameplay/frm/frm_practice_wooden_rod.tres	res://.godot/exported/133200997/export-6e6b934b6a87dc3c39c69f6f58e67f62-frm_practice_wooden_rod.res	true	
+res://scenes/characters/frm_world_npc.tscn.remap	remap		res://scenes/characters/frm_world_npc.tscn	res://.godot/exported/133200997/export-4709c33ecedeb0d8a37a97e6395eb77b-frm_world_npc.scn	true	
+res://scenes/g08/g08_formula_practice_trial.tscn.remap	remap		res://scenes/g08/g08_formula_practice_trial.tscn	res://.godot/exported/133200997/export-3b3fb8688322596f3860bc965e6dd825-g08_formula_practice_trial.scn	true	
+res://scenes/hud/entity_hp_bar.gd.remap	remap		res://scenes/hud/entity_hp_bar.gd	res://scenes/hud/entity_hp_bar.gdc	true	
+res://scenes/hud/heart-empty.png.import	import	texture	res://scenes/hud/heart-empty.png	res://.godot/imported/heart-empty.png-92f8d8b6ff9fced630a688791bd7f854.ctex	true	
+res://scenes/hud/heart.png.import	import	texture	res://scenes/hud/heart.png	res://.godot/imported/heart.png-0aef10fc41ab46f7684c0b36dc82c034.ctex	true	
+res://scenes/hud/player_hud.tscn.remap	remap		res://scenes/hud/player_hud.tscn	res://.godot/exported/133200997/export-eb402a397f4f75da27f02c2be656f80a-player_hud.scn	true	
+res://scenes/levels/Level.tscn.remap	remap		res://scenes/levels/Level.tscn	res://.godot/exported/133200997/export-4ff59207e0a15799e41bcdb51c4c817c-Level.scn	true	
+res://scenes/levels/frm_caixia_gate_cliff.tscn.remap	remap		res://scenes/levels/frm_caixia_gate_cliff.tscn	res://.godot/exported/133200997/export-e1504a085c79f8a7420a548b6b144273-frm_caixia_gate_cliff.scn	true	
+res://scenes/levels/frm_caixia_intake_route.tscn.remap	remap		res://scenes/levels/frm_caixia_intake_route.tscn	res://.godot/exported/133200997/export-8cdabbee61b90c1676791125bfe91c9e-frm_caixia_intake_route.scn	true	
+res://scenes/levels/frm_exploration_map.tscn.remap	remap		res://scenes/levels/frm_exploration_map.tscn	res://.godot/exported/133200997/export-c82d6462ef5fb2da54d6d807b611ffb5-frm_exploration_map.scn	true	
+res://scenes/levels/frm_han_village.tscn.remap	remap		res://scenes/levels/frm_han_village.tscn	res://.godot/exported/133200997/export-c486c9729ffef028b3e61eeb0deeb989-frm_han_village.scn	true	
+res://scenes/levels/frm_hidden_pool.tscn.remap	remap		res://scenes/levels/frm_hidden_pool.tscn	res://.godot/exported/133200997/export-5bc09f28ec96be46c58a6558d237754c-frm_hidden_pool.scn	true	
+res://scenes/levels/frm_hidden_ravine.tscn.remap	remap		res://scenes/levels/frm_hidden_ravine.tscn	res://.godot/exported/133200997/export-a2bf5ac837c48e067be9b34ab53107ed-frm_hidden_ravine.scn	true	
+res://scenes/levels/frm_li_chang_courtyard.tscn.remap	remap		res://scenes/levels/frm_li_chang_courtyard.tscn	res://.godot/exported/133200997/export-54bf242f4ac73e707229016d7a5a47d1-frm_li_chang_courtyard.scn	true	
+res://scenes/levels/frm_mo_ritual_room.tscn.remap	remap		res://scenes/levels/frm_mo_ritual_room.tscn	res://.godot/exported/133200997/export-afd05df5140ecae61c71d2caccca9a08-frm_mo_ritual_room.scn	true	
+res://scenes/levels/frm_qingniu_town.tscn.remap	remap		res://scenes/levels/frm_qingniu_town.tscn	res://.godot/exported/133200997/export-9378ed74ef4bbdd9b98b583fd55ae75b-frm_qingniu_town.scn	true	
+res://scenes/levels/frm_red_water_peak.tscn.remap	remap		res://scenes/levels/frm_red_water_peak.tscn	res://.godot/exported/133200997/export-c1b9b2abc03694619d59df6710526696-frm_red_water_peak.scn	true	
+res://scenes/levels/frm_shenshou_valley.tscn.remap	remap		res://scenes/levels/frm_shenshou_valley.tscn	res://.godot/exported/133200997/export-47f317abdeb2dda2466e3ac311d6fd2f-frm_shenshou_valley.scn	true	
+res://scenes/levels/frm_training_dummy.tscn.remap	remap		res://scenes/levels/frm_training_dummy.tscn	res://.godot/exported/133200997/export-5da941f6ef0637215aca053e563c8e44-frm_training_dummy.scn	true	
+res://scenes/levels/frm_world_base.tscn.remap	remap		res://scenes/levels/frm_world_base.tscn	res://.godot/exported/133200997/export-0ecd928456ae4a62df9514b766bcb88d-frm_world_base.scn	true	
+res://scenes/levels/level.gd.remap	remap		res://scenes/levels/level.gd	res://scenes/levels/level.gdc	true	
+res://scenes/levels/mist_ferry_chapter.tscn.remap	remap		res://scenes/levels/mist_ferry_chapter.tscn	res://.godot/exported/133200997/export-0d773e6be1613354b14f32feeeaf3d16-mist_ferry_chapter.scn	true	
+res://scenes/levels/playground_01.tscn.remap	remap		res://scenes/levels/playground_01.tscn	res://.godot/exported/133200997/export-08d7ba520da6684a13a9468aaaf01cf0-playground_01.scn	true	
+res://scenes/levels/playground_02.tscn.remap	remap		res://scenes/levels/playground_02.tscn	res://.godot/exported/133200997/export-3432bf9e38b6cfe1c852596f66301641-playground_02.scn	true	
+res://scenes/levels/playground_03.tscn.remap	remap		res://scenes/levels/playground_03.tscn	res://.godot/exported/133200997/export-49e0039de3955501b7deb33c0f5a3d40-playground_03.scn	true	
+res://scenes/menus/loading_canvass.tscn.remap	remap		res://scenes/menus/loading_canvass.tscn	res://.godot/exported/133200997/export-42fc9b837bf2abd541e21a22cebeaa8c-loading_canvass.scn	true	
+res://scenes/menus/loading_screen.tscn.remap	remap		res://scenes/menus/loading_screen.tscn	res://.godot/exported/133200997/export-cd0628b0ffe4dc660ba3aeb4965aad6b-loading_screen.scn	true	
+res://scenes/menus/settings_menu.tscn.remap	remap		res://scenes/menus/settings_menu.tscn	res://.godot/exported/133200997/export-10619a165fc94d84880f055381efda8e-settings_menu.scn	true	
+res://scenes/menus/start_screen.tscn.remap	remap		res://scenes/menus/start_screen.tscn	res://.godot/exported/133200997/export-5156dab7e26d57f044e57e260a0a22f3-start_screen.scn	true	
+res://scenes/nps/choice_stage.tscn.remap	remap		res://scenes/nps/choice_stage.tscn	res://.godot/exported/133200997/export-8fed31a7e89d2955c18264188c0803f7-choice_stage.scn	true	
+res://scenes/nps/comic_stage.tscn.remap	remap		res://scenes/nps/comic_stage.tscn	res://.godot/exported/133200997/export-9bc2207250b9832ebdcbda2604d271f9-comic_stage.scn	true	
+res://scenes/nps/conductor.tscn.remap	remap		res://scenes/nps/conductor.tscn	res://.godot/exported/133200997/export-3987726624f6ae695a5782d4ad679c9a-conductor.scn	true	
+res://scenes/nps/frm_caixia_raid.tscn.remap	remap		res://scenes/nps/frm_caixia_raid.tscn	res://.godot/exported/133200997/export-f8aa9a4c7913264cb2eaeccd850af7de-frm_caixia_raid.scn	true	
+res://scenes/nps/frm_departure_from_home.tscn.remap	remap		res://scenes/nps/frm_departure_from_home.tscn	res://.godot/exported/133200997/export-e41394f0f3da9510d2862580f3db47a9-frm_departure_from_home.scn	true	
+res://scenes/nps/frm_li_chang_treatment.tscn.remap	remap		res://scenes/nps/frm_li_chang_treatment.tscn	res://.godot/exported/133200997/export-fe530325117c90fabf3d7d01f3fdb408-frm_li_chang_treatment.scn	true	
+res://scenes/nps/frm_li_stream_aid.tscn.remap	remap		res://scenes/nps/frm_li_stream_aid.tscn	res://.godot/exported/133200997/export-4127889b359ab22018e57f061f686e78-frm_li_stream_aid.scn	true	
+res://scenes/nps/frm_mo_transfer_aftermath.tscn.remap	remap		res://scenes/nps/frm_mo_transfer_aftermath.tscn	res://.godot/exported/133200997/export-751ae27f2736557236a9923d8c8f9623-frm_mo_transfer_aftermath.scn	true	
+res://scenes/nps/frm_mysterious_bottle_green_liquid.tscn.remap	remap		res://scenes/nps/frm_mysterious_bottle_green_liquid.tscn	res://.godot/exported/133200997/export-6e506ca10d977b33bc5ddd6c576c1ffe-frm_mysterious_bottle_green_liquid.scn	true	
+res://scenes/nps/frm_mysterious_bottle_sealed.tscn.remap	remap		res://scenes/nps/frm_mysterious_bottle_sealed.tscn	res://.godot/exported/133200997/export-9855fe0ed97dd6c30eaf3b4a7ba2c197-frm_mysterious_bottle_sealed.scn	true	
+res://scenes/nps/frm_qixuan_admission_trial.tscn.remap	remap		res://scenes/nps/frm_qixuan_admission_trial.tscn	res://.godot/exported/133200997/export-5b08d59f059d04367be60c293a1822e3-frm_qixuan_admission_trial.scn	true	
+res://scenes/nps/frm_return_home.tscn.remap	remap		res://scenes/nps/frm_return_home.tscn	res://.godot/exported/133200997/export-48baeb6d1b9cb88ce7e3c21a9be1cfd2-frm_return_home.scn	true	
+res://scenes/nps/frm_wind_art_training.tscn.remap	remap		res://scenes/nps/frm_wind_art_training.tscn	res://.godot/exported/133200997/export-6ddf5761dc04d1a0be970251d7d47583-frm_wind_art_training.scn	true	
+res://scenes/nps/letter_stage.tscn.remap	remap		res://scenes/nps/letter_stage.tscn	res://.godot/exported/133200997/export-471edebf08134cd8ade8c7719ecd8f98-letter_stage.scn	true	
+res://scenes/nps/motion_stage.tscn.remap	remap		res://scenes/nps/motion_stage.tscn	res://.godot/exported/133200997/export-247d47927c26db15fb290a1ffd8e46a7-motion_stage.scn	true	
+res://scenes/nps/music_stage.tscn.remap	remap		res://scenes/nps/music_stage.tscn	res://.godot/exported/133200997/export-86faf287cd09712e1100151b1dc8fd63-music_stage.scn	true	
+res://scenes/nps/original_motif.wav.import	import	wav	res://scenes/nps/original_motif.wav	res://.godot/imported/original_motif.wav-b9a49b92db0024897c9c86180a0f4b83.sample	true	
+res://scenes/props/blocks.png.import	import	texture	res://scenes/props/blocks.png	res://.godot/imported/blocks.png-74d61b09d76d215bb73c2816b561f5d8.ctex	true	
+res://scenes/props/chest.png.import	import	texture	res://scenes/props/chest.png	res://.godot/imported/chest.png-7e87c14a177c6ebe4d65b6459a0d0ee5.ctex	true	
+res://scenes/props/chest.tscn.remap	remap		res://scenes/props/chest.tscn	res://.godot/exported/133200997/export-4b581510ea377d186519e7ead347f15e-chest.scn	true	
+res://scenes/props/door.png.import	import	texture	res://scenes/props/door.png	res://.godot/imported/door.png-19f6f9d4b712fb1a26038f6d6747c91a.ctex	true	
+res://scenes/props/door.tscn.remap	remap		res://scenes/props/door.tscn	res://.godot/exported/133200997/export-b3450ac1fe83c2583d9166f333ecaeb0-door.scn	true	
+res://scenes/props/gate_front_down.tscn.remap	remap		res://scenes/props/gate_front_down.tscn	res://.godot/exported/133200997/export-b14fc387d637077ec2f35d51455469ad-gate_front_down.scn	true	
+res://scenes/props/gate_front_up.tscn.remap	remap		res://scenes/props/gate_front_up.tscn	res://.godot/exported/133200997/export-a1576ef5556dbacac249a9b8e948f765-gate_front_up.scn	true	
+res://scenes/props/gate_side_down.tscn.remap	remap		res://scenes/props/gate_side_down.tscn	res://.godot/exported/133200997/export-e7713b47d39a917e13dbc18a9db2cebd-gate_side_down.scn	true	
+res://scenes/props/gate_side_up.tscn.remap	remap		res://scenes/props/gate_side_up.tscn	res://.godot/exported/133200997/export-ab87d447d0187f91e0330edebd126b6b-gate_side_up.scn	true	
+res://scenes/props/get_contents.gd.remap	remap		res://scenes/props/get_contents.gd	res://scenes/props/get_contents.gdc	true	
+res://scenes/props/item.tscn.remap	remap		res://scenes/props/item.tscn	res://.godot/exported/133200997/export-26122bc5edc887000467d120c5d8373e-item.scn	true	
+res://scenes/props/key.tscn.remap	remap		res://scenes/props/key.tscn	res://.godot/exported/133200997/export-9f468c5983679ef5ad7989cd1b7ec284-key.scn	true	
+res://scenes/props/lever.png.import	import	texture	res://scenes/props/lever.png	res://.godot/imported/lever.png-aa439f63fda2ef2e7a6c7983fca12ad5.ctex	true	
+res://scenes/props/objs1.png.import	import	texture	res://scenes/props/objs1.png	res://.godot/imported/objs1.png-dd27e92433d4f79b9dcdc097e5e7a7d1.ctex	true	
+res://scenes/props/potion.tscn.remap	remap		res://scenes/props/potion.tscn	res://.godot/exported/133200997/export-92350067ff03939b13470ebdfda45b2d-potion.scn	true	
+res://scenes/props/switch.tscn.remap	remap		res://scenes/props/switch.tscn	res://.godot/exported/133200997/export-60d84a2e2db344906435ce1a14f0dc6d-switch.scn	true	
+res://scenes/props/trap.tscn.remap	remap		res://scenes/props/trap.tscn	res://.godot/exported/133200997/export-a02c18639a05941b0fda7b97fdad60f1-trap.scn	true	
+res://scenes/system/game_camera.gd.remap	remap		res://scenes/system/game_camera.gd	res://scenes/system/game_camera.gdc	true	
+res://scenes/system/game_camera.tscn.remap	remap		res://scenes/system/game_camera.tscn	res://.godot/exported/133200997/export-a880860815176e14f6faa54217ab376a-game_camera.scn	true	
+res://scenes/ui/frm_exploration_legend.gd.remap	remap		res://scenes/ui/frm_exploration_legend.gd	res://scenes/ui/frm_exploration_legend.gdc	true	
+res://scenes/ui/frm_exploration_legend.tscn.remap	remap		res://scenes/ui/frm_exploration_legend.tscn	res://.godot/exported/133200997/export-c258815517ee2ebe74eab4110b5ff430-frm_exploration_legend.scn	true	
+res://scenes/ui/frm_exploration_legend_swatch.gd.remap	remap		res://scenes/ui/frm_exploration_legend_swatch.gd	res://scenes/ui/frm_exploration_legend_swatch.gdc	true	
+res://scenes/ui/player_rpg_ui.tscn.remap	remap		res://scenes/ui/player_rpg_ui.tscn	res://.godot/exported/133200997/export-334155e84ceb0ff1fc7e0662bd066a42-player_rpg_ui.scn	true	
+res://scripts/Const.gd.remap	remap		res://scripts/Const.gd	res://scripts/Const.gdc	true	
+res://scripts/Direction.gd.remap	remap		res://scripts/Direction.gd	res://scripts/Direction.gdc	true	
+res://scripts/SaveFileManager.gd.remap	remap		res://scripts/SaveFileManager.gd	res://scripts/SaveFileManager.gdc	true	
+res://scripts/agents/frm_agent_proposal.gd.remap	remap		res://scripts/agents/frm_agent_proposal.gd	res://scripts/agents/frm_agent_proposal.gdc	true	
+res://scripts/agents/frm_agent_response.gd.remap	remap		res://scripts/agents/frm_agent_response.gd	res://scripts/agents/frm_agent_response.gdc	true	
+res://scripts/agents/frm_deterministic_fake_provider.gd.remap	remap		res://scripts/agents/frm_deterministic_fake_provider.gd	res://scripts/agents/frm_deterministic_fake_provider.gdc	true	
+res://scripts/agents/frm_loopback_agent_provider.gd.remap	remap		res://scripts/agents/frm_loopback_agent_provider.gd	res://scripts/agents/frm_loopback_agent_provider.gdc	true	
+res://scripts/agents/frm_mo_dafu_observation.gd.remap	remap		res://scripts/agents/frm_mo_dafu_observation.gd	res://scripts/agents/frm_mo_dafu_observation.gdc	true	
+res://scripts/agents/frm_scoped_agent_adapter.gd.remap	remap		res://scripts/agents/frm_scoped_agent_adapter.gd	res://scripts/agents/frm_scoped_agent_adapter.gdc	true	
+res://scripts/autoloads/DataManager.gd.remap	remap		res://scripts/autoloads/DataManager.gd	res://scripts/autoloads/DataManager.gdc	true	
+res://scripts/autoloads/Globals.gd.remap	remap		res://scripts/autoloads/Globals.gd	res://scripts/autoloads/Globals.gdc	true	
+res://scripts/autoloads/SceneManager.gd.remap	remap		res://scripts/autoloads/SceneManager.gd	res://scripts/autoloads/SceneManager.gdc	true	
+res://scripts/autoloads/debugger.gd.remap	remap		res://scripts/autoloads/debugger.gd	res://scripts/autoloads/debugger.gdc	true	
+res://scripts/chapter_story_trigger.gd.remap	remap		res://scripts/chapter_story_trigger.gd	res://scripts/chapter_story_trigger.gdc	true	
+res://scripts/characters/frm_character_dialogue_request.gd.remap	remap		res://scripts/characters/frm_character_dialogue_request.gd	res://scripts/characters/frm_character_dialogue_request.gdc	true	
+res://scripts/characters/frm_character_interaction.gd.remap	remap		res://scripts/characters/frm_character_interaction.gd	res://scripts/characters/frm_character_interaction.gdc	true	
+res://scripts/characters/frm_character_private_topic_request.gd.remap	remap		res://scripts/characters/frm_character_private_topic_request.gd	res://scripts/characters/frm_character_private_topic_request.gdc	true	
+res://scripts/characters/frm_character_profile.gd.remap	remap		res://scripts/characters/frm_character_profile.gd	res://scripts/characters/frm_character_profile.gdc	true	
+res://scripts/characters/frm_npc_action_hint_plate.gd.remap	remap		res://scripts/characters/frm_npc_action_hint_plate.gd	res://scripts/characters/frm_npc_action_hint_plate.gdc	true	
+res://scripts/characters/frm_npc_nameplate_backplate.gd.remap	remap		res://scripts/characters/frm_npc_nameplate_backplate.gd	res://scripts/characters/frm_npc_nameplate_backplate.gdc	true	
+res://scripts/characters/frm_npc_presence_actor.gd.remap	remap		res://scripts/characters/frm_npc_presence_actor.gd	res://scripts/characters/frm_npc_presence_actor.gdc	true	
+res://scripts/checks/check.gd.remap	remap		res://scripts/checks/check.gd	res://scripts/checks/check.gdc	true	
+res://scripts/checks/check_direction.gd.remap	remap		res://scripts/checks/check_direction.gd	res://scripts/checks/check_direction.gdc	true	
+res://scripts/checks/check_items.gd.remap	remap		res://scripts/checks/check_items.gd	res://scripts/checks/check_items.gdc	true	
+res://scripts/checks/check_prop_value.gd.remap	remap		res://scripts/checks/check_prop_value.gd	res://scripts/checks/check_prop_value.gdc	true	
+res://scripts/data_game.gd.remap	remap		res://scripts/data_game.gd	res://scripts/data_game.gdc	true	
+res://scripts/frm/frm_campaign_state.gd.remap	remap		res://scripts/frm/frm_campaign_state.gd	res://scripts/frm/frm_campaign_state.gdc	true	
+res://scripts/frm/frm_exploration_map.gd.remap	remap		res://scripts/frm/frm_exploration_map.gd	res://scripts/frm/frm_exploration_map.gdc	true	
+res://scripts/frm/frm_eye_sight_aura.gd.remap	remap		res://scripts/frm/frm_eye_sight_aura.gd	res://scripts/frm/frm_eye_sight_aura.gdc	true	
+res://scripts/frm/frm_formula_practice_feedback.gd.remap	remap		res://scripts/frm/frm_formula_practice_feedback.gd	res://scripts/frm/frm_formula_practice_feedback.gdc	true	
+res://scripts/frm/frm_gate_cliff_route_gameplay.gd.remap	remap		res://scripts/frm/frm_gate_cliff_route_gameplay.gd	res://scripts/frm/frm_gate_cliff_route_gameplay.gdc	true	
+res://scripts/frm/frm_han_village_player_art_trial.gd.remap	remap		res://scripts/frm/frm_han_village_player_art_trial.gd	res://scripts/frm/frm_han_village_player_art_trial.gdc	true	
+res://scripts/frm/frm_map_art.gd.remap	remap		res://scripts/frm/frm_map_art.gd	res://scripts/frm/frm_map_art.gdc	true	
+res://scripts/frm/frm_peak_foot_injury_gameplay.gd.remap	remap		res://scripts/frm/frm_peak_foot_injury_gameplay.gd	res://scripts/frm/frm_peak_foot_injury_gameplay.gdc	true	
+res://scripts/frm/frm_peak_scree_drill.gd.remap	remap		res://scripts/frm/frm_peak_scree_drill.gd	res://scripts/frm/frm_peak_scree_drill.gdc	true	
+res://scripts/frm/frm_peak_scree_presentation.gd.remap	remap		res://scripts/frm/frm_peak_scree_presentation.gd	res://scripts/frm/frm_peak_scree_presentation.gdc	true	
+res://scripts/frm/frm_player18_idle_art_trial.gd.remap	remap		res://scripts/frm/frm_player18_idle_art_trial.gd	res://scripts/frm/frm_player18_idle_art_trial.gdc	true	
+res://scripts/frm/frm_private_art_loader.gd.remap	remap		res://scripts/frm/frm_private_art_loader.gd	res://scripts/frm/frm_private_art_loader.gdc	true	
+res://scripts/frm/frm_qingniu_arrival_camera.gd.remap	remap		res://scripts/frm/frm_qingniu_arrival_camera.gd	res://scripts/frm/frm_qingniu_arrival_camera.gdc	true	
+res://scripts/frm/frm_shenshou_valley_art_provisional_trial.gd.remap	remap		res://scripts/frm/frm_shenshou_valley_art_provisional_trial.gd	res://scripts/frm/frm_shenshou_valley_art_provisional_trial.gdc	true	
+res://scripts/frm/frm_shenshou_valley_scenery.gd.remap	remap		res://scripts/frm/frm_shenshou_valley_scenery.gd	res://scripts/frm/frm_shenshou_valley_scenery.gdc	true	
+res://scripts/frm/frm_training_dummy.gd.remap	remap		res://scripts/frm/frm_training_dummy.gd	res://scripts/frm/frm_training_dummy.gdc	true	
+res://scripts/frm/frm_valley_bottle_route_gameplay.gd.remap	remap		res://scripts/frm/frm_valley_bottle_route_gameplay.gd	res://scripts/frm/frm_valley_bottle_route_gameplay.gdc	true	
+res://scripts/frm/frm_world_geometry.gd.remap	remap		res://scripts/frm/frm_world_geometry.gd	res://scripts/frm/frm_world_geometry.gdc	true	
+res://scripts/frm/frm_world_level.gd.remap	remap		res://scripts/frm/frm_world_level.gd	res://scripts/frm/frm_world_level.gdc	true	
+res://scripts/frm/reuse/frm_private_art_bundle_loader.gd.remap	remap		res://scripts/frm/reuse/frm_private_art_bundle_loader.gd	res://scripts/frm/reuse/frm_private_art_bundle_loader.gdc	true	
+res://scripts/frm/reuse/frm_private_art_trial_loader.gd.remap	remap		res://scripts/frm/reuse/frm_private_art_trial_loader.gd	res://scripts/frm/reuse/frm_private_art_trial_loader.gdc	true	
+res://scripts/frm/techniques/frm_wind_art.gd.remap	remap		res://scripts/frm/techniques/frm_wind_art.gd	res://scripts/frm/techniques/frm_wind_art.gdc	true	
+res://scripts/g08/g08_formula_practice_trial.gd.remap	remap		res://scripts/g08/g08_formula_practice_trial.gd	res://scripts/g08/g08_formula_practice_trial.gdc	true	
+res://scripts/g08/g08_practice_loadout_adapter.gd.remap	remap		res://scripts/g08/g08_practice_loadout_adapter.gd	res://scripts/g08/g08_practice_loadout_adapter.gdc	true	
+res://scripts/g08/g08_practice_loadout_context.gd.remap	remap		res://scripts/g08/g08_practice_loadout_context.gd	res://scripts/g08/g08_practice_loadout_context.gdc	true	
+res://scripts/g08/g08_practice_loadout_result.gd.remap	remap		res://scripts/g08/g08_practice_loadout_result.gd	res://scripts/g08/g08_practice_loadout_result.gdc	true	
+res://scripts/interaction_area.gd.remap	remap		res://scripts/interaction_area.gd	res://scripts/interaction_area.gdc	true	
+res://scripts/loading_screen.gd.remap	remap		res://scripts/loading_screen.gd	res://scripts/loading_screen.gdc	true	
+res://scripts/mist_ferry_chapter.gd.remap	remap		res://scripts/mist_ferry_chapter.gd	res://scripts/mist_ferry_chapter.gdc	true	
+res://scripts/nps/approved_event_catalog.gd.remap	remap		res://scripts/nps/approved_event_catalog.gd	res://scripts/nps/approved_event_catalog.gdc	true	
+res://scripts/nps/choice_stage.gd.remap	remap		res://scripts/nps/choice_stage.gd	res://scripts/nps/choice_stage.gdc	true	
+res://scripts/nps/comic_stage.gd.remap	remap		res://scripts/nps/comic_stage.gd	res://scripts/nps/comic_stage.gdc	true	
+res://scripts/nps/conductor.gd.remap	remap		res://scripts/nps/conductor.gd	res://scripts/nps/conductor.gdc	true	
+res://scripts/nps/frm_campaign_host_bridge.gd.remap	remap		res://scripts/nps/frm_campaign_host_bridge.gd	res://scripts/nps/frm_campaign_host_bridge.gdc	true	
+res://scripts/nps/gameplay_settlement.gd.remap	remap		res://scripts/nps/gameplay_settlement.gd	res://scripts/nps/gameplay_settlement.gdc	true	
+res://scripts/nps/letter_stage.gd.remap	remap		res://scripts/nps/letter_stage.gd	res://scripts/nps/letter_stage.gdc	true	
+res://scripts/nps/motion_stage.gd.remap	remap		res://scripts/nps/motion_stage.gd	res://scripts/nps/motion_stage.gdc	true	
+res://scripts/nps/music_stage.gd.remap	remap		res://scripts/nps/music_stage.gd	res://scripts/nps/music_stage.gdc	true	
+res://scripts/nps/outcome_ledger.gd.remap	remap		res://scripts/nps/outcome_ledger.gd	res://scripts/nps/outcome_ledger.gdc	true	
+res://scripts/nps/reuse/nps_stage_control_factory.gd.remap	remap		res://scripts/nps/reuse/nps_stage_control_factory.gd	res://scripts/nps/reuse/nps_stage_control_factory.gdc	true	
+res://scripts/nps/stage.gd.remap	remap		res://scripts/nps/stage.gd	res://scripts/nps/stage.gdc	true	
+res://scripts/nps/stages/frm_bottle_night_art_trial.gd.remap	remap		res://scripts/nps/stages/frm_bottle_night_art_trial.gd	res://scripts/nps/stages/frm_bottle_night_art_trial.gdc	true	
+res://scripts/nps/stages/frm_caixia_cue_audio.gd.remap	remap		res://scripts/nps/stages/frm_caixia_cue_audio.gd	res://scripts/nps/stages/frm_caixia_cue_audio.gdc	true	
+res://scripts/nps/stages/frm_caixia_raid.gd.remap	remap		res://scripts/nps/stages/frm_caixia_raid.gd	res://scripts/nps/stages/frm_caixia_raid.gdc	true	
+res://scripts/nps/stages/frm_cinematic_art.gd.remap	remap		res://scripts/nps/stages/frm_cinematic_art.gd	res://scripts/nps/stages/frm_cinematic_art.gdc	true	
+res://scripts/nps/stages/frm_departure_from_home.gd.remap	remap		res://scripts/nps/stages/frm_departure_from_home.gd	res://scripts/nps/stages/frm_departure_from_home.gdc	true	
+res://scripts/nps/stages/frm_li_chang_treatment.gd.remap	remap		res://scripts/nps/stages/frm_li_chang_treatment.gd	res://scripts/nps/stages/frm_li_chang_treatment.gdc	true	
+res://scripts/nps/stages/frm_li_stream_aid.gd.remap	remap		res://scripts/nps/stages/frm_li_stream_aid.gd	res://scripts/nps/stages/frm_li_stream_aid.gdc	true	
+res://scripts/nps/stages/frm_mo_transfer_aftermath.gd.remap	remap		res://scripts/nps/stages/frm_mo_transfer_aftermath.gd	res://scripts/nps/stages/frm_mo_transfer_aftermath.gdc	true	
+res://scripts/nps/stages/frm_mysterious_bottle_performance.gd.remap	remap		res://scripts/nps/stages/frm_mysterious_bottle_performance.gd	res://scripts/nps/stages/frm_mysterious_bottle_performance.gdc	true	
+res://scripts/nps/stages/frm_qixuan_admission_trial.gd.remap	remap		res://scripts/nps/stages/frm_qixuan_admission_trial.gd	res://scripts/nps/stages/frm_qixuan_admission_trial.gdc	true	
+res://scripts/nps/stages/frm_return_home.gd.remap	remap		res://scripts/nps/stages/frm_return_home.gd	res://scripts/nps/stages/frm_return_home.gdc	true	
+res://scripts/nps/stages/frm_wind_art_training.gd.remap	remap		res://scripts/nps/stages/frm_wind_art_training.gd	res://scripts/nps/stages/frm_wind_art_training.gdc	true	
+res://scripts/settings_menu.gd.remap	remap		res://scripts/settings_menu.gd	res://scripts/settings_menu.gdc	true	
+res://scripts/start_screen.gd.remap	remap		res://scripts/start_screen.gd	res://scripts/start_screen.gdc	true	
+res://scripts/state_machine/change_state_listener.gd.remap	remap		res://scripts/state_machine/change_state_listener.gd	res://scripts/state_machine/change_state_listener.gdc	true	
+res://scripts/state_machine/data_state.gd.remap	remap		res://scripts/state_machine/data_state.gd	res://scripts/state_machine/data_state.gdc	true	
+res://scripts/state_machine/icons/Listener.svg.import	import	texture	res://scripts/state_machine/icons/Listener.svg	res://.godot/imported/Listener.svg-102be4ed30c20f62394ffdc18adc57b8.ctex	true	
+res://scripts/state_machine/icons/State.svg.import	import	texture	res://scripts/state_machine/icons/State.svg	res://.godot/imported/State.svg-8af27fce4794a39f9242f55956370423.ctex	true	
+res://scripts/state_machine/icons/StateAnimation.svg.import	import	texture	res://scripts/state_machine/icons/StateAnimation.svg	res://.godot/imported/StateAnimation.svg-a194c5aa3b959412cdd13e74c6d2d426.ctex	true	
+res://scripts/state_machine/icons/StateCallable.svg.import	import	texture	res://scripts/state_machine/icons/StateCallable.svg	res://.godot/imported/StateCallable.svg-a5d113f05e16d516ba6071819734d4bc.ctex	true	
+res://scripts/state_machine/icons/StateDialogue.svg.import	import	texture	res://scripts/state_machine/icons/StateDialogue.svg	res://.godot/imported/StateDialogue.svg-a4b902eca286700936ae50c29776992f.ctex	true	
+res://scripts/state_machine/icons/StateEntity.svg.import	import	texture	res://scripts/state_machine/icons/StateEntity.svg	res://.godot/imported/StateEntity.svg-374235ad53a29d3023fe4b191d21a3ed.ctex	true	
+res://scripts/state_machine/icons/StateInputListener.svg.import	import	texture	res://scripts/state_machine/icons/StateInputListener.svg	res://.godot/imported/StateInputListener.svg-87b98cc01b6fc82e059420ea0fa3c945.ctex	true	
+res://scripts/state_machine/icons/StateInteract.svg.import	import	texture	res://scripts/state_machine/icons/StateInteract.svg	res://.godot/imported/StateInteract.svg-6492ac12ad4e3f124fdaf7fc790ece12.ctex	true	
+res://scripts/state_machine/icons/StateMachine.svg.import	import	texture	res://scripts/state_machine/icons/StateMachine.svg	res://.godot/imported/StateMachine.svg-56454f3003e8036e10fe63545a4df856.ctex	true	
+res://scripts/state_machine/icons/StateNavigation.svg.import	import	texture	res://scripts/state_machine/icons/StateNavigation.svg	res://.godot/imported/StateNavigation.svg-cd2032a087a080cfbaf8c7f5acebf3c7.ctex	true	
+res://scripts/state_machine/icons/StatePath.svg.import	import	texture	res://scripts/state_machine/icons/StatePath.svg	res://.godot/imported/StatePath.svg-5d32a28671ad9b2470716cab4a1f10b9.ctex	true	
+res://scripts/state_machine/input_data.gd.remap	remap		res://scripts/state_machine/input_data.gd	res://scripts/state_machine/input_data.gdc	true	
+res://scripts/state_machine/state_machine.gd.remap	remap		res://scripts/state_machine/state_machine.gd	res://scripts/state_machine/state_machine.gdc	true	
+res://scripts/state_machine/states/state.gd.remap	remap		res://scripts/state_machine/states/state.gd	res://scripts/state_machine/states/state.gdc	true	
+res://scripts/state_machine/states/state_animation.gd.remap	remap		res://scripts/state_machine/states/state_animation.gd	res://scripts/state_machine/states/state_animation.gdc	true	
+res://scripts/state_machine/states/state_callable.gd.remap	remap		res://scripts/state_machine/states/state_callable.gd	res://scripts/state_machine/states/state_callable.gdc	true	
+res://scripts/state_machine/states/state_debug.gd.remap	remap		res://scripts/state_machine/states/state_debug.gd	res://scripts/state_machine/states/state_debug.gdc	true	
+res://scripts/state_machine/states/state_dialogue.gd.remap	remap		res://scripts/state_machine/states/state_dialogue.gd	res://scripts/state_machine/states/state_dialogue.gdc	true	
+res://scripts/state_machine/states/state_entity.gd.remap	remap		res://scripts/state_machine/states/state_entity.gd	res://scripts/state_machine/states/state_entity.gdc	true	
+res://scripts/state_machine/states/state_face.gd.remap	remap		res://scripts/state_machine/states/state_face.gd	res://scripts/state_machine/states/state_face.gdc	true	
+res://scripts/state_machine/states/state_follow.gd.remap	remap		res://scripts/state_machine/states/state_follow.gd	res://scripts/state_machine/states/state_follow.gdc	true	
+res://scripts/state_machine/states/state_idle.gd.remap	remap		res://scripts/state_machine/states/state_idle.gd	res://scripts/state_machine/states/state_idle.gdc	true	
+res://scripts/state_machine/states/state_impulse.gd.remap	remap		res://scripts/state_machine/states/state_impulse.gd	res://scripts/state_machine/states/state_impulse.gdc	true	
+res://scripts/state_machine/states/state_input_listener.gd.remap	remap		res://scripts/state_machine/states/state_input_listener.gd	res://scripts/state_machine/states/state_input_listener.gdc	true	
+res://scripts/state_machine/states/state_input_move.gd.remap	remap		res://scripts/state_machine/states/state_input_move.gd	res://scripts/state_machine/states/state_input_move.gdc	true	
+res://scripts/state_machine/states/state_instantiate.gd.remap	remap		res://scripts/state_machine/states/state_instantiate.gd	res://scripts/state_machine/states/state_instantiate.gdc	true	
+res://scripts/state_machine/states/state_interact.gd.remap	remap		res://scripts/state_machine/states/state_interact.gd	res://scripts/state_machine/states/state_interact.gdc	true	
+res://scripts/state_machine/states/state_material.gd.remap	remap		res://scripts/state_machine/states/state_material.gd	res://scripts/state_machine/states/state_material.gdc	true	
+res://scripts/state_machine/states/state_navigation.gd.remap	remap		res://scripts/state_machine/states/state_navigation.gd	res://scripts/state_machine/states/state_navigation.gdc	true	
+res://scripts/state_machine/states/state_path.gd.remap	remap		res://scripts/state_machine/states/state_path.gd	res://scripts/state_machine/states/state_path.gdc	true	
+res://scripts/state_machine/states/state_props_setter.gd.remap	remap		res://scripts/state_machine/states/state_props_setter.gd	res://scripts/state_machine/states/state_props_setter.gdc	true	
+res://scripts/state_machine/states/state_tween.gd.remap	remap		res://scripts/state_machine/states/state_tween.gd	res://scripts/state_machine/states/state_tween.gdc	true	
+res://scripts/state_machine/states/state_wander.gd.remap	remap		res://scripts/state_machine/states/state_wander.gd	res://scripts/state_machine/states/state_wander.gdc	true	
+res://scripts/state_machine/tween_data.gd.remap	remap		res://scripts/state_machine/tween_data.gd	res://scripts/state_machine/tween_data.gdc	true	
+res://scripts/tilemap_navigation.gd.remap	remap		res://scripts/tilemap_navigation.gd	res://scripts/tilemap_navigation.gdc	true	
+res://scripts/ui/frm_ui_ink_trial.gd.remap	remap		res://scripts/ui/frm_ui_ink_trial.gd	res://scripts/ui/frm_ui_ink_trial.gdc	true	
+res://scripts/ui/player_rpg_ui.gd.remap	remap		res://scripts/ui/player_rpg_ui.gd	res://scripts/ui/player_rpg_ui.gdc	true	
+res://scripts/user_prefs.gd.remap	remap		res://scripts/user_prefs.gd	res://scripts/user_prefs.gdc	true	
+res://tests/agents/frm_agent_contract.gd.remap	remap		res://tests/agents/frm_agent_contract.gd	res://tests/agents/frm_agent_contract.gdc	true	
+res://tests/agents/frm_local_bridge_runner.gd.remap	remap		res://tests/agents/frm_local_bridge_runner.gd	res://tests/agents/frm_local_bridge_runner.gdc	true	
+res://tests/agents/frm_local_bridge_runner.tscn.remap	remap		res://tests/agents/frm_local_bridge_runner.tscn	res://.godot/exported/133200997/export-3ec448827c0020d6cb6a5f8e3f7ed4f5-frm_local_bridge_runner.scn	true	
+res://tests/agents/frm_local_http_ui_runner.gd.remap	remap		res://tests/agents/frm_local_http_ui_runner.gd	res://tests/agents/frm_local_http_ui_runner.gdc	true	
+res://tests/agents/frm_local_http_ui_runner.tscn.remap	remap		res://tests/agents/frm_local_http_ui_runner.tscn	res://.godot/exported/133200997/export-cb3f14951d7bdae41add0b25cf0116db-frm_local_http_ui_runner.scn	true	
+res://tests/agents/frm_loopback_agent_provider_contract.gd.remap	remap		res://tests/agents/frm_loopback_agent_provider_contract.gd	res://tests/agents/frm_loopback_agent_provider_contract.gdc	true	
+res://tests/combat/g08_combat_cultivation_runner.gd.remap	remap		res://tests/combat/g08_combat_cultivation_runner.gd	res://tests/combat/g08_combat_cultivation_runner.gdc	true	
+res://tests/combat/g08_combat_cultivation_runner.tscn.remap	remap		res://tests/combat/g08_combat_cultivation_runner.tscn	res://.godot/exported/133200997/export-6a28dd93637fc34bc4ca243bf72c09dd-g08_combat_cultivation_runner.scn	true	
+res://tests/combat/g08_combat_patterns_runner.gd.remap	remap		res://tests/combat/g08_combat_patterns_runner.gd	res://tests/combat/g08_combat_patterns_runner.gdc	true	
+res://tests/combat/g08_combat_patterns_runner.tscn.remap	remap		res://tests/combat/g08_combat_patterns_runner.tscn	res://.godot/exported/133200997/export-c15e0fc9f9c24b71ea5b5a650f12da35-g08_combat_patterns_runner.scn	true	
+res://tests/combat/g08_practice_defeat_presentation_runner.gd.remap	remap		res://tests/combat/g08_practice_defeat_presentation_runner.gd	res://tests/combat/g08_practice_defeat_presentation_runner.gdc	true	
+res://tests/combat/g08_practice_defeat_presentation_runner.tscn.remap	remap		res://tests/combat/g08_practice_defeat_presentation_runner.tscn	res://.godot/exported/133200997/export-e5113cd8e52abd0346dbdbe99fb9104a-g08_practice_defeat_presentation_runner.scn	true	
+res://tests/combat/g08_practice_enemy_readability_runner.gd.remap	remap		res://tests/combat/g08_practice_enemy_readability_runner.gd	res://tests/combat/g08_practice_enemy_readability_runner.gdc	true	
+res://tests/combat/g08_practice_enemy_readability_runner.tscn.remap	remap		res://tests/combat/g08_practice_enemy_readability_runner.tscn	res://.godot/exported/133200997/export-e3ad73c6e5a0f401c2153e394ae9af20-g08_practice_enemy_readability_runner.scn	true	
+res://tests/combat/g08_practice_loadout_runner.gd.remap	remap		res://tests/combat/g08_practice_loadout_runner.gd	res://tests/combat/g08_practice_loadout_runner.gdc	true	
+res://tests/combat/g08_practice_loadout_runner.tscn.remap	remap		res://tests/combat/g08_practice_loadout_runner.tscn	res://.godot/exported/133200997/export-8d429a5626a7c80caf573e5a3ebc6dfa-g08_practice_loadout_runner.scn	true	
+res://tests/combat/g08_ranged_pattern_variation_runner.gd.remap	remap		res://tests/combat/g08_ranged_pattern_variation_runner.gd	res://tests/combat/g08_ranged_pattern_variation_runner.gdc	true	
+res://tests/combat/g08_ranged_pattern_variation_runner.tscn.remap	remap		res://tests/combat/g08_ranged_pattern_variation_runner.tscn	res://.godot/exported/133200997/export-cb6dbeb817965433e6ac9325f4351f1e-g08_ranged_pattern_variation_runner.scn	true	
+res://tests/frm/characters/frm_character_lane_test.gd.remap	remap		res://tests/frm/characters/frm_character_lane_test.gd	res://tests/frm/characters/frm_character_lane_test.gdc	true	
+res://tests/frm/characters/frm_npc_presence_test.gd.remap	remap		res://tests/frm/characters/frm_npc_presence_test.gd	res://tests/frm/characters/frm_npc_presence_test.gdc	true	
+res://tests/frm/integration/frm_campaign_state_runner.gd.remap	remap		res://tests/frm/integration/frm_campaign_state_runner.gd	res://tests/frm/integration/frm_campaign_state_runner.gdc	true	
+res://tests/frm/integration/g08_input_map_runner.gd.remap	remap		res://tests/frm/integration/g08_input_map_runner.gd	res://tests/frm/integration/g08_input_map_runner.gdc	true	
+res://tests/frm/techniques/frm_wind_art_runner.gd.remap	remap		res://tests/frm/techniques/frm_wind_art_runner.gd	res://tests/frm/techniques/frm_wind_art_runner.gdc	true	
+res://tests/frm/techniques/frm_wind_art_runner.tscn.remap	remap		res://tests/frm/techniques/frm_wind_art_runner.tscn	res://.godot/exported/133200997/export-d7b25a241ba70532e4c2aa943030051a-frm_wind_art_runner.scn	true	
+res://tests/frm/world/frm_async_failure_transfer.gd.remap	remap		res://tests/frm/world/frm_async_failure_transfer.gd	res://tests/frm/world/frm_async_failure_transfer.gdc	true	
+res://tests/frm/world/frm_character_activity_reaction_test.gd.remap	remap		res://tests/frm/world/frm_character_activity_reaction_test.gd	res://tests/frm/world/frm_character_activity_reaction_test.gdc	true	
+res://tests/frm/world/frm_character_activity_reaction_test.tscn.remap	remap		res://tests/frm/world/frm_character_activity_reaction_test.tscn	res://.godot/exported/133200997/export-b798eb17f823a1c35bf58fcb43f0ef65-frm_character_activity_reaction_test.scn	true	
+res://tests/frm/world/frm_environment_art_runner.gd.remap	remap		res://tests/frm/world/frm_environment_art_runner.gd	res://tests/frm/world/frm_environment_art_runner.gdc	true	
+res://tests/frm/world/frm_exploration_legend_runner.gd.remap	remap		res://tests/frm/world/frm_exploration_legend_runner.gd	res://tests/frm/world/frm_exploration_legend_runner.gdc	true	
+res://tests/frm/world/frm_exploration_legend_runner.tscn.remap	remap		res://tests/frm/world/frm_exploration_legend_runner.tscn	res://.godot/exported/133200997/export-cfe01764b06159e3b3f3fd6dfc196ec8-frm_exploration_legend_runner.scn	true	
+res://tests/frm/world/frm_exploration_runner.gd.remap	remap		res://tests/frm/world/frm_exploration_runner.gd	res://tests/frm/world/frm_exploration_runner.gdc	true	
+res://tests/frm/world/frm_exploration_runner.tscn.remap	remap		res://tests/frm/world/frm_exploration_runner.tscn	res://.godot/exported/133200997/export-74fe358a0abe96f25ebe9e1c180506fb-frm_exploration_runner.scn	true	
+res://tests/frm/world/frm_peak_injury_route_runner.gd.remap	remap		res://tests/frm/world/frm_peak_injury_route_runner.gd	res://tests/frm/world/frm_peak_injury_route_runner.gdc	true	
+res://tests/frm/world/frm_peak_injury_route_runner.tscn.remap	remap		res://tests/frm/world/frm_peak_injury_route_runner.tscn	res://.godot/exported/133200997/export-619111bfbca0df13df4963449cca021f-frm_peak_injury_route_runner.scn	true	
+res://tests/frm/world/frm_peak_scree_challenge_runner.gd.remap	remap		res://tests/frm/world/frm_peak_scree_challenge_runner.gd	res://tests/frm/world/frm_peak_scree_challenge_runner.gdc	true	
+res://tests/frm/world/frm_peak_scree_challenge_runner.tscn.remap	remap		res://tests/frm/world/frm_peak_scree_challenge_runner.tscn	res://.godot/exported/133200997/export-c864dcceb42eb96a57a9656053afe425-frm_peak_scree_challenge_runner.scn	true	
+res://tests/frm/world/frm_peak_scree_presentation_runner.gd.remap	remap		res://tests/frm/world/frm_peak_scree_presentation_runner.gd	res://tests/frm/world/frm_peak_scree_presentation_runner.gdc	true	
+res://tests/frm/world/frm_peak_scree_presentation_runner.tscn.remap	remap		res://tests/frm/world/frm_peak_scree_presentation_runner.tscn	res://.godot/exported/133200997/export-0d91776868dd29955c761eb7c85bd7b9-frm_peak_scree_presentation_runner.scn	true	
+res://tests/frm/world/frm_player18_idle_art_trial_runner.gd.remap	remap		res://tests/frm/world/frm_player18_idle_art_trial_runner.gd	res://tests/frm/world/frm_player18_idle_art_trial_runner.gdc	true	
+res://tests/frm/world/frm_player18_idle_art_trial_runner.tscn.remap	remap		res://tests/frm/world/frm_player18_idle_art_trial_runner.tscn	res://.godot/exported/133200997/export-af8518af36cbf32209ac01d1688571b3-frm_player18_idle_art_trial_runner.scn	true	
+res://tests/frm/world/frm_player_keyboard_input_runner.gd.remap	remap		res://tests/frm/world/frm_player_keyboard_input_runner.gd	res://tests/frm/world/frm_player_keyboard_input_runner.gdc	true	
+res://tests/frm/world/frm_player_keyboard_input_runner.tscn.remap	remap		res://tests/frm/world/frm_player_keyboard_input_runner.tscn	res://.godot/exported/133200997/export-499899735493e8d56de44c10e69fb5d3-frm_player_keyboard_input_runner.scn	true	
+res://tests/frm/world/frm_shenshou_site_art_runner.gd.remap	remap		res://tests/frm/world/frm_shenshou_site_art_runner.gd	res://tests/frm/world/frm_shenshou_site_art_runner.gdc	true	
+res://tests/frm/world/frm_shenshou_site_art_runner.tscn.remap	remap		res://tests/frm/world/frm_shenshou_site_art_runner.tscn	res://.godot/exported/133200997/export-62d597b6e8ed3c4e7a78055c60027e83-frm_shenshou_site_art_runner.scn	true	
+res://tests/frm/world/frm_training_dummy_finish_runner.gd.remap	remap		res://tests/frm/world/frm_training_dummy_finish_runner.gd	res://tests/frm/world/frm_training_dummy_finish_runner.gdc	true	
+res://tests/frm/world/frm_training_dummy_finish_runner.tscn.remap	remap		res://tests/frm/world/frm_training_dummy_finish_runner.tscn	res://.godot/exported/133200997/export-8c1c2e448381cc5b2b4808d363f7ca26-frm_training_dummy_finish_runner.scn	true	
+res://tests/frm/world/frm_training_dummy_guidance_runner.gd.remap	remap		res://tests/frm/world/frm_training_dummy_guidance_runner.gd	res://tests/frm/world/frm_training_dummy_guidance_runner.gdc	true	
+res://tests/frm/world/frm_training_dummy_guidance_runner.tscn.remap	remap		res://tests/frm/world/frm_training_dummy_guidance_runner.tscn	res://.godot/exported/133200997/export-6d498af4a32c5bc6113c83f5ef2b0035-frm_training_dummy_guidance_runner.scn	true	
+res://tests/frm/world/frm_valley_creek_audio_trial.gd.remap	remap		res://tests/frm/world/frm_valley_creek_audio_trial.gd	res://tests/frm/world/frm_valley_creek_audio_trial.gdc	true	
+res://tests/frm/world/frm_valley_creek_audio_trial.tscn.remap	remap		res://tests/frm/world/frm_valley_creek_audio_trial.tscn	res://.godot/exported/133200997/export-74bbb0a8d3dd6d293e0ec0312d95dad1-frm_valley_creek_audio_trial.scn	true	
+res://tests/frm/world/frm_world_arc_runner.gd.remap	remap		res://tests/frm/world/frm_world_arc_runner.gd	res://tests/frm/world/frm_world_arc_runner.gdc	true	
+res://tests/frm/world/frm_world_arc_runner.tscn.remap	remap		res://tests/frm/world/frm_world_arc_runner.tscn	res://.godot/exported/133200997/export-3abe2fcd798647f6b6848f62a3d19d2d-frm_world_arc_runner.scn	true	
+res://tests/frm/world/frm_world_flow.gd.remap	remap		res://tests/frm/world/frm_world_flow.gd	res://tests/frm/world/frm_world_flow.gdc	true	
+res://tests/frm/world/frm_world_flow_runner.tscn.remap	remap		res://tests/frm/world/frm_world_flow_runner.tscn	res://.godot/exported/133200997/export-3b852256af58adf285608b92719180f7-frm_world_flow_runner.scn	true	
+res://tests/frm/world/frm_world_u4_flow_runner.gd.remap	remap		res://tests/frm/world/frm_world_u4_flow_runner.gd	res://tests/frm/world/frm_world_u4_flow_runner.gdc	true	
+res://tests/frm/world/frm_world_u4_flow_runner.tscn.remap	remap		res://tests/frm/world/frm_world_u4_flow_runner.tscn	res://.godot/exported/133200997/export-967cce3123de7509969c14177bcc1dd0-frm_world_u4_flow_runner.scn	true	
+res://tests/frm/world/g08_formula_practice_trial_runner.gd.remap	remap		res://tests/frm/world/g08_formula_practice_trial_runner.gd	res://tests/frm/world/g08_formula_practice_trial_runner.gdc	true	
+res://tests/frm/world/g08_formula_practice_trial_runner.tscn.remap	remap		res://tests/frm/world/g08_formula_practice_trial_runner.tscn	res://.godot/exported/133200997/export-135c115fd151c10e5db9953fdb595bbc-g08_formula_practice_trial_runner.scn	true	
+res://tests/inventory/check_items_atomicity_runner.gd.remap	remap		res://tests/inventory/check_items_atomicity_runner.gd	res://tests/inventory/check_items_atomicity_runner.gdc	true	
+res://tests/inventory/check_items_atomicity_runner.tscn.remap	remap		res://tests/inventory/check_items_atomicity_runner.tscn	res://.godot/exported/133200997/export-bab13aa90b3ba20faaf5ea5087f238e1-check_items_atomicity_runner.scn	true	
+res://tests/nps/frm_caixia_raid_runner.gd.remap	remap		res://tests/nps/frm_caixia_raid_runner.gd	res://tests/nps/frm_caixia_raid_runner.gdc	true	
+res://tests/nps/frm_caixia_raid_runner.tscn.remap	remap		res://tests/nps/frm_caixia_raid_runner.tscn	res://.godot/exported/133200997/export-f9f46cd945511fcd7c48f96b3aa9b65d-frm_caixia_raid_runner.scn	true	
+res://tests/nps/frm_equipment_persistence_runner.gd.remap	remap		res://tests/nps/frm_equipment_persistence_runner.gd	res://tests/nps/frm_equipment_persistence_runner.gdc	true	
+res://tests/nps/frm_equipment_persistence_runner.tscn.remap	remap		res://tests/nps/frm_equipment_persistence_runner.tscn	res://.godot/exported/133200997/export-59f9363262d301a9200bb4864379a7e6-frm_equipment_persistence_runner.scn	true	
+res://tests/nps/frm_li_chang_treatment_runner.gd.remap	remap		res://tests/nps/frm_li_chang_treatment_runner.gd	res://tests/nps/frm_li_chang_treatment_runner.gdc	true	
+res://tests/nps/frm_li_chang_treatment_runner.tscn.remap	remap		res://tests/nps/frm_li_chang_treatment_runner.tscn	res://.godot/exported/133200997/export-df79ad0844ffc180437e1c9ad9b4281d-frm_li_chang_treatment_runner.scn	true	
+res://tests/nps/frm_li_stream_aid_contract_runner.gd.remap	remap		res://tests/nps/frm_li_stream_aid_contract_runner.gd	res://tests/nps/frm_li_stream_aid_contract_runner.gdc	true	
+res://tests/nps/frm_li_stream_aid_contract_runner.tscn.remap	remap		res://tests/nps/frm_li_stream_aid_contract_runner.tscn	res://.godot/exported/133200997/export-3bec3f0b121ceb85972cb66e6a0848dc-frm_li_stream_aid_contract_runner.scn	true	
+res://tests/nps/frm_li_stream_aid_playback_runner.gd.remap	remap		res://tests/nps/frm_li_stream_aid_playback_runner.gd	res://tests/nps/frm_li_stream_aid_playback_runner.gdc	true	
+res://tests/nps/frm_li_stream_aid_playback_runner.tscn.remap	remap		res://tests/nps/frm_li_stream_aid_playback_runner.tscn	res://.godot/exported/133200997/export-628bd60779d42ae7e0c8c2052b5447d5-frm_li_stream_aid_playback_runner.scn	true	
+res://tests/nps/frm_mo_transfer_aftermath_runner.gd.remap	remap		res://tests/nps/frm_mo_transfer_aftermath_runner.gd	res://tests/nps/frm_mo_transfer_aftermath_runner.gdc	true	
+res://tests/nps/frm_mo_transfer_aftermath_runner.tscn.remap	remap		res://tests/nps/frm_mo_transfer_aftermath_runner.tscn	res://.godot/exported/133200997/export-ecd84dfdabf0f87ae1eea6da83b5577a-frm_mo_transfer_aftermath_runner.scn	true	
+res://tests/nps/frm_mysterious_bottle_runner.gd.remap	remap		res://tests/nps/frm_mysterious_bottle_runner.gd	res://tests/nps/frm_mysterious_bottle_runner.gdc	true	
+res://tests/nps/frm_mysterious_bottle_runner.tscn.remap	remap		res://tests/nps/frm_mysterious_bottle_runner.tscn	res://.godot/exported/133200997/export-44840e13aebc5927a153625bab7301d0-frm_mysterious_bottle_runner.scn	true	
+res://tests/nps/frm_opening_caption_layout_runner.gd.remap	remap		res://tests/nps/frm_opening_caption_layout_runner.gd	res://tests/nps/frm_opening_caption_layout_runner.gdc	true	
+res://tests/nps/frm_opening_caption_layout_runner.tscn.remap	remap		res://tests/nps/frm_opening_caption_layout_runner.tscn	res://.godot/exported/133200997/export-9752886892346f33051e33c405a13a7e-frm_opening_caption_layout_runner.scn	true	
+res://tests/nps/frm_performance_runner.gd.remap	remap		res://tests/nps/frm_performance_runner.gd	res://tests/nps/frm_performance_runner.gdc	true	
+res://tests/nps/frm_performance_runner.tscn.remap	remap		res://tests/nps/frm_performance_runner.tscn	res://.godot/exported/133200997/export-7deb702623bc9cd55f778943e460c58a-frm_performance_runner.scn	true	
+res://tests/nps/frm_qixuan_valley_arrival_runner.gd.remap	remap		res://tests/nps/frm_qixuan_valley_arrival_runner.gd	res://tests/nps/frm_qixuan_valley_arrival_runner.gdc	true	
+res://tests/nps/frm_qixuan_valley_arrival_runner.tscn.remap	remap		res://tests/nps/frm_qixuan_valley_arrival_runner.tscn	res://.godot/exported/133200997/export-97fb4e9f7fe83d84309a0bfcbd01f0a1-frm_qixuan_valley_arrival_runner.scn	true	
+res://tests/nps/frm_return_home_runner.gd.remap	remap		res://tests/nps/frm_return_home_runner.gd	res://tests/nps/frm_return_home_runner.gdc	true	
+res://tests/nps/frm_return_home_runner.tscn.remap	remap		res://tests/nps/frm_return_home_runner.tscn	res://.godot/exported/133200997/export-93ee2d921f17be2fe6664a168ae27701-frm_return_home_runner.scn	true	
+res://tests/nps/frm_story_conductor_runner.gd.remap	remap		res://tests/nps/frm_story_conductor_runner.gd	res://tests/nps/frm_story_conductor_runner.gdc	true	
+res://tests/nps/frm_story_conductor_runner.tscn.remap	remap		res://tests/nps/frm_story_conductor_runner.tscn	res://.godot/exported/133200997/export-160dad6cfe1f4520c890725019afae73-frm_story_conductor_runner.scn	true	
+res://tests/nps/frm_story_host_runner.gd.remap	remap		res://tests/nps/frm_story_host_runner.gd	res://tests/nps/frm_story_host_runner.gdc	true	
+res://tests/nps/frm_w4_soak_runner.gd.remap	remap		res://tests/nps/frm_w4_soak_runner.gd	res://tests/nps/frm_w4_soak_runner.gdc	true	
+res://tests/nps/frm_w4_soak_runner.tscn.remap	remap		res://tests/nps/frm_w4_soak_runner.tscn	res://.godot/exported/133200997/export-39104c7e2ea41610d1187dcd0167dbf3-frm_w4_soak_runner.scn	true	
+res://tests/nps/frm_wind_art_training_runner.gd.remap	remap		res://tests/nps/frm_wind_art_training_runner.gd	res://tests/nps/frm_wind_art_training_runner.gdc	true	
+res://tests/nps/frm_wind_art_training_runner.tscn.remap	remap		res://tests/nps/frm_wind_art_training_runner.tscn	res://.godot/exported/133200997/export-658dd82be858cf9ecc857084f4d11ec2-frm_wind_art_training_runner.scn	true	
+res://tests/nps/p2_crash.gd.remap	remap		res://tests/nps/p2_crash.gd	res://tests/nps/p2_crash.gdc	true	
+res://tests/nps/p2_integration.gd.remap	remap		res://tests/nps/p2_integration.gd	res://tests/nps/p2_integration.gdc	true	
+res://tests/nps/p2_persistence.gd.remap	remap		res://tests/nps/p2_persistence.gd	res://tests/nps/p2_persistence.gdc	true	
+res://tests/nps/p2_rejection.gd.remap	remap		res://tests/nps/p2_rejection.gd	res://tests/nps/p2_rejection.gdc	true	
+res://tests/nps/p2b_business.gd.remap	remap		res://tests/nps/p2b_business.gd	res://tests/nps/p2b_business.gdc	true	
+res://tests/nps/p2b_contract_adversarial.gd.remap	remap		res://tests/nps/p2b_contract_adversarial.gd	res://tests/nps/p2b_contract_adversarial.gdc	true	
+res://tests/nps/p2b_level_flow.gd.remap	remap		res://tests/nps/p2b_level_flow.gd	res://tests/nps/p2b_level_flow.gdc	true	
+res://tests/nps/rpg_controls.gd.remap	remap		res://tests/nps/rpg_controls.gd	res://tests/nps/rpg_controls.gdc	true	
+res://tests/nps/smoke.gd.remap	remap		res://tests/nps/smoke.gd	res://tests/nps/smoke.gdc	true	
+res://tests/nps/smoke_runner.tscn.remap	remap		res://tests/nps/smoke_runner.tscn	res://.godot/exported/133200997/export-434727212560d36a8c8cf8ae69a13f41-smoke_runner.scn	true	
+res://tests/nps/w1_chapter_flow.gd.remap	remap		res://tests/nps/w1_chapter_flow.gd	res://tests/nps/w1_chapter_flow.gdc	true	
+res://tests/nps/w1_chapter_flow_runner.tscn.remap	remap		res://tests/nps/w1_chapter_flow_runner.tscn	res://.godot/exported/133200997/export-fa2f418d28edac873dd06696226680f5-w1_chapter_flow_runner.scn	true	
+res://tests/reuse/frm_private_art_bundle_loader_runner.gd.remap	remap		res://tests/reuse/frm_private_art_bundle_loader_runner.gd	res://tests/reuse/frm_private_art_bundle_loader_runner.gdc	true	
+res://tests/reuse/frm_private_art_bundle_loader_runner.tscn.remap	remap		res://tests/reuse/frm_private_art_bundle_loader_runner.tscn	res://.godot/exported/133200997/export-65e29c944b13c65c558b856d6ebdecbd-frm_private_art_bundle_loader_runner.scn	true	
+res://tests/reuse/frm_private_art_trial_loader_runner.gd.remap	remap		res://tests/reuse/frm_private_art_trial_loader_runner.gd	res://tests/reuse/frm_private_art_trial_loader_runner.gdc	true	
+res://tests/reuse/frm_private_art_trial_loader_runner.tscn.remap	remap		res://tests/reuse/frm_private_art_trial_loader_runner.tscn	res://.godot/exported/133200997/export-ee5a715876d9dd54328ab7bcd8923482-frm_private_art_trial_loader_runner.scn	true	
+res://tests/state_machine/state_interact_edge_runner.tscn.remap	remap		res://tests/state_machine/state_interact_edge_runner.tscn	res://.godot/exported/133200997/export-c48dc50a7250458bbac474ad78a2d699-state_interact_edge_runner.scn	true	
+res://tests/state_machine/state_interact_edge_test.gd.remap	remap		res://tests/state_machine/state_interact_edge_test.gd	res://tests/state_machine/state_interact_edge_test.gdc	true	
+res://tests/ui/dialogue_balloon_layout_runner.gd.remap	remap		res://tests/ui/dialogue_balloon_layout_runner.gd	res://tests/ui/dialogue_balloon_layout_runner.gdc	true	
+res://tests/ui/dialogue_balloon_layout_runner.tscn.remap	remap		res://tests/ui/dialogue_balloon_layout_runner.tscn	res://.godot/exported/133200997/export-ea169d11e5e5bbf570533410d2d93104-dialogue_balloon_layout_runner.scn	true	
+res://tests/ui/normal_save_process_runner.gd.remap	remap		res://tests/ui/normal_save_process_runner.gd	res://tests/ui/normal_save_process_runner.gdc	true	
+res://tests/ui/normal_save_process_runner.tscn.remap	remap		res://tests/ui/normal_save_process_runner.tscn	res://.godot/exported/133200997/export-b8d4dea5f5e90fc9022bbb3983b10dcf-normal_save_process_runner.scn	true	
+res://tests/ui/player_rpg_ui_accessibility_runner.gd.remap	remap		res://tests/ui/player_rpg_ui_accessibility_runner.gd	res://tests/ui/player_rpg_ui_accessibility_runner.gdc	true	
+res://tests/ui/player_rpg_ui_accessibility_runner.tscn.remap	remap		res://tests/ui/player_rpg_ui_accessibility_runner.tscn	res://.godot/exported/133200997/export-519f0f5530b573d2b7a94f35f21d0fb2-player_rpg_ui_accessibility_runner.scn	true	
+res://tests/ui/start_screen_continue_runner.gd.remap	remap		res://tests/ui/start_screen_continue_runner.gd	res://tests/ui/start_screen_continue_runner.gdc	true	
+res://tests/ui/start_screen_continue_runner.tscn.remap	remap		res://tests/ui/start_screen_continue_runner.tscn	res://.godot/exported/133200997/export-e6f399f20b30b8792e9fd981efe26e22-start_screen_continue_runner.scn	true	
+res://tests/ui/ui_flow_runner.gd.remap	remap		res://tests/ui/ui_flow_runner.gd	res://tests/ui/ui_flow_runner.gdc	true	
+res://tests/ui/ui_flow_runner.tscn.remap	remap		res://tests/ui/ui_flow_runner.tscn	res://.godot/exported/133200997/export-b8d52b6aa74c35fc70c70ef9f9a78bb3-ui_flow_runner.scn	true	
+res://tests/ui/user_prefs_process_runner.gd.remap	remap		res://tests/ui/user_prefs_process_runner.gd	res://tests/ui/user_prefs_process_runner.gdc	true	
+res://tests/ui/user_prefs_process_runner.tscn.remap	remap		res://tests/ui/user_prefs_process_runner.tscn	res://.godot/exported/133200997/export-663514607f88f2244d83014bd9903279-user_prefs_process_runner.scn	true	
+res://tests/w5/w5_package_profile_runner.gd.remap	remap		res://tests/w5/w5_package_profile_runner.gd	res://tests/w5/w5_package_profile_runner.gdc	true	
+res://tilesets/grounds.png.import	import	texture	res://tilesets/grounds.png	res://.godot/imported/grounds.png-eede27e5bcc61fae556562aac135b6d6.ctex	true	
+res://tilesets/grounds_s.png.import	import	texture	res://tilesets/grounds_s.png	res://.godot/imported/grounds_s.png-2137acee53c54cfb5ae471ee620270d1.ctex	true	
+res://tilesets/tileset_01.tres.remap	remap		res://tilesets/tileset_01.tres	res://.godot/exported/133200997/export-01b7d0c32a7b38092a8684cdd4f41ead-tileset_01.res	true	
+res://tilesets/tops.png.import	import	texture	res://tilesets/tops.png	res://.godot/imported/tops.png-da1a9e0f8ef9cb334bdbe1feb5c46c56.ctex	true	
+res://tilesets/walls.png.import	import	texture	res://tilesets/walls.png	res://.godot/imported/walls.png-07be29e741b04d7b4d3816c62ef18a59.ctex	true	
+res://tilesets/water_01.png.import	import	texture	res://tilesets/water_01.png	res://.godot/imported/water_01.png-48781f4f10ad5a47d5a819510db34c27.ctex	true	

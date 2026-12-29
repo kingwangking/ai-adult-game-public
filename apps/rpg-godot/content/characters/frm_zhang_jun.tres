@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="FRMCharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/frm_character_profile.gd" id="1_profile"]
+
+[resource]
+script = ExtResource("1_profile")
+character_id = &"frm_char_zhang_jun"
+display_name = "Zhang Jun"
+source_chapters = PackedStringArray("CH0005")
+first_available_chapter = 5
+last_available_chapter = 5
+age_certainty = &"numeric_unknown"
+age_exact = -1
+age_minimum = -1
+age_maximum = -1
+adult_status = &"unknown"
+age_evidence_chapter = &"CH0005"
+timepoint_ids = PackedStringArray("frm_t1_admission")
+identity_summary = "A named senior disciple who accompanies the new pupils; his comment about Wuyan is attributed testimony, not neutral narration."
+voice_direction = "Blunt and dismissive when repeating the claim about Wuyan; do not turn his claim into confirmed canon."
+knowledge_scope = "His escort role and his own attributed statement about Wuyan; his exact age and the truth of his claim are not established."
+knowledge_facts = Array[Dictionary]([{"id": &"zhang_jun.senior_escort", "available_at": 5, "source_chapter": &"CH0005", "kind": &"observed", "summary": "I am one of the senior disciples escorting the new pupils."}, {"id": &"zhang_jun.wuyan_claim", "available_at": 5, "source_chapter": &"CH0005", "kind": &"testimony", "summary": "I made a disparaging claim that Wuyan's placement came through a powerful connection. This is my statement, not an independently confirmed explanation."}])
+explore_topics = PackedStringArray("escort", "wuyan_claim", "unknown")
+dialogue_path = "res://dialogues/frm_zhang_jun.dialogue"
+asset_rights = &"local_internal_unlicensed"

@@ -1,0 +1,100 @@
+[gd_scene load_steps=12 format=3]
+; GAMEPLAY_ADAPTATION: practice HP, melee shape, cooldown profile, and meter layout.
+
+[ext_resource type="PackedScene" path="res://entities/enemies/enemy.tscn" id="1"]
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_practice_enemy.gd" id="2"]
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_combat_hit_box.gd" id="3"]
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_combat_hurt_box.gd" id="4"]
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_enemy_phase.gd" id="5"]
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_enemy_health_meter.gd" id="6"]
+[ext_resource type="PackedScene" path="res://entities/enemies/g08/g08_practice_projectile.tscn" id="7"]
+[ext_resource type="Resource" path="res://entities/enemies/g08/g08_practice_rusher_tuning.tres" id="8"]
+[ext_resource type="Resource" path="res://entities/enemies/g08/g08_training_cudgel.tres" id="9"]
+[ext_resource type="Script" path="res://entities/enemies/g08/g08_practice_defeat_presentation.gd" id="10_defeat_presentation"]
+
+[sub_resource type="CircleShape2D" id="EnemyMeleeShape"]
+radius = 12.0
+
+[node name="G08PracticeEnemy" node_paths=PackedStringArray("health_controller", "hit_box", "combat_brain", "combat_hurt_box", "attack_collision_shape", "attack_indicator", "health_meter") instance=ExtResource("1")]
+script = ExtResource("2")
+health_controller = NodePath("HealthController")
+hit_box = NodePath("HitBox")
+weapon = ExtResource("9")
+max_speed = 86.0
+friction = 1500.0
+tuning = ExtResource("8")
+combat_brain = NodePath("EnemyStates")
+combat_hurt_box = NodePath("HurtBox")
+attack_collision_shape = NodePath("HitBox/CollisionShape2D")
+attack_indicator = NodePath("AttackIndicator")
+health_meter = NodePath("HealthMeter")
+projectile_scene = ExtResource("7")
+
+[node name="CollisionShape2D" parent="HitBox" index="0"]
+position = Vector2(16, 0)
+shape = SubResource("EnemyMeleeShape")
+
+[node name="HitBox" parent="." index="7"]
+monitorable = false
+script = ExtResource("3")
+
+[node name="HurtBox" parent="." index="8"]
+monitorable = true
+collision_mask = 112
+script = ExtResource("4")
+
+[node name="HealthController" parent="." index="9"]
+max_hp = 18
+recovery_time = 0.14
+on_hp_0 = NodePath("")
+
+[node name="EnemyStates" parent="." index="10" node_paths=PackedStringArray("current_state")]
+current_state = NodePath("idle")
+
+[node name="idle" type="Node" parent="EnemyStates" index="1"]
+script = ExtResource("5")
+phase_id = &"idle"
+
+[node name="chase" type="Node" parent="EnemyStates" index="2"]
+script = ExtResource("5")
+phase_id = &"chase"
+
+[node name="telegraph" type="Node" parent="EnemyStates" index="3"]
+script = ExtResource("5")
+phase_id = &"telegraph"
+
+[node name="strike" type="Node" parent="EnemyStates" index="4"]
+script = ExtResource("5")
+phase_id = &"strike"
+
+[node name="recovery" type="Node" parent="EnemyStates" index="5"]
+script = ExtResource("5")
+phase_id = &"recovery"
+
+[node name="stagger" type="Node" parent="EnemyStates" index="6"]
+script = ExtResource("5")
+phase_id = &"stagger"
+
+[node name="return_to_spawn" type="Node" parent="EnemyStates" index="7"]
+script = ExtResource("5")
+phase_id = &"return_to_spawn"
+
+[node name="down" type="Node" parent="EnemyStates" index="8"]
+script = ExtResource("5")
+phase_id = &"down"
+
+[node name="AttackIndicator" type="Line2D" parent="."]
+visible = false
+z_index = 4
+points = PackedVector2Array(0, 0, 0, 1)
+width = 3.0
+default_color = Color(1, 0.3, 0.12, 0.9)
+
+[node name="HealthMeter" type="Node2D" parent="." node_paths=PackedStringArray("health_controller")]
+position = Vector2(0, -27)
+script = ExtResource("6")
+health_controller = NodePath("../HealthController")
+show_full_health = true
+
+[node name="DefeatPresentation" type="Node" parent="."]
+script = ExtResource("10_defeat_presentation")

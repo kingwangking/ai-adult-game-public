@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/stages/frm_mysterious_bottle_performance.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/nps/stages/frm_bottle_night_art_trial.gd" id="2"]
+
+[node name="FRMMysteriousBottleGreenLiquid" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1")
+performance_key = "night"
+expected_event_id = "frm_event_mysterious_bottle_green_liquid"
+
+[node name="NightArtProvisionalTrial" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2")

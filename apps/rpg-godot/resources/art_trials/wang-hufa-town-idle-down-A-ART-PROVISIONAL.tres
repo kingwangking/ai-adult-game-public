@@ -1,0 +1,19 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://local/art_trials/20261029-GCH-OPEN-01-wang-hufa-town-idle-down-A-ART-PROVISIONAL.png" id="1_candidate"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle_down"]
+atlas = ExtResource("1_candidate")
+region = Rect2(0, 0, 887, 1774)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_down")
+}],
+"loop": true,
+"name": &"idle-down",
+"speed": 1.0
+}]

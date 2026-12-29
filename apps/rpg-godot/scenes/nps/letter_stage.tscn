@@ -1,0 +1,50 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/nps/letter_stage.gd" id="1"]
+
+
+[node name="Stage" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.09, 0.13, 0.96)
+
+[node name="Header" type="Label" parent="."]
+offset_left = 34.0
+offset_top = 20.0
+offset_right = 603.0
+offset_bottom = 61.0
+theme_override_font_sizes/font_size = 27
+text = "文书 / 书法的文字与检查"
+[node name="Words" type="Label" parent="."]
+offset_left = 60.0
+offset_top = 93.0
+offset_right = 590.0
+offset_bottom = 213.0
+theme_override_font_sizes/font_size = 25
+text = "雾渡旧信：空白纸上隐约浮现一枚朱印。"
+autowrap_mode = 2
+
+[node name="Inspect" type="Button" parent="."]
+offset_left = 60.0
+offset_top = 298.0
+offset_right = 244.0
+offset_bottom = 343.0
+text = "查看朱印"
+[node name="Next" type="Button" parent="."]
+offset_left = 428.0
+offset_top = 299.0
+offset_right = 612.0
+offset_bottom = 343.0
+text = "继续 / 返回故事"
